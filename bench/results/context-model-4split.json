@@ -1,0 +1,142 @@
+{
+  "method": "Exact entity/start/end span match; MY locale, threshold 0.5; generic PHONE_NUMBER -> MY_PHONE.",
+  "caveat": "These public test splits have been used during development; they are regression evidence, not a fresh holdout.",
+  "documents": 4000,
+  "gold_spans": 3446,
+  "rules": {
+    "tp": 3293,
+    "fp": 271,
+    "fn": 153,
+    "precision": 0.924,
+    "recall": 0.9556,
+    "f1": 0.9395,
+    "per_split": {
+      "ujian": {
+        "tp": 971,
+        "fp": 4,
+        "fn": 78,
+        "precision": 0.9959,
+        "recall": 0.9256,
+        "f1": 0.9595
+      },
+      "ujian2": {
+        "tp": 776,
+        "fp": 75,
+        "fn": 45,
+        "precision": 0.9119,
+        "recall": 0.9452,
+        "f1": 0.9282
+      },
+      "ujian3": {
+        "tp": 875,
+        "fp": 123,
+        "fn": 10,
+        "precision": 0.8768,
+        "recall": 0.9887,
+        "f1": 0.9294
+      },
+      "ujian4": {
+        "tp": 671,
+        "fp": 69,
+        "fn": 20,
+        "precision": 0.9068,
+        "recall": 0.9711,
+        "f1": 0.9378
+      }
+    },
+    "by_entity": {
+      "MY_NRIC": {
+        "tp": 1082,
+        "fp": 164,
+        "fn": 19,
+        "precision": 0.8684,
+        "recall": 0.9827,
+        "f1": 0.922
+      },
+      "MY_PHONE": {
+        "tp": 1499,
+        "fp": 1,
+        "fn": 16,
+        "precision": 0.9993,
+        "recall": 0.9894,
+        "f1": 0.9944
+      },
+      "MY_SSM": {
+        "tp": 712,
+        "fp": 106,
+        "fn": 118,
+        "precision": 0.8704,
+        "recall": 0.8578,
+        "f1": 0.8641
+      }
+    }
+  },
+  "context_model": {
+    "tp": 3292,
+    "fp": 160,
+    "fn": 154,
+    "precision": 0.9537,
+    "recall": 0.9553,
+    "f1": 0.9545,
+    "per_split": {
+      "ujian": {
+        "tp": 971,
+        "fp": 1,
+        "fn": 78,
+        "precision": 0.999,
+        "recall": 0.9256,
+        "f1": 0.9609
+      },
+      "ujian2": {
+        "tp": 775,
+        "fp": 31,
+        "fn": 46,
+        "precision": 0.9615,
+        "recall": 0.944,
+        "f1": 0.9527
+      },
+      "ujian3": {
+        "tp": 875,
+        "fp": 80,
+        "fn": 10,
+        "precision": 0.9162,
+        "recall": 0.9887,
+        "f1": 0.9511
+      },
+      "ujian4": {
+        "tp": 671,
+        "fp": 48,
+        "fn": 20,
+        "precision": 0.9332,
+        "recall": 0.9711,
+        "f1": 0.9518
+      }
+    },
+    "by_entity": {
+      "MY_NRIC": {
+        "tp": 1081,
+        "fp": 113,
+        "fn": 20,
+        "precision": 0.9054,
+        "recall": 0.9818,
+        "f1": 0.942
+      },
+      "MY_PHONE": {
+        "tp": 1499,
+        "fp": 1,
+        "fn": 16,
+        "precision": 0.9993,
+        "recall": 0.9894,
+        "f1": 0.9944
+      },
+      "MY_SSM": {
+        "tp": 712,
+        "fp": 46,
+        "fn": 118,
+        "precision": 0.9393,
+        "recall": 0.8578,
+        "f1": 0.8967
+      }
+    }
+  }
+}

@@ -1,0 +1,95 @@
+[build-system]
+requires = ["hatchling>=1.24"]
+build-backend = "hatchling.build"
+
+[project]
+name = "tapisan"
+version = "1.4.6"
+description = "Local-first PII detection, masking and re-identification for AI agents"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "raffieeey" }]
+keywords = ["pii", "privacy", "redaction", "anonymization", "pdpa", "llm", "agents"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Security",
+  "Topic :: Text Processing",
+]
+dependencies = []
+
+[project.optional-dependencies]
+crypto = ["cryptography>=42"]
+image = ["pillow>=10", "pytesseract>=0.3.10"]
+structured = ["pandas>=2.0"]
+test = ["pytest>=8"]
+dev = ["pytest>=8", "cryptography>=42", "pillow>=10", "pandas>=2.0", "ruff==0.17.5"]
+
+[project.scripts]
+tapisan = "tapisan.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/raffieeey/tapisan"
+Documentation = "https://github.com/raffieeey/tapisan/tree/main/docs"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/tapisan"]
+
+[tool.hatch.build.targets.wheel.force-include]
+"integrations" = "tapisan/_assets/integrations"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 110
+target-version = "py311"
+
+[tool.ruff.lint]
+select = [
+  "E",
+  "F",
+  "I",
+  "BLE001",
+  "EXE001",
+  "FLY002",
+  "ISC004",
+  "PERF102",
+  "PIE810",
+  "RUF012",
+  "RUF022",
+  "RUF059",
+  "RUF100",
+  "SIM103",
+  "SIM114",
+  "SIM201",
+  "UP012",
+  "UP017",
+  "UP035",
+  "UP037",
+]
+# Long regexes and corpus strings make E501 more noise than signal.
+ignore = ["E501"]
+
+[tool.ruff.lint.per-file-ignores]
+# Detector files are hash-pinned by bench/results/challenge-current.json, so
+# style-only lint rules are waived here rather than churning those hashes.
+"src/tapisan/analyzer/__init__.py" = ["I001", "RUF022"]
+"src/tapisan/analyzer/countries.py" = ["UP035"]
+# The broad except is the fail-closed path and is intentional.
+"src/tapisan/analyzer/engine.py" = ["UP035", "BLE001"]
+"src/tapisan/analyzer/recognizers/__init__.py" = ["RUF022"]
+"src/tapisan/analyzer/recognizers/base.py" = ["UP035"]
+"src/tapisan/analyzer/recognizers/generic.py" = ["F401", "UP035"]
+"src/tapisan/context.py" = ["UP035"]
+"src/tapisan/types.py" = ["UP035", "UP037"]
+"src/tapisan/validators.py" = ["SIM103"]
+# Hash-pinned by tests/corpus/malaysia_challenge/SHA256SUMS.
+"tests/corpus/malaysia_challenge/validate.py" = ["I001", "SIM114"]

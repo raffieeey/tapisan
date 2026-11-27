@@ -1,0 +1,16 @@
+#!/usr/bin/env bash
+# Launch Codex with the TAPISAN profile.
+#
+#   tapisan serve &
+#   tapisan-codex
+set -euo pipefail
+
+PORT="${TAPISAN_PORT:-8787}"
+BASE="http://127.0.0.1:${PORT}"
+
+if ! curl -sf --max-time 2 "${BASE}/healthz" >/dev/null 2>&1; then
+  echo "TAPISAN: no proxy on ${BASE}. Start it with: tapisan serve" >&2
+  exit 1
+fi
+
+exec codex -p tapisan "$@"

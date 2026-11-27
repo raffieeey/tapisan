@@ -1,0 +1,29 @@
+name: A recognised value reached the provider
+description: Something TAPISAN detected still left the machine
+labels: [security]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Read SECURITY.md first. If this can expose a real person's data, do not
+        open a public issue: use the private reporting channel described there.
+  - type: textarea
+    id: what
+    attributes:
+      label: What left the machine, and how
+      description: Client, endpoint, content type, and whether it was a body, a header, a URL or a tool result.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected TAPISAN to do
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: Output of `tapisan --version`
+    validations:
+      required: true

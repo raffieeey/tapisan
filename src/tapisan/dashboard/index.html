@@ -1,0 +1,369 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TAPISAN — Privacy Accounting</title>
+<style>
+  :root{
+    --bg:#07070b; --panel:rgba(255,255,255,.035); --panel-2:rgba(255,255,255,.055);
+    --line:rgba(255,255,255,.08); --ink:#f4f4f7; --muted:#9a9aab;
+    --violet:#8b7bff; --teal:#37e0c0; --amber:#ffb86b; --rose:#ff6b8a;
+    --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0;background:var(--bg);color:var(--ink);
+    font-family:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Inter,sans-serif;
+    -webkit-font-smoothing:antialiased}
+  body{min-height:100vh;background:
+    radial-gradient(900px 500px at 12% -8%,rgba(139,123,255,.18),transparent 60%),
+    radial-gradient(700px 420px at 92% 4%,rgba(55,224,192,.12),transparent 55%),
+    radial-gradient(600px 600px at 50% 120%,rgba(255,107,138,.07),transparent 60%),var(--bg)}
+  .wrap{max-width:1180px;margin:0 auto;padding:28px 22px 60px}
+  header{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:26px}
+  .brand{display:flex;align-items:center;gap:12px}
+  .mark{width:38px;height:38px;border-radius:11px;display:grid;place-items:center;
+    background:linear-gradient(145deg,rgba(139,123,255,.9),rgba(55,224,192,.75));
+    box-shadow:0 8px 30px rgba(139,123,255,.35)}
+  .mark svg{width:21px;height:21px}
+  .brand h1{font-size:19px;letter-spacing:.16em;margin:0;font-weight:650}
+  .brand small{display:block;color:var(--muted);letter-spacing:.08em;font-size:10.5px;text-transform:uppercase;margin-top:3px}
+  .status{display:flex;align-items:center;gap:9px;padding:8px 14px;border:1px solid var(--line);
+    border-radius:999px;background:var(--panel);font-size:12.5px;color:var(--muted)}
+  .dot{width:7px;height:7px;border-radius:50%;background:var(--teal);box-shadow:0 0 0 4px rgba(55,224,192,.12);
+    animation:pulse 2.4s infinite}
+  @keyframes pulse{0%,100%{opacity:.55}50%{opacity:1}}
+  .pill-row{display:flex;gap:7px;flex-wrap:wrap}
+  .chip{font-size:11px;letter-spacing:.06em;padding:5px 10px;border-radius:999px;
+    border:1px solid var(--line);background:var(--panel);color:var(--muted);text-transform:uppercase}
+  .grid{display:grid;gap:14px}
+  .hero{grid-template-columns:1.25fr .75fr;margin-bottom:14px}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:20px;
+    position:relative;overflow:hidden;backdrop-filter:blur(8px)}
+  .card::after{content:"";position:absolute;inset:0;pointer-events:none;
+    background:linear-gradient(180deg,rgba(255,255,255,.045),transparent 45%)}
+  .card h2{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);
+    margin:0 0 14px;font-weight:600}
+  .big{font-family:var(--mono);font-size:52px;line-height:1;letter-spacing:-.03em;
+    background:linear-gradient(100deg,#fff 10%,#b7b0ff 55%,#6ff0d8 100%);
+    -webkit-background-clip:text;background-clip:text;color:transparent}
+  .big small{font-size:16px;letter-spacing:0;color:var(--muted);-webkit-text-fill-color:var(--muted)}
+  .sub{color:var(--muted);font-size:13px;margin-top:10px;max-width:46ch;line-height:1.55}
+  .kpis{grid-template-columns:repeat(4,1fr);margin-bottom:14px}
+  .kpi .v{font-family:var(--mono);font-size:27px;letter-spacing:-.02em}
+  .kpi .l{font-size:11px;color:var(--muted);letter-spacing:.05em;margin-top:6px;text-transform:uppercase}
+  .kpi .d{font-size:11.5px;margin-top:9px;color:var(--muted)}
+  .up{color:var(--teal)} .warn{color:var(--amber)} .bad{color:var(--rose)}
+  .ring{display:flex;align-items:center;justify-content:center;height:100%;padding:6px}
+  .ring svg{width:168px;height:168px;transform:rotate(-90deg)}
+  .ring .bgc{stroke:rgba(255,255,255,.07)}
+  .ring .fg{stroke:url(#g);stroke-linecap:round;transition:stroke-dashoffset .9s cubic-bezier(.2,.7,.2,1)}
+  .ring-label{position:absolute;text-align:center}
+  .ring-label .p{font-family:var(--mono);font-size:31px;letter-spacing:-.02em}
+  .ring-label .t{font-size:10.5px;color:var(--muted);letter-spacing:.12em;text-transform:uppercase;margin-top:3px}
+  .mid{grid-template-columns:1.4fr .6fr;margin-bottom:14px}
+  .chart{width:100%;height:190px}
+  .chart .axis{stroke:rgba(255,255,255,.07);stroke-width:1}
+  .chart .area{fill:url(#area);opacity:.9}
+  .chart .line{fill:none;stroke:var(--violet);stroke-width:2.2;stroke-linejoin:round;stroke-linecap:round}
+  .chart .bar{fill:rgba(55,224,192,.55)}
+  .chart-foot{display:flex;justify-content:space-between;font-size:10.5px;color:var(--muted);
+    font-family:var(--mono);margin-top:6px;letter-spacing:.02em}
+  .hero-chips{display:flex;gap:7px;flex-wrap:wrap;margin-top:16px}
+  .hero-chips span{font-size:11px;padding:5px 9px;border-radius:8px;background:var(--panel-2);
+    border:1px solid var(--line);color:var(--muted);font-family:var(--mono)}
+  .divider{height:1px;background:var(--line);margin:16px 0 14px}
+  .legend i{display:inline-block;width:9px;height:9px;border-radius:3px;margin-right:6px}
+  .bars{display:flex;flex-direction:column;gap:11px}
+  .bar-row{display:grid;grid-template-columns:130px 1fr 46px;gap:10px;align-items:center;font-size:12px}
+  .bar-row .name{color:var(--ink);opacity:.9;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .bar-row .track{height:7px;border-radius:99px;background:rgba(255,255,255,.06);overflow:hidden}
+  .bar-row .fill{height:100%;border-radius:99px;background:linear-gradient(90deg,var(--violet),var(--teal));}
+  .bar-row .n{font-family:var(--mono);color:var(--muted);text-align:right;font-size:11.5px}
+  .split{grid-template-columns:1fr 1fr;margin-bottom:14px}
+  table{width:100%;border-collapse:collapse;font-size:12.5px}
+  th{text-align:left;font-weight:600;color:var(--muted);font-size:10.5px;letter-spacing:.1em;
+    text-transform:uppercase;padding:0 8px 10px;border-bottom:1px solid var(--line)}
+  td{padding:10px 8px;border-bottom:1px solid rgba(255,255,255,.045);vertical-align:middle}
+  tr:last-child td{border-bottom:none}
+  .mono{font-family:var(--mono)}
+  .muted{color:var(--muted)}
+  .tag{display:inline-block;font-size:10.5px;padding:2px 8px;border-radius:99px;
+    border:1px solid var(--line);background:var(--panel-2);color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+  .empty{padding:26px 4px;color:var(--muted);font-size:13px;line-height:1.6}
+  footer{display:flex;justify-content:space-between;gap:14px;color:var(--muted);font-size:11.5px;
+    margin-top:22px;flex-wrap:wrap}
+  @media (max-width:860px){
+    .hero,.mid,.split{grid-template-columns:1fr}
+    .kpis{grid-template-columns:repeat(2,1fr)}
+    .big{font-size:42px}
+    .ring{height:190px}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="brand">
+      <div class="mark">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#0b0b12" stroke-width="2" stroke-linecap="round">
+          <path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12Z"/>
+          <path d="M4 4l16 16"/>
+        </svg>
+      </div>
+      <div>
+        <h1>T A P I S A N</h1>
+        <small>Penapis data peribadi · privacy accounting</small>
+      </div>
+    </div>
+    <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap">
+      <div class="pill-row" id="countries"></div>
+      <div class="status"><span class="dot"></span><span id="statusText">protecting</span></div>
+    </div>
+  </header>
+
+  <section class="grid hero">
+    <div class="card">
+      <h2>Sensitive data stopped</h2>
+      <div class="big" id="protectedChars">0 <small>chars</small></div>
+      <div class="sub" id="heroSub">Every character that would have reached a model provider and did not.</div>
+      <div class="legend" style="margin-top:18px">
+        <span><i style="background:var(--violet)"></i><span id="wouldSend">0</span> would have been sent</span>
+        <span><i style="background:var(--rose)"></i><span id="leaked">0</span> still detected</span>
+      </div>
+      <div class="hero-chips" id="heroChips"></div>
+    </div>
+    <div class="card" style="display:flex;align-items:center;justify-content:center">
+      <div class="ring">
+        <svg viewBox="0 0 120 120">
+          <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="#8b7bff"/><stop offset="100%" stop-color="#37e0c0"/>
+          </linearGradient></defs>
+          <circle class="bgc" cx="60" cy="60" r="52" fill="none" stroke-width="9"/>
+          <circle class="fg" id="ringFg" cx="60" cy="60" r="52" fill="none" stroke-width="9"
+            stroke-dasharray="326.7" stroke-dashoffset="326.7"/>
+        </svg>
+        <div class="ring-label"><div class="p" id="pct">—</div><div class="t">protected</div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="grid kpis">
+    <div class="card kpi"><div class="v" id="kRequests">0</div><div class="l">Requests inspected</div><div class="d" id="kHosts">—</div></div>
+    <div class="card kpi"><div class="v" id="kSpans">0</div><div class="l">Sensitive spans</div><div class="d" id="kTopEntity">—</div></div>
+    <div class="card kpi"><div class="v" id="kTokens">0</div><div class="l">Tokens avoided</div><div class="d">estimate · 4 chars/token</div></div>
+    <div class="card kpi"><div class="v" id="kLatency">0</div><div class="l">Avg overhead</div><div class="d" id="kLatencyNote">per inspected call</div></div>
+  </section>
+
+  <section class="grid mid">
+    <div class="card">
+      <h2>Traffic over time <span class="muted" style="text-transform:none;letter-spacing:0" id="windowLabel"></span></h2>
+      <svg class="chart" id="chart" viewBox="0 0 720 190" preserveAspectRatio="none">
+        <defs>
+          <linearGradient id="area" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#8b7bff" stop-opacity=".38"/>
+            <stop offset="100%" stop-color="#8b7bff" stop-opacity="0"/>
+          </linearGradient>
+        </defs>
+        <g id="gridlines"></g>
+        <path class="area" id="areaPath" d=""></path>
+        <path class="line" id="linePath" d=""></path>
+        <g id="bars"></g>
+      </svg>
+      <div class="legend">
+        <span><i style="background:var(--violet)"></i>sensitive chars</span>
+        <span><i style="background:var(--teal)"></i>requests</span>
+      </div>
+      <div class="chart-foot"><span id="chartStart">—</span><span id="chartMax">—</span><span id="chartEnd">—</span></div>
+    </div>
+    <div class="card">
+      <h2>What was caught</h2>
+      <div class="bars" id="entityBars"><div class="empty">No events yet. Route an agent through the proxy to populate this panel.</div></div>
+    </div>
+  </section>
+
+  <section class="grid split">
+    <div class="card">
+      <h2>By host</h2>
+      <table><thead><tr><th>Host</th><th>Requests</th><th>Spans</th></tr></thead><tbody id="hostRows"></tbody></table>
+      <div class="divider"></div>
+      <h2 style="margin-bottom:10px">By provider</h2>
+      <table><thead><tr><th>Provider</th><th>Requests</th><th>Protected</th></tr></thead><tbody id="providerRows"></tbody></table>
+    </div>
+    <div class="card">
+      <h2>By country pack</h2>
+      <table><thead><tr><th>Country</th><th>Findings</th><th>Share</th></tr></thead><tbody id="countryRows"></tbody></table>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>Recent inspections <span class="muted" style="text-transform:none;letter-spacing:0">metadata only — no prompt text is stored</span></h2>
+    <table>
+      <thead><tr><th>Time</th><th>Host</th><th>Provider</th><th>Entities</th><th>Protected</th><th>Leak</th><th>Latency</th></tr></thead>
+      <tbody id="recentRows"></tbody>
+    </table>
+    <div class="empty" id="recentEmpty" style="display:none">Nothing inspected yet.</div>
+  </section>
+
+  <footer>
+    <span>TAPISAN v1.4 · local-first · no prompt or response content is written to the stats database</span>
+    <span id="generated"></span>
+  </footer>
+</div>
+
+<script>
+const $ = (id) => document.getElementById(id);
+const fmt = (n) => Number(n||0).toLocaleString();
+const esc = (s) => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+
+function setText(id, value){ $(id).textContent = value; }
+
+function renderCountries(countries, config){
+  const el = $("countries");
+  el.innerHTML = "";
+  (countries||[]).forEach(c => {
+    const s = document.createElement("span");
+    s.className = "chip"; s.textContent = c;
+    el.appendChild(s);
+  });
+}
+
+function ring(pct){
+  const c = 2 * Math.PI * 52;
+  $("ringFg").setAttribute("stroke-dasharray", c.toFixed(1));
+  if (pct === null || pct === undefined) {
+    $("ringFg").setAttribute("stroke-dashoffset", c.toFixed(1));
+    setText("pct", "—");
+    return;
+  }
+  $("ringFg").setAttribute("stroke-dashoffset", (c * (1 - pct/100)).toFixed(1));
+  setText("pct", pct.toFixed(1) + "%");
+}
+
+function chart(series){
+  const svg = $("chart");
+  const W = 720, H = 190, pad = 8;
+  const bars = $("bars"); bars.innerHTML = "";
+  const grid = $("gridlines"); grid.innerHTML = "";
+  for (let i=0;i<4;i++){
+    const y = pad + (H - 2*pad) * i/3;
+    const l = document.createElementNS("http://www.w3.org/2000/svg","line");
+    l.setAttribute("x1",0); l.setAttribute("x2",W); l.setAttribute("y1",y); l.setAttribute("y2",y);
+    l.setAttribute("class","axis"); grid.appendChild(l);
+  }
+  if (!series || !series.length){
+    $("linePath").setAttribute("d","");
+    $("areaPath").setAttribute("d","");
+    return;
+  }
+  const maxS = Math.max(1, ...series.map(d=>d.sensitive_chars));
+  const maxR = Math.max(1, ...series.map(d=>d.requests));
+  const n = series.length;
+  const x = (i) => n === 1 ? W/2 : pad + (W - 2*pad) * i/(n-1);
+  const y = (v) => H - pad - (H - 2*pad) * (v / maxS);
+  const pts = series.map((d,i)=>[x(i), y(d.sensitive_chars)]);
+  const line = pts.map((p,i)=> (i? "L":"M") + p[0].toFixed(1) + " " + p[1].toFixed(1)).join(" ");
+  $("linePath").setAttribute("d", line);
+  $("areaPath").setAttribute("d", line + ` L ${x(n-1).toFixed(1)} ${H-pad} L ${x(0).toFixed(1)} ${H-pad} Z`);
+  const bw = Math.max(3, Math.min(18, (W - 2*pad) / n * 0.45));
+  series.forEach((d,i)=>{
+    const h = (H - 2*pad) * (d.requests / maxR);
+    const r = document.createElementNS("http://www.w3.org/2000/svg","rect");
+    r.setAttribute("x", (x(i)-bw/2).toFixed(1));
+    r.setAttribute("y", (H - pad - h).toFixed(1));
+    r.setAttribute("width", bw.toFixed(1));
+    r.setAttribute("height", Math.max(1,h).toFixed(1));
+    r.setAttribute("rx", "2");
+    r.setAttribute("class","bar");
+    bars.appendChild(r);
+  });
+}
+
+function bars(rows){
+  const el = $("entityBars");
+  if (!rows || !rows.length){
+    el.innerHTML = '<div class="empty">No sensitive entities detected in this window.</div>';
+    return;
+  }
+  const max = Math.max(...rows.map(r=>r.count));
+  el.innerHTML = rows.slice(0,9).map(r=>`
+    <div class="bar-row">
+      <div class="name" title="${esc(r.entity_type)}">${esc(r.entity_type)}</div>
+      <div class="track"><div class="fill" style="width:${(100*r.count/max).toFixed(1)}%"></div></div>
+      <div class="n">${fmt(r.count)}</div>
+    </div>`).join("");
+}
+
+function tableRows(id, rows, cols){
+  const el = $(id);
+  if (!rows || !rows.length){ el.innerHTML = `<tr><td colspan="${cols}" class="muted">No data</td></tr>`; return; }
+  el.innerHTML = rows.map(r => "<tr>" + Object.values(r).map(v=>`<td>${esc(v)}</td>`).join("") + "</tr>").join("");
+}
+
+function timeAgo(ts){
+  const d = new Date(ts); const s = Math.max(1, (Date.now()-d.getTime())/1000);
+  if (s < 60) return Math.floor(s)+"s ago";
+  if (s < 3600) return Math.floor(s/60)+"m ago";
+  if (s < 86400) return Math.floor(s/3600)+"h ago";
+  return Math.floor(s/86400)+"d ago";
+}
+
+async function load(){
+  try{
+    const [stats, cfg] = await Promise.all([
+      fetch("/api/stats?hours=24").then(r=>r.json()),
+      fetch("/api/config").then(r=>r.json())
+    ]);
+    const t = stats.totals || {};
+    $("protectedChars").innerHTML = fmt(t.protected_chars) + " <small>chars</small>";
+    setText("wouldSend", fmt(t.sensitive_chars) + " chars");
+    setText("leaked", fmt(t.residual_chars) + " chars");
+    ring(t.protection_pct === undefined ? null : t.protection_pct);
+    setText("kRequests", fmt(t.requests));
+    setText("kSpans", fmt(t.spans));
+    setText("kTokens", fmt(Math.round(t.tokens_masked_est||0)));
+    setText("kLatency", (t.latency_ms_avg||0).toFixed(1) + " ms");
+    setText("windowLabel", "· last " + (stats.window_hours||24) + "h");
+    setText("generated", "updated " + new Date(stats.generated_at).toLocaleTimeString());
+    setText("kHosts", (stats.by_host||[]).map(h=>h.host).slice(0,3).join(" · ") || "no traffic yet");
+    const top = (stats.by_entity||[])[0];
+    setText("kTopEntity", top ? ("top: " + top.entity_type) : "nothing detected");
+    renderCountries(cfg.countries, cfg);
+    chart(stats.series||[]);
+    bars(stats.by_entity||[]);
+    tableRows("hostRows", (stats.by_host||[]).map(h=>[h.host, fmt(h.requests), fmt(h.spans)]), 3);
+    tableRows("providerRows", (stats.by_provider||[]).map(p=>[p.provider, fmt(p.requests), fmt(p.chars)]), 3);
+    $("heroChips").innerHTML = (stats.by_entity||[]).slice(0,4)
+      .map(e=>`<span>${esc(e.entity_type)} · ${fmt(e.count)}</span>`).join("");
+    const s = stats.series || [];
+    if (s.length){
+      $("chartStart").textContent = new Date(s[0].ts).toLocaleTimeString([], {hour:"2-digit",minute:"2-digit"});
+      $("chartEnd").textContent = new Date(s[s.length-1].ts).toLocaleTimeString([], {hour:"2-digit",minute:"2-digit"});
+      $("chartMax").textContent = "peak " + fmt(Math.max(...s.map(d=>d.sensitive_chars))) + " chars";
+    } else {
+      $("chartStart").textContent = ""; $("chartEnd").textContent = ""; $("chartMax").textContent = "";
+    }
+    const total = (stats.by_country||[]).reduce((a,b)=>a+b.count,0) || 1;
+    tableRows("countryRows", (stats.by_country||[]).map(c=>[c.country, fmt(c.count), ((100*c.count/total).toFixed(1))+"%"]), 3);
+    const recent = stats.recent || [];
+    $("recentEmpty").style.display = recent.length ? "none" : "block";
+    $("recentRows").innerHTML = recent.map(r=>`
+      <tr>
+        <td class="muted">${esc(timeAgo(r.ts))}</td>
+        <td><span class="tag">${esc(r.host||"unknown")}</span></td>
+        <td class="muted mono">${esc(r.provider||"—")}</td>
+        <td>${esc(Object.keys(r.entities||{}).slice(0,3).join(", ")) || '<span class="muted">—</span>'}</td>
+        <td class="mono">${fmt(r.chars_masked)}</td>
+        <td class="mono ${r.residual_chars? 'bad':'up'}">${fmt(r.residual_chars)}</td>
+        <td class="mono muted">${(r.latency_ms||0).toFixed(0)}ms</td>
+      </tr>`).join("");
+    $("statusText").textContent = cfg.enabled ? "protecting" : "disabled";
+  }catch(e){
+    $("statusText").textContent = "proxy offline";
+  }
+}
+load();
+setInterval(load, 5000);
+</script>
+</body>
+</html>

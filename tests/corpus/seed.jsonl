@@ -1,0 +1,38 @@
+{"id": "my-001", "countries": "MY", "text": "Encik Ahmad bin Ali, NRIC 900101-14-5567, phone +60 12-345 6789.", "spans": [["PERSON", "Ahmad bin Ali"], ["MY_NRIC", "900101-14-5567"], ["MY_PHONE", "+60 12-345 6789"]]}
+{"id": "my-002", "countries": "MY", "text": "Puan Siti, IC 880322-10-6644, KWSP 12345678.", "spans": [["PERSON", "Siti"], ["MY_NRIC", "880322-10-6644"], ["MY_EPF", "12345678"]]}
+{"id": "my-003", "countries": "MY", "text": "Please transfer to Maybank account 514123456789 today.", "spans": [["MY_BANK_ACCOUNT", "514123456789"]]}
+{"id": "my-004", "countries": "MY", "text": "Email ahmad.ali@example.com or call 03-8888 9999.", "spans": [["EMAIL_ADDRESS", "ahmad.ali@example.com"], ["MY_PHONE", "03-8888 9999"]]}
+{"id": "my-005", "countries": "MY", "text": "The applicant is Muslim and has diabetes.", "spans": [["MY_RELIGION", "Muslim"], ["MY_HEALTH_INFO", "diabetes"]]}
+{"id": "my-006", "countries": "MY", "text": "The accused was charged in court with fraud.", "spans": [["MY_CRIMINAL_OFFENCE", "charged in court"]]}
+{"id": "my-007", "countries": "MY", "text": "She voted for PKR in the last election.", "spans": [["MY_POLITICAL_OPINION", "PKR"]]}
+{"id": "my-008", "countries": "MY", "text": "LHDN IG 1234567890", "spans": [["MY_TIN", "IG 1234567890"]]}
+{"id": "my-009", "countries": "MY", "text": "Passport A12345678 expires next year.", "spans": [["MY_PASSPORT", "A12345678"]]}
+{"id": "my-010", "countries": "MY", "text": "Order 12345678 shipped on 1 January.", "spans": []}
+{"id": "sg-001", "countries": "SG", "text": "Applicant S1234567D, mobile +65 9123 4567.", "spans": [["SG_NRIC_FIN", "S1234567D"], ["SG_PHONE", "+65 9123 4567"]]}
+{"id": "sg-002", "countries": "SG", "text": "FIN G1234567X, postal code 079903.", "spans": [["SG_NRIC_FIN", "G1234567X"], ["SG_POSTCODE", "079903"]]}
+{"id": "id-001", "countries": "ID", "text": "NIK 3175012508900001, phone 081234567890.", "spans": [["ID_NIK", "3175012508900001"], ["ID_PHONE", "081234567890"]]}
+{"id": "id-002", "countries": "ID", "text": "NPWP 09.254.294.3-407.000", "spans": [["ID_NPWP", "09.254.294.3-407.000"]]}
+{"id": "th-001", "countries": "TH", "text": "เลขบัตรประชาชน 1234567890121", "spans": [["TH_NATIONAL_ID", "1234567890121"]]}
+{"id": "ph-001", "countries": "PH", "text": "PhilSys 1234-5678-9012-3456 on file.", "spans": [["PH_PHILSYS", "1234-5678-9012-3456"]]}
+{"id": "ph-002", "countries": "PH", "text": "TIN 123-456-789 for the company.", "spans": [["PH_TIN", "123-456-789"]]}
+{"id": "in-001", "countries": "IN", "text": "Aadhaar 2345 6789 0124", "spans": [["IN_AADHAAR", "2345 6789 0124"]]}
+{"id": "in-002", "countries": "IN", "text": "PAN ABCPE1234F", "spans": [["IN_PAN", "ABCPE1234F"]]}
+{"id": "us-001", "countries": "US", "text": "SSN 123-45-6789 and EIN 12-3456789.", "spans": [["US_SSN", "123-45-6789"], ["US_EIN", "12-3456789"]]}
+{"id": "us-002", "countries": "US", "text": "Routing 021000021 for the account.", "spans": [["US_ROUTING", "021000021"]]}
+{"id": "gb-001", "countries": "GB", "text": "NINO AB123456C on the form.", "spans": [["UK_NINO", "AB123456C"]]}
+{"id": "gb-002", "countries": "GB", "text": "NHS number 943 476 5919.", "spans": [["UK_NHS_NUMBER", "943 476 5919"]]}
+{"id": "gb-003", "countries": "GB", "text": "Sort code 20-00-00 for the transfer.", "spans": [["UK_SORT_CODE", "20-00-00"]]}
+{"id": "au-001", "countries": "AU", "text": "TFN 123 456 782", "spans": [["AU_TFN", "123 456 782"]]}
+{"id": "au-002", "countries": "AU", "text": "ABN 51 824 753 556", "spans": [["AU_ABN", "51 824 753 556"]]}
+{"id": "eu-001", "countries": "EU", "text": "IBAN GB82 WEST 1234 5698 7654 32", "spans": [["IBAN_CODE", "GB82 WEST 1234 5698 7654 32"]]}
+{"id": "eu-002", "countries": "EU", "text": "VAT DE123456789 on the invoice.", "spans": [["DE_VAT", "DE123456789"]]}
+{"id": "gen-001", "countries": "MY", "text": "Card 4111 1111 1111 1111 expires soon.", "spans": [["CREDIT_CARD", "4111 1111 1111 1111"]]}
+{"id": "gen-002", "countries": "MY", "text": "OPENAI_API_KEY=sk-proj-abcdefghijklmnopqrstuvwxyz1234567890", "spans": [["OPENAI_KEY", "sk-proj-abcdefghijklmnopqrstuvwxyz1234567890"]]}
+{"id": "gen-003", "countries": "MY", "text": "Bearer eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiIxMjM0NTY3ODkwIn0.dozjgNryP4J3jVmNHl0w5N_XgL0n3I9PlFUP0THsR8U", "spans": [["JWT", "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiIxMjM0NTY3ODkwIn0.dozjgNryP4J3jVmNHl0w5N_XgL0n3I9PlFUP0THsR8U"]]}
+{"id": "gen-004", "countries": "MY", "text": "Server 192.168.1.20 is down.", "spans": [["IP_ADDRESS", "192.168.1.20"]]}
+{"id": "gen-005", "countries": "MY", "text": "Dr Tan Wei Ming will see you now.", "spans": [["PERSON", "Tan Wei Ming"]]}
+{"id": "neg-001", "countries": "MY", "text": "The meeting is at 3pm in Room 12.", "spans": []}
+{"id": "neg-002", "countries": "MY", "text": "Version 2.4.1 deployed to 3 nodes.", "spans": []}
+{"id": "neg-003", "countries": "MY", "text": "Invoice total RM 12,345.67 payable today.", "spans": []}
+{"id": "neg-004", "countries": "MY", "text": "The code ABCDE1234X is invalid.", "spans": []}
+{"id": "neg-005", "countries": "MY", "text": "Reference 12345678 was archived.", "spans": []}

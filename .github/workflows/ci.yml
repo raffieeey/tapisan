@@ -1,0 +1,79 @@
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.11", "3.12", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Install OCR runtime
+        run: sudo apt-get update && sudo apt-get install -y tesseract-ocr
+      - name: Install
+        run: |
+          python -m pip install --upgrade pip
+          pip install -e ".[test,crypto,image,structured]" "ruff==0.17.5"
+      - name: Unit and integration tests
+        run: pytest -q
+      - name: Lint
+        run: python -m ruff check src tests
+      - name: Seed corpus (offset-matched, fails below 95% F1)
+        run: python bench/run.py --min-f1 0.95
+      - name: Holdout corpus
+        run: python bench/run.py --corpus tests/corpus/holdout.jsonl --min-f1 0.95
+
+  wheel:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Build wheel
+        run: |
+          python -m pip install --upgrade pip build
+          python -m build --wheel -o dist
+      - name: Install into a clean venv
+        run: |
+          python -m venv /tmp/tapisan
+          /tmp/tapisan/bin/pip install dist/*.whl
+          /tmp/tapisan/bin/tapisan --version
+      - name: Install integrations from the wheel
+        run: |
+          /tmp/tapisan/bin/tapisan install hermes --apply --path /tmp/tapisan-int
+          test -f /tmp/tapisan-int/plugin.yaml
+          test -f /tmp/tapisan-int/_vendor/tapisan/__init__.py
+          /tmp/tapisan/bin/tapisan install claude-code --apply --path /tmp/tapisan-claude
+          test -f /tmp/tapisan-claude/.claude-plugin/plugin.json
+
+  manifests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate integration manifests
+        run: |
+          python - <<'PY'
+          import json, pathlib, sys
+          for path in [
+              "integrations/claude-code/.claude-plugin/plugin.json",
+              "integrations/hermes/tapisan_plugin/plugin.yaml",
+          ]:
+              p = pathlib.Path(path)
+              if not p.exists():
+                  sys.exit(f"missing {path}")
+          json.loads(pathlib.Path("integrations/claude-code/.claude-plugin/plugin.json").read_text())
+          print("manifests present and JSON parses")
+          PY

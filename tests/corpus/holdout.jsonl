@@ -1,0 +1,16 @@
+{"id": "h-001", "countries": "SG", "text": "nric s1234567d is on the form.", "note": "lower case input", "spans": [["SG_NRIC_FIN", "s1234567d"]]}
+{"id": "h-002", "countries": "MY", "text": "MR AHMAD BIN ALI attended the meeting.", "note": "all caps name", "spans": [["PERSON", "AHMAD BIN ALI"]]}
+{"id": "h-003", "countries": "MY", "text": "Ahmad bin Ali applied for the loan.", "note": "name without title", "spans": [["PERSON", "Ahmad bin Ali"]]}
+{"id": "h-004", "countries": "MY", "text": "Call +60 12 345 6789 after lunch.", "note": "double space in phone", "spans": [["MY_PHONE", "+60 12 345 6789"]]}
+{"id": "h-005", "countries": "US", "text": "SSN 123456789 without dashes.", "note": "unformatted SSN", "spans": [["US_SSN", "123456789"]]}
+{"id": "h-006", "countries": "MY", "text": "NRIC: 900101145567", "note": "unformatted NRIC", "spans": [["MY_NRIC", "900101145567"]]}
+{"id": "h-007", "countries": "IN", "text": "Aadhaar 2345-6789-0124", "note": "hyphenated Aadhaar", "spans": [["IN_AADHAAR", "2345-6789-0124"]]}
+{"id": "h-008", "countries": "GB", "text": "NHS 9434765919", "note": "unformatted NHS", "spans": [["UK_NHS_NUMBER", "9434765919"]]}
+{"id": "h-009", "countries": "EU", "text": "IBAN GB29NWBK60161331926819", "note": "unformatted IBAN", "spans": [["IBAN_CODE", "GB29NWBK60161331926819"]]}
+{"id": "h-010", "countries": "MY", "text": "Card 4111111111111111 was declined.", "note": "unformatted card", "spans": [["CREDIT_CARD", "4111111111111111"]]}
+{"id": "h-011", "countries": "MY", "text": "email: AHMAD@EXAMPLE.COM", "note": "upper case email", "spans": [["EMAIL_ADDRESS", "AHMAD@EXAMPLE.COM"]]}
+{"id": "h-012", "countries": "AU", "text": "TFN 123456782", "note": "unformatted TFN", "spans": [["AU_TFN", "123456782"]]}
+{"id": "h-013", "countries": "AU", "text": "ABN 51824753556", "note": "unformatted ABN", "spans": [["AU_ABN", "51824753556"]]}
+{"id": "h-014", "countries": "MY", "text": "MyKad 900101-14-5567 belongs to him.", "note": "unlisted context synonym", "spans": [["MY_NRIC", "900101-14-5567"]]}
+{"id": "h-015", "countries": "MY", "text": "Please call 03-8888 9999 tomorrow.", "note": "landline; now classified by MY pack", "spans": [["MY_PHONE", "03-8888 9999"]]}
+{"id": "h-016", "countries": "MY", "text": "IC No. 900101-14-5567", "note": "IC No. label", "spans": [["MY_NRIC", "900101-14-5567"]]}

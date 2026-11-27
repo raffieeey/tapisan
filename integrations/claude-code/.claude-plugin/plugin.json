@@ -1,0 +1,12 @@
+{
+  "$schema": "https://anthropic.com/claude-code/plugin.schema.json",
+  "name": "tapisan",
+  "version": "1.4.6",
+  "description": "Local-first PII firewall: redacts personal data before it reaches the model, restores it in the answer, and reports what was protected.",
+  "author": {
+    "name": "TAPISAN contributors"
+  },
+  "commands": ["./commands/tapisan.md"],
+  "skills": ["./skills"],
+  "hooks": "./hooks/hooks.json"
+}

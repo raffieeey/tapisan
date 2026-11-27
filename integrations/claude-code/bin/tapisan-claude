@@ -1,0 +1,24 @@
+#!/usr/bin/env bash
+# Launch Claude Code behind the TAPISAN proxy.
+#
+#   tapisan serve &          # once
+#   tapisan-claude           # every session
+#
+# All traffic goes to the local proxy, which redacts outbound payloads,
+# rehydrates responses, and records counters for the dashboard.
+set -euo pipefail
+
+PORT="${TAPISAN_PORT:-8787}"
+BASE="http://127.0.0.1:${PORT}"
+
+if ! curl -sf --max-time 2 "${BASE}/healthz" >/dev/null 2>&1; then
+  echo "TAPISAN: no proxy on ${BASE}. Start it with: tapisan serve" >&2
+  exit 1
+fi
+
+export ANTHROPIC_BASE_URL="${BASE}/anthropic"
+
+# Load the plugin from this installation so its hook, command and skill are
+# active. Without --plugin-dir Claude Code never registers them.
+PLUGIN_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+exec claude --plugin-dir "${PLUGIN_DIR}" "$@"

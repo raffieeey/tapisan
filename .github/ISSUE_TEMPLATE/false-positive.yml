@@ -1,0 +1,33 @@
+name: Over-redaction
+description: Something was masked that is not personal data
+labels: [false-positive]
+body:
+  - type: input
+    id: country
+    attributes:
+      label: Country pack
+      placeholder: MY
+    validations:
+      required: true
+  - type: textarea
+    id: text
+    attributes:
+      label: Text where the wrong thing was masked
+      description: Synthetic values only. Say which words were masked and what they are.
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: impact
+    attributes:
+      label: What it broke
+      description: A redacted key in a config file and a redacted name in prose matter differently.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: Output of `tapisan --version`
+    validations:
+      required: true

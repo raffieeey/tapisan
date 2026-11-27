@@ -1,0 +1,11 @@
+name: tapisan
+version: 1.4.6
+description: "Local-first PII detection, pseudonymisation and response re-identification for every model call. Ships a /tapisan command and a statistics dashboard."
+author: "TAPISAN contributors"
+provides_middleware:
+  - llm_request
+  - llm_execution
+provides_hooks:
+  - post_tool_call
+provides_commands:
+  - tapisan

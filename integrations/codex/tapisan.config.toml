@@ -1,0 +1,33 @@
+# TAPISAN profile for OpenAI Codex CLI.
+#
+# Install:
+#   cp tapisan.config.toml ~/.codex/tapisan.config.toml
+#   tapisan serve --openai-base https://chatgpt.com/backend-api/codex &
+#   codex -p tapisan
+#
+# `-p tapisan` layers this file on top of ~/.codex/config.toml, so your existing
+# settings are untouched. Remove the profile to disable TAPISAN.
+
+model_provider = "tapisan"
+model = "gpt-6.1-sol"
+
+# Keep the model request as inspectable JSON rather than a compressed body.
+[features]
+enable_request_compression = false
+
+[model_providers.tapisan]
+name = "TAPISAN local proxy"
+base_url = "http://127.0.0.1:8787/openai"
+wire_api = "responses"
+# Reuse the ChatGPT/OpenAI login Codex already holds. The proxy forwards the
+# Authorization header unchanged and never stores it.
+requires_openai_auth = true
+
+# If you authenticate with an API key instead of a ChatGPT login, replace the
+# line above with:
+# env_key = "OPENAI_API_KEY"
+# Also use base_url = "http://127.0.0.1:8787/openai/v1" and the default
+# OpenAI API upstream for that API-key route; it is not ChatGPT-plan billing.
+#
+# Codex 0.160+ removed wire_api = "chat"; the proxy supports the Responses API,
+# including response.output_text.delta streaming.

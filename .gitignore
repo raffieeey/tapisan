@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Local data: never commit a vault or a stats database
+*.db
+*.db-wal
+*.db-shm
+.tapisan/
+tapisan.db
+
+# Integrations install artefacts
+integrations/*/_vendor/
+**/__pycache__/
+
+# Editors
+.idea/
+.vscode/
+*.swp
+.DS_Store

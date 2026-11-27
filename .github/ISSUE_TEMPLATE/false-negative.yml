@@ -1,0 +1,38 @@
+name: Missed personal data
+description: The detector let through something it should have caught
+labels: [false-negative]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use synthetic values only. Do not paste a real NRIC, phone number, bank
+        account or address. Replace digits and letters so the shape survives but
+        the value does not identify anyone.
+  - type: input
+    id: country
+    attributes:
+      label: Country pack
+      placeholder: MY
+    validations:
+      required: true
+  - type: textarea
+    id: text
+    attributes:
+      label: Synthetic text that was missed
+      description: Leave the surrounding words in. Context is often why a value is missed.
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What should have been detected, and as what entity type
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: Output of `tapisan --version`
+    validations:
+      required: true

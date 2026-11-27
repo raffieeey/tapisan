@@ -1,0 +1,187 @@
+{
+  "by_group": {
+    "hard-negative": {
+      "documents": 22,
+      "f1": 0.0,
+      "fn": 0,
+      "fp": 17,
+      "gold_spans": 0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "tp": 0
+    },
+    "linebreak": {
+      "documents": 8,
+      "f1": 0.5454545454545454,
+      "fn": 5,
+      "fp": 0,
+      "gold_spans": 8,
+      "precision": 1.0,
+      "recall": 0.375,
+      "tp": 3
+    },
+    "multiple": {
+      "documents": 2,
+      "f1": 1.0,
+      "fn": 0,
+      "fp": 0,
+      "gold_spans": 6,
+      "precision": 1.0,
+      "recall": 1.0,
+      "tp": 6
+    },
+    "nric-invalid": {
+      "documents": 24,
+      "f1": 0.0,
+      "fn": 0,
+      "fp": 0,
+      "gold_spans": 0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "tp": 0
+    },
+    "nric-leap": {
+      "documents": 4,
+      "f1": 1.0,
+      "fn": 0,
+      "fp": 0,
+      "gold_spans": 4,
+      "precision": 1.0,
+      "recall": 1.0,
+      "tp": 4
+    },
+    "nric-place": {
+      "documents": 63,
+      "f1": 1.0,
+      "fn": 0,
+      "fp": 0,
+      "gold_spans": 63,
+      "precision": 1.0,
+      "recall": 1.0,
+      "tp": 63
+    },
+    "ocr": {
+      "documents": 12,
+      "f1": 0.0,
+      "fn": 12,
+      "fp": 0,
+      "gold_spans": 12,
+      "precision": 0.0,
+      "recall": 0.0,
+      "tp": 0
+    },
+    "phone-fixed": {
+      "documents": 28,
+      "f1": 1.0,
+      "fn": 0,
+      "fp": 0,
+      "gold_spans": 28,
+      "precision": 1.0,
+      "recall": 1.0,
+      "tp": 28
+    },
+    "phone-invalid": {
+      "documents": 7,
+      "f1": 0.0,
+      "fn": 0,
+      "fp": 0,
+      "gold_spans": 0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "tp": 0
+    },
+    "phone-mobile": {
+      "documents": 20,
+      "f1": 1.0,
+      "fn": 0,
+      "fp": 0,
+      "gold_spans": 20,
+      "precision": 1.0,
+      "recall": 1.0,
+      "tp": 20
+    },
+    "ssm-invalid": {
+      "documents": 6,
+      "f1": 0.0,
+      "fn": 0,
+      "fp": 0,
+      "gold_spans": 0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "tp": 0
+    },
+    "ssm-new": {
+      "documents": 18,
+      "f1": 1.0,
+      "fn": 0,
+      "fp": 0,
+      "gold_spans": 18,
+      "precision": 1.0,
+      "recall": 1.0,
+      "tp": 18
+    },
+    "ssm-old-company": {
+      "documents": 5,
+      "f1": 1.0,
+      "fn": 0,
+      "fp": 0,
+      "gold_spans": 5,
+      "precision": 1.0,
+      "recall": 1.0,
+      "tp": 5
+    },
+    "ssm-old-llp": {
+      "documents": 3,
+      "f1": 1.0,
+      "fn": 0,
+      "fp": 0,
+      "gold_spans": 3,
+      "precision": 1.0,
+      "recall": 1.0,
+      "tp": 3
+    },
+    "ssm-old-rob": {
+      "documents": 5,
+      "f1": 0.0,
+      "fn": 5,
+      "fp": 0,
+      "gold_spans": 5,
+      "precision": 0.0,
+      "recall": 0.0,
+      "tp": 0
+    }
+  },
+  "command": "python bench/record_challenge.py",
+  "corpus": {
+    "documents": 227,
+    "gold_spans": 172,
+    "path": "tests/corpus/malaysia_challenge/challenge.jsonl",
+    "sha256": "c0db63fc2057ffe256bbcfb1df7d1e33500712030b81e0b64534c64cd063f2fd"
+  },
+  "detection_source_method": "import-time import graph of tapisan.analyzer, excluding src/tapisan/__init__.py (see detection_sources in bench/record_challenge.py)",
+  "detection_source_sha256": {
+    "src/tapisan/analyzer/__init__.py": "2641b3e3ed7305969d35f8dac1fabf606844b984c02590b2ae0c826db6e07322",
+    "src/tapisan/analyzer/context_model.py": "63bb098cfd139cb9322b1d30cacc0455782a6d0b0c1e8444e574285267722505",
+    "src/tapisan/analyzer/countries.py": "8ca4cc0adc99df395a8ca3c2f563d6270e5d89871f3b9b7bc282c35dfc421bf2",
+    "src/tapisan/analyzer/engine.py": "7bcacac6467f672168608b35f3cbf213de99a4dd72a7681359e7b460676efdf4",
+    "src/tapisan/analyzer/recognizers/__init__.py": "f0731e6106ed9867a1151b7a03079b72b7a80413c32d5e88f404407e19a61124",
+    "src/tapisan/analyzer/recognizers/base.py": "7a3cf0dde5dbe1de0ae860f946a377c1282cd8fe4be06a7dc3668f042b1663d3",
+    "src/tapisan/analyzer/recognizers/generic.py": "ea38d3dac9332d338ca23e966d4ad00e7da42df7f86acfa5f79fa6c92789cd4b",
+    "src/tapisan/analyzer/recognizers/malaysia.py": "a911f06afbfebbc8a5d7e53de366d41c2524a8838ae3428d74ca46eba4ed9d7d",
+    "src/tapisan/analyzer/recognizers/person.py": "62342ce088d98fa465137127e7783a4660897da22c8b055704bc387dc1b06c06",
+    "src/tapisan/context.py": "9d11a728a17f856124171ccb7492d51dd9daa7f3c8ff455c8bfc143464f0c07f",
+    "src/tapisan/types.py": "e4b8757500f45d6c9db2c5c0010fb0d4ca01b26ce523a08bf33377d51ee54cfb",
+    "src/tapisan/validators.py": "d689928b9340fd436d07bafb08c268af3277d2bfdc91fdf5e253f8c80f2f1412"
+  },
+  "method": "Exact entity/start/end span match; group is the document id before its final hyphen; MY locale, threshold 0.5; generic PHONE_NUMBER -> MY_PHONE.",
+  "overall": {
+    "f1": 0.8849557522123894,
+    "fn": 22,
+    "fp": 17,
+    "precision": 0.8982035928143712,
+    "recall": 0.872093023255814,
+    "tp": 150
+  },
+  "recorded_at_utc": "2026-11-26T22:08:09Z",
+  "schema_version": 2
+}

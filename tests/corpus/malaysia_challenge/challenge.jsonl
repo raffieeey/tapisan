@@ -1,0 +1,227 @@
+{"id":"nric-place-001","text":"Synthetic MyKad field: 700101-01-4000.","spans":[{"entity_type":"MY_NRIC","start":23,"end":37}]}
+{"id":"nric-place-002","text":"No. KP rekaan: 710202024007.","spans":[{"entity_type":"MY_NRIC","start":15,"end":27}]}
+{"id":"nric-place-003","text":"Rekod simulasi \u2014 IC: 720303 03 4014.","spans":[{"entity_type":"MY_NRIC","start":21,"end":35}]}
+{"id":"nric-place-004","text":"Synthetic MyKad field: 730404-04-4021.","spans":[{"entity_type":"MY_NRIC","start":23,"end":37}]}
+{"id":"nric-place-005","text":"No. KP rekaan: 740505054028.","spans":[{"entity_type":"MY_NRIC","start":15,"end":27}]}
+{"id":"nric-place-006","text":"Rekod simulasi \u2014 IC: 750606 06 4035.","spans":[{"entity_type":"MY_NRIC","start":21,"end":35}]}
+{"id":"nric-place-007","text":"Synthetic MyKad field: 760707-07-4042.","spans":[{"entity_type":"MY_NRIC","start":23,"end":37}]}
+{"id":"nric-place-008","text":"No. KP rekaan: 770808084049.","spans":[{"entity_type":"MY_NRIC","start":15,"end":27}]}
+{"id":"nric-place-009","text":"Rekod simulasi \u2014 IC: 780909 09 4056.","spans":[{"entity_type":"MY_NRIC","start":21,"end":35}]}
+{"id":"nric-place-010","text":"Synthetic MyKad field: 791010-10-4063.","spans":[{"entity_type":"MY_NRIC","start":23,"end":37}]}
+{"id":"nric-place-011","text":"No. KP rekaan: 801111114070.","spans":[{"entity_type":"MY_NRIC","start":15,"end":27}]}
+{"id":"nric-place-012","text":"Rekod simulasi \u2014 IC: 811212 12 4077.","spans":[{"entity_type":"MY_NRIC","start":21,"end":35}]}
+{"id":"nric-place-013","text":"Synthetic MyKad field: 820113-13-4084.","spans":[{"entity_type":"MY_NRIC","start":23,"end":37}]}
+{"id":"nric-place-014","text":"No. KP rekaan: 830214144091.","spans":[{"entity_type":"MY_NRIC","start":15,"end":27}]}
+{"id":"nric-place-015","text":"Rekod simulasi \u2014 IC: 840315 15 4098.","spans":[{"entity_type":"MY_NRIC","start":21,"end":35}]}
+{"id":"nric-place-016","text":"Synthetic MyKad field: 850416-16-4105.","spans":[{"entity_type":"MY_NRIC","start":23,"end":37}]}
+{"id":"nric-place-017","text":"No. KP rekaan: 860517214112.","spans":[{"entity_type":"MY_NRIC","start":15,"end":27}]}
+{"id":"nric-place-018","text":"Rekod simulasi \u2014 IC: 870618 25 4119.","spans":[{"entity_type":"MY_NRIC","start":21,"end":35}]}
+{"id":"nric-place-019","text":"Synthetic MyKad field: 880719-29-4126.","spans":[{"entity_type":"MY_NRIC","start":23,"end":37}]}
+{"id":"nric-place-020","text":"No. KP rekaan: 890820304133.","spans":[{"entity_type":"MY_NRIC","start":15,"end":27}]}
+{"id":"nric-place-021","text":"Rekod simulasi \u2014 IC: 900921 31 4140.","spans":[{"entity_type":"MY_NRIC","start":21,"end":35}]}
+{"id":"nric-place-022","text":"Synthetic MyKad field: 911022-33-4147.","spans":[{"entity_type":"MY_NRIC","start":23,"end":37}]}
+{"id":"nric-place-023","text":"No. KP rekaan: 921123354154.","spans":[{"entity_type":"MY_NRIC","start":15,"end":27}]}
+{"id":"nric-place-024","text":"Rekod simulasi \u2014 IC: 931224 39 4161.","spans":[{"entity_type":"MY_NRIC","start":21,"end":35}]}
+{"id":"nric-place-025","text":"Synthetic MyKad field: 940125-40-4168.","spans":[{"entity_type":"MY_NRIC","start":23,"end":37}]}
+{"id":"nric-place-026","text":"No. KP rekaan: 950226444175.","spans":[{"entity_type":"MY_NRIC","start":15,"end":27}]}
+{"id":"nric-place-027","text":"Rekod simulasi \u2014 IC: 960327 46 4182.","spans":[{"entity_type":"MY_NRIC","start":21,"end":35}]}
+{"id":"nric-place-028","text":"Synthetic MyKad field: 970401-49-4189.","spans":[{"entity_type":"MY_NRIC","start":23,"end":37}]}
+{"id":"nric-place-029","text":"No. KP rekaan: 980502534196.","spans":[{"entity_type":"MY_NRIC","start":15,"end":27}]}
+{"id":"nric-place-030","text":"Rekod simulasi \u2014 IC: 700603 57 4203.","spans":[{"entity_type":"MY_NRIC","start":21,"end":35}]}
+{"id":"nric-place-031","text":"Synthetic MyKad field: 710704-58-4210.","spans":[{"entity_type":"MY_NRIC","start":23,"end":37}]}
+{"id":"nric-place-032","text":"No. KP rekaan: 720805594217.","spans":[{"entity_type":"MY_NRIC","start":15,"end":27}]}
+{"id":"nric-place-033","text":"Rekod simulasi \u2014 IC: 730906 60 4224.","spans":[{"entity_type":"MY_NRIC","start":21,"end":35}]}
+{"id":"nric-place-034","text":"Synthetic MyKad field: 741007-61-4231.","spans":[{"entity_type":"MY_NRIC","start":23,"end":37}]}
+{"id":"nric-place-035","text":"No. KP rekaan: 751108624238.","spans":[{"entity_type":"MY_NRIC","start":15,"end":27}]}
+{"id":"nric-place-036","text":"Rekod simulasi \u2014 IC: 761209 63 4245.","spans":[{"entity_type":"MY_NRIC","start":21,"end":35}]}
+{"id":"nric-place-037","text":"Synthetic MyKad field: 770110-64-4252.","spans":[{"entity_type":"MY_NRIC","start":23,"end":37}]}
+{"id":"nric-place-038","text":"No. KP rekaan: 780211654259.","spans":[{"entity_type":"MY_NRIC","start":15,"end":27}]}
+{"id":"nric-place-039","text":"Rekod simulasi \u2014 IC: 790312 66 4266.","spans":[{"entity_type":"MY_NRIC","start":21,"end":35}]}
+{"id":"nric-place-040","text":"Synthetic MyKad field: 800413-67-4273.","spans":[{"entity_type":"MY_NRIC","start":23,"end":37}]}
+{"id":"nric-place-041","text":"No. KP rekaan: 810514684280.","spans":[{"entity_type":"MY_NRIC","start":15,"end":27}]}
+{"id":"nric-place-042","text":"Rekod simulasi \u2014 IC: 820615 71 4287.","spans":[{"entity_type":"MY_NRIC","start":21,"end":35}]}
+{"id":"nric-place-043","text":"Synthetic MyKad field: 830716-72-4294.","spans":[{"entity_type":"MY_NRIC","start":23,"end":37}]}
+{"id":"nric-place-044","text":"No. KP rekaan: 840817744301.","spans":[{"entity_type":"MY_NRIC","start":15,"end":27}]}
+{"id":"nric-place-045","text":"Rekod simulasi \u2014 IC: 850918 75 4308.","spans":[{"entity_type":"MY_NRIC","start":21,"end":35}]}
+{"id":"nric-place-046","text":"Synthetic MyKad field: 861019-76-4315.","spans":[{"entity_type":"MY_NRIC","start":23,"end":37}]}
+{"id":"nric-place-047","text":"No. KP rekaan: 871120774322.","spans":[{"entity_type":"MY_NRIC","start":15,"end":27}]}
+{"id":"nric-place-048","text":"Rekod simulasi \u2014 IC: 881221 78 4329.","spans":[{"entity_type":"MY_NRIC","start":21,"end":35}]}
+{"id":"nric-place-049","text":"Synthetic MyKad field: 890122-79-4336.","spans":[{"entity_type":"MY_NRIC","start":23,"end":37}]}
+{"id":"nric-place-050","text":"No. KP rekaan: 900223824343.","spans":[{"entity_type":"MY_NRIC","start":15,"end":27}]}
+{"id":"nric-place-051","text":"Rekod simulasi \u2014 IC: 910324 83 4350.","spans":[{"entity_type":"MY_NRIC","start":21,"end":35}]}
+{"id":"nric-place-052","text":"Synthetic MyKad field: 920425-84-4357.","spans":[{"entity_type":"MY_NRIC","start":23,"end":37}]}
+{"id":"nric-place-053","text":"No. KP rekaan: 930526854364.","spans":[{"entity_type":"MY_NRIC","start":15,"end":27}]}
+{"id":"nric-place-054","text":"Rekod simulasi \u2014 IC: 940627 86 4371.","spans":[{"entity_type":"MY_NRIC","start":21,"end":35}]}
+{"id":"nric-place-055","text":"Synthetic MyKad field: 950701-87-4378.","spans":[{"entity_type":"MY_NRIC","start":23,"end":37}]}
+{"id":"nric-place-056","text":"No. KP rekaan: 960802884385.","spans":[{"entity_type":"MY_NRIC","start":15,"end":27}]}
+{"id":"nric-place-057","text":"Rekod simulasi \u2014 IC: 970903 89 4392.","spans":[{"entity_type":"MY_NRIC","start":21,"end":35}]}
+{"id":"nric-place-058","text":"Synthetic MyKad field: 981004-90-4399.","spans":[{"entity_type":"MY_NRIC","start":23,"end":37}]}
+{"id":"nric-place-059","text":"No. KP rekaan: 701105914406.","spans":[{"entity_type":"MY_NRIC","start":15,"end":27}]}
+{"id":"nric-place-060","text":"Rekod simulasi \u2014 IC: 711206 92 4413.","spans":[{"entity_type":"MY_NRIC","start":21,"end":35}]}
+{"id":"nric-place-061","text":"Synthetic MyKad field: 720107-93-4420.","spans":[{"entity_type":"MY_NRIC","start":23,"end":37}]}
+{"id":"nric-place-062","text":"No. KP rekaan: 730208984427.","spans":[{"entity_type":"MY_NRIC","start":15,"end":27}]}
+{"id":"nric-place-063","text":"Rekod simulasi \u2014 IC: 740309 99 4434.","spans":[{"entity_type":"MY_NRIC","start":21,"end":35}]}
+{"id":"nric-leap-001","text":"Synthetic NRIC: 000229-10-5101.","spans":[{"entity_type":"MY_NRIC","start":16,"end":30}]}
+{"id":"nric-leap-002","text":"Synthetic NRIC: 040229-10-5102.","spans":[{"entity_type":"MY_NRIC","start":16,"end":30}]}
+{"id":"nric-leap-003","text":"Synthetic NRIC: 960229-10-5103.","spans":[{"entity_type":"MY_NRIC","start":16,"end":30}]}
+{"id":"nric-leap-004","text":"Synthetic NRIC: 880229-10-5104.","spans":[{"entity_type":"MY_NRIC","start":16,"end":30}]}
+{"id":"nric-invalid-001","text":"Rejected mock NRIC (invalid date or place code): 010229-14-6300.","spans":[]}
+{"id":"nric-invalid-002","text":"Rejected mock NRIC (invalid date or place code): 990229-14-6301.","spans":[]}
+{"id":"nric-invalid-003","text":"Rejected mock NRIC (invalid date or place code): 001332-14-6302.","spans":[]}
+{"id":"nric-invalid-004","text":"Rejected mock NRIC (invalid date or place code): 000000-14-6303.","spans":[]}
+{"id":"nric-invalid-005","text":"Rejected mock NRIC (invalid date or place code): 930431-14-6304.","spans":[]}
+{"id":"nric-invalid-006","text":"Rejected mock NRIC (invalid date or place code): 941131-14-6305.","spans":[]}
+{"id":"nric-invalid-007","text":"Rejected mock NRIC (invalid date or place code): 971300-14-6306.","spans":[]}
+{"id":"nric-invalid-008","text":"Rejected mock NRIC (invalid date or place code): 890231-14-6307.","spans":[]}
+{"id":"nric-invalid-009","text":"Rejected mock NRIC (invalid date or place code): 850030-14-6308.","spans":[]}
+{"id":"nric-invalid-010","text":"Rejected mock NRIC (invalid date or place code): 921231-00-6309.","spans":[]}
+{"id":"nric-invalid-011","text":"Rejected mock MyKad (unlisted place code): 870524-00-7481.","spans":[]}
+{"id":"nric-invalid-012","text":"Rejected mock MyKad (unlisted place code): 870524-17-7481.","spans":[]}
+{"id":"nric-invalid-013","text":"Rejected mock MyKad (unlisted place code): 870524-18-7481.","spans":[]}
+{"id":"nric-invalid-014","text":"Rejected mock MyKad (unlisted place code): 870524-19-7481.","spans":[]}
+{"id":"nric-invalid-015","text":"Rejected mock MyKad (unlisted place code): 870524-20-7481.","spans":[]}
+{"id":"nric-invalid-016","text":"Rejected mock MyKad (unlisted place code): 870524-69-7481.","spans":[]}
+{"id":"nric-invalid-017","text":"Rejected mock MyKad (unlisted place code): 870524-70-7481.","spans":[]}
+{"id":"nric-invalid-018","text":"Rejected mock MyKad (unlisted place code): 870524-73-7481.","spans":[]}
+{"id":"nric-invalid-019","text":"Rejected mock MyKad (unlisted place code): 870524-80-7481.","spans":[]}
+{"id":"nric-invalid-020","text":"Rejected mock MyKad (unlisted place code): 870524-81-7481.","spans":[]}
+{"id":"nric-invalid-021","text":"Rejected mock MyKad (unlisted place code): 870524-94-7481.","spans":[]}
+{"id":"nric-invalid-022","text":"Rejected mock MyKad (unlisted place code): 870524-95-7481.","spans":[]}
+{"id":"nric-invalid-023","text":"Rejected mock MyKad (unlisted place code): 870524-96-7481.","spans":[]}
+{"id":"nric-invalid-024","text":"Rejected mock MyKad (unlisted place code): 870524-97-7481.","spans":[]}
+{"id":"phone-mobile-001","text":"Synthetic mobile: 010-230 0000.","spans":[{"entity_type":"MY_PHONE","start":18,"end":30}]}
+{"id":"phone-mobile-002","text":"Telefon bimbit rekaan: +60 10 2300019.","spans":[{"entity_type":"MY_PHONE","start":23,"end":37}]}
+{"id":"phone-mobile-003","text":"Synthetic mobile: 012-230 0731.","spans":[{"entity_type":"MY_PHONE","start":18,"end":30}]}
+{"id":"phone-mobile-004","text":"Telefon bimbit rekaan: +60 12 2300750.","spans":[{"entity_type":"MY_PHONE","start":23,"end":37}]}
+{"id":"phone-mobile-005","text":"Synthetic mobile: 013-230 1462.","spans":[{"entity_type":"MY_PHONE","start":18,"end":30}]}
+{"id":"phone-mobile-006","text":"Telefon bimbit rekaan: +60 13 2301481.","spans":[{"entity_type":"MY_PHONE","start":23,"end":37}]}
+{"id":"phone-mobile-007","text":"Synthetic mobile: 014-230 2193.","spans":[{"entity_type":"MY_PHONE","start":18,"end":30}]}
+{"id":"phone-mobile-008","text":"Telefon bimbit rekaan: +60 14 2302212.","spans":[{"entity_type":"MY_PHONE","start":23,"end":37}]}
+{"id":"phone-mobile-009","text":"Synthetic mobile: 016-230 2924.","spans":[{"entity_type":"MY_PHONE","start":18,"end":30}]}
+{"id":"phone-mobile-010","text":"Telefon bimbit rekaan: +60 16 2302943.","spans":[{"entity_type":"MY_PHONE","start":23,"end":37}]}
+{"id":"phone-mobile-011","text":"Synthetic mobile: 017-230 3655.","spans":[{"entity_type":"MY_PHONE","start":18,"end":30}]}
+{"id":"phone-mobile-012","text":"Telefon bimbit rekaan: +60 17 2303674.","spans":[{"entity_type":"MY_PHONE","start":23,"end":37}]}
+{"id":"phone-mobile-013","text":"Synthetic mobile: 018-230 4386.","spans":[{"entity_type":"MY_PHONE","start":18,"end":30}]}
+{"id":"phone-mobile-014","text":"Telefon bimbit rekaan: +60 18 2304405.","spans":[{"entity_type":"MY_PHONE","start":23,"end":37}]}
+{"id":"phone-mobile-015","text":"Synthetic mobile: 019-230 5117.","spans":[{"entity_type":"MY_PHONE","start":18,"end":30}]}
+{"id":"phone-mobile-016","text":"Telefon bimbit rekaan: +60 19 2305136.","spans":[{"entity_type":"MY_PHONE","start":23,"end":37}]}
+{"id":"phone-mobile-017","text":"Mock mobile line: 011-1100 0000.","spans":[{"entity_type":"MY_PHONE","start":18,"end":31}]}
+{"id":"phone-mobile-018","text":"Mock mobile line: +60 11 11012345.","spans":[{"entity_type":"MY_PHONE","start":18,"end":33}]}
+{"id":"phone-mobile-019","text":"Mock mobile line: 011-1102 4690.","spans":[{"entity_type":"MY_PHONE","start":18,"end":31}]}
+{"id":"phone-mobile-020","text":"Mock mobile line: +60 11 11037035.","spans":[{"entity_type":"MY_PHONE","start":18,"end":33}]}
+{"id":"phone-fixed-001","text":"Mock office telephone: 03-23000000.","spans":[{"entity_type":"MY_PHONE","start":23,"end":34}]}
+{"id":"phone-fixed-002","text":"Talian pejabat rekaan: +60 3 23000000.","spans":[{"entity_type":"MY_PHONE","start":23,"end":37}]}
+{"id":"phone-fixed-003","text":"Mock office telephone: 04-2300081.","spans":[{"entity_type":"MY_PHONE","start":23,"end":33}]}
+{"id":"phone-fixed-004","text":"Talian pejabat rekaan: +60 4 2300081.","spans":[{"entity_type":"MY_PHONE","start":23,"end":36}]}
+{"id":"phone-fixed-005","text":"Mock office telephone: 05-2300163.","spans":[{"entity_type":"MY_PHONE","start":23,"end":33}]}
+{"id":"phone-fixed-006","text":"Talian pejabat rekaan: +60 5 2300163.","spans":[{"entity_type":"MY_PHONE","start":23,"end":36}]}
+{"id":"phone-fixed-007","text":"Mock office telephone: 06-2300245.","spans":[{"entity_type":"MY_PHONE","start":23,"end":33}]}
+{"id":"phone-fixed-008","text":"Talian pejabat rekaan: +60 6 2300245.","spans":[{"entity_type":"MY_PHONE","start":23,"end":36}]}
+{"id":"phone-fixed-009","text":"Mock office telephone: 07-2300327.","spans":[{"entity_type":"MY_PHONE","start":23,"end":33}]}
+{"id":"phone-fixed-010","text":"Talian pejabat rekaan: +60 7 2300327.","spans":[{"entity_type":"MY_PHONE","start":23,"end":36}]}
+{"id":"phone-fixed-011","text":"Mock office telephone: 09-2300409.","spans":[{"entity_type":"MY_PHONE","start":23,"end":33}]}
+{"id":"phone-fixed-012","text":"Talian pejabat rekaan: +60 9 2300409.","spans":[{"entity_type":"MY_PHONE","start":23,"end":36}]}
+{"id":"phone-fixed-013","text":"Mock office telephone: 082-230049.","spans":[{"entity_type":"MY_PHONE","start":23,"end":33}]}
+{"id":"phone-fixed-014","text":"Talian pejabat rekaan: +60 82 230049.","spans":[{"entity_type":"MY_PHONE","start":23,"end":36}]}
+{"id":"phone-fixed-015","text":"Mock office telephone: 083-230057.","spans":[{"entity_type":"MY_PHONE","start":23,"end":33}]}
+{"id":"phone-fixed-016","text":"Talian pejabat rekaan: +60 83 230057.","spans":[{"entity_type":"MY_PHONE","start":23,"end":36}]}
+{"id":"phone-fixed-017","text":"Mock office telephone: 084-230065.","spans":[{"entity_type":"MY_PHONE","start":23,"end":33}]}
+{"id":"phone-fixed-018","text":"Talian pejabat rekaan: +60 84 230065.","spans":[{"entity_type":"MY_PHONE","start":23,"end":36}]}
+{"id":"phone-fixed-019","text":"Mock office telephone: 085-230073.","spans":[{"entity_type":"MY_PHONE","start":23,"end":33}]}
+{"id":"phone-fixed-020","text":"Talian pejabat rekaan: +60 85 230073.","spans":[{"entity_type":"MY_PHONE","start":23,"end":36}]}
+{"id":"phone-fixed-021","text":"Mock office telephone: 086-230081.","spans":[{"entity_type":"MY_PHONE","start":23,"end":33}]}
+{"id":"phone-fixed-022","text":"Talian pejabat rekaan: +60 86 230081.","spans":[{"entity_type":"MY_PHONE","start":23,"end":36}]}
+{"id":"phone-fixed-023","text":"Mock office telephone: 087-230090.","spans":[{"entity_type":"MY_PHONE","start":23,"end":33}]}
+{"id":"phone-fixed-024","text":"Talian pejabat rekaan: +60 87 230090.","spans":[{"entity_type":"MY_PHONE","start":23,"end":36}]}
+{"id":"phone-fixed-025","text":"Mock office telephone: 088-230098.","spans":[{"entity_type":"MY_PHONE","start":23,"end":33}]}
+{"id":"phone-fixed-026","text":"Talian pejabat rekaan: +60 88 230098.","spans":[{"entity_type":"MY_PHONE","start":23,"end":36}]}
+{"id":"phone-fixed-027","text":"Mock office telephone: 089-230106.","spans":[{"entity_type":"MY_PHONE","start":23,"end":33}]}
+{"id":"phone-fixed-028","text":"Talian pejabat rekaan: +60 89 230106.","spans":[{"entity_type":"MY_PHONE","start":23,"end":36}]}
+{"id":"phone-invalid-001","text":"Rejected mock telephone (wrong length): 011-2345678.","spans":[]}
+{"id":"phone-invalid-002","text":"Rejected mock telephone (wrong length): 012-234567.","spans":[]}
+{"id":"phone-invalid-003","text":"Rejected mock telephone (wrong length): 019-23456789.","spans":[]}
+{"id":"phone-invalid-004","text":"Rejected mock telephone (wrong length): 03-2345678.","spans":[]}
+{"id":"phone-invalid-005","text":"Rejected mock telephone (wrong length): 04-234567.","spans":[]}
+{"id":"phone-invalid-006","text":"Rejected mock telephone (wrong length): 082-23456.","spans":[]}
+{"id":"phone-invalid-007","text":"Rejected mock telephone (wrong length): 089-2345678.","spans":[]}
+{"id":"ssm-new-001","text":"Synthetic SSM company registration: 201901073220.","spans":[{"entity_type":"MY_SSM","start":36,"end":48}]}
+{"id":"ssm-new-002","text":"Nombor SSM rekaan: 202101073233.","spans":[{"entity_type":"MY_SSM","start":19,"end":31}]}
+{"id":"ssm-new-003","text":"Mock entity registration number: 202401073246.","spans":[{"entity_type":"MY_SSM","start":33,"end":45}]}
+{"id":"ssm-new-004","text":"Synthetic SSM company registration: 201902073320.","spans":[{"entity_type":"MY_SSM","start":36,"end":48}]}
+{"id":"ssm-new-005","text":"Nombor SSM rekaan: 202102073333.","spans":[{"entity_type":"MY_SSM","start":19,"end":31}]}
+{"id":"ssm-new-006","text":"Mock entity registration number: 202402073346.","spans":[{"entity_type":"MY_SSM","start":33,"end":45}]}
+{"id":"ssm-new-007","text":"Synthetic SSM company registration: 201903073420.","spans":[{"entity_type":"MY_SSM","start":36,"end":48}]}
+{"id":"ssm-new-008","text":"Nombor SSM rekaan: 202103073433.","spans":[{"entity_type":"MY_SSM","start":19,"end":31}]}
+{"id":"ssm-new-009","text":"Mock entity registration number: 202403073446.","spans":[{"entity_type":"MY_SSM","start":33,"end":45}]}
+{"id":"ssm-new-010","text":"Synthetic SSM company registration: 201304073520.","spans":[{"entity_type":"MY_SSM","start":36,"end":48}]}
+{"id":"ssm-new-011","text":"Nombor SSM rekaan: 201804073533.","spans":[{"entity_type":"MY_SSM","start":19,"end":31}]}
+{"id":"ssm-new-012","text":"Mock entity registration number: 202204073546.","spans":[{"entity_type":"MY_SSM","start":33,"end":45}]}
+{"id":"ssm-new-013","text":"Synthetic SSM company registration: 201305073620.","spans":[{"entity_type":"MY_SSM","start":36,"end":48}]}
+{"id":"ssm-new-014","text":"Nombor SSM rekaan: 201805073633.","spans":[{"entity_type":"MY_SSM","start":19,"end":31}]}
+{"id":"ssm-new-015","text":"Mock entity registration number: 202205073646.","spans":[{"entity_type":"MY_SSM","start":33,"end":45}]}
+{"id":"ssm-new-016","text":"Synthetic SSM company registration: 201306073720.","spans":[{"entity_type":"MY_SSM","start":36,"end":48}]}
+{"id":"ssm-new-017","text":"Nombor SSM rekaan: 201806073733.","spans":[{"entity_type":"MY_SSM","start":19,"end":31}]}
+{"id":"ssm-new-018","text":"Mock entity registration number: 202206073746.","spans":[{"entity_type":"MY_SSM","start":33,"end":45}]}
+{"id":"ssm-old-company-001","text":"Mock old company registration (SSM): 87341-A.","spans":[{"entity_type":"MY_SSM","start":37,"end":44}]}
+{"id":"ssm-old-company-002","text":"Mock old company registration (SSM): 318624-B.","spans":[{"entity_type":"MY_SSM","start":37,"end":45}]}
+{"id":"ssm-old-company-003","text":"Mock old company registration (SSM): 7214569-C.","spans":[{"entity_type":"MY_SSM","start":37,"end":46}]}
+{"id":"ssm-old-company-004","text":"Mock old company registration (SSM): 908137-D.","spans":[{"entity_type":"MY_SSM","start":37,"end":45}]}
+{"id":"ssm-old-company-005","text":"Mock old company registration (SSM): 5276138-E.","spans":[{"entity_type":"MY_SSM","start":37,"end":46}]}
+{"id":"ssm-old-rob-001","text":"Mock old business registration (ROB): SA0831420-K.","spans":[{"entity_type":"MY_SSM","start":38,"end":49}]}
+{"id":"ssm-old-rob-002","text":"Mock old business registration (ROB): SA0831613-L.","spans":[{"entity_type":"MY_SSM","start":38,"end":49}]}
+{"id":"ssm-old-rob-003","text":"Mock old business registration (ROB): SA0831806-M.","spans":[{"entity_type":"MY_SSM","start":38,"end":49}]}
+{"id":"ssm-old-rob-004","text":"Mock old business registration (ROB): SA0831999-N.","spans":[{"entity_type":"MY_SSM","start":38,"end":49}]}
+{"id":"ssm-old-rob-005","text":"Mock old business registration (ROB): SA0832192-O.","spans":[{"entity_type":"MY_SSM","start":38,"end":49}]}
+{"id":"ssm-old-llp-001","text":"Mock legacy LLP registration: LLP0864210-LGN.","spans":[{"entity_type":"MY_SSM","start":30,"end":44}]}
+{"id":"ssm-old-llp-002","text":"Mock legacy LLP registration: LLP0864321-LGN.","spans":[{"entity_type":"MY_SSM","start":30,"end":44}]}
+{"id":"ssm-old-llp-003","text":"Mock legacy LLP registration: LLP0864432-LGN.","spans":[{"entity_type":"MY_SSM","start":30,"end":44}]}
+{"id":"ssm-invalid-001","text":"Rejected mock SSM registration (year/type inconsistent): 201104081741.","spans":[]}
+{"id":"ssm-invalid-002","text":"Rejected mock SSM registration (year/type inconsistent): 200905081741.","spans":[]}
+{"id":"ssm-invalid-003","text":"Rejected mock SSM registration (year/type inconsistent): 201006081741.","spans":[]}
+{"id":"ssm-invalid-004","text":"Rejected mock SSM registration (year/type inconsistent): 202200081741.","spans":[]}
+{"id":"ssm-invalid-005","text":"Rejected mock SSM registration (year/type inconsistent): 202107081741.","spans":[]}
+{"id":"ssm-invalid-006","text":"Rejected mock SSM registration (year/type inconsistent): 202099081741.","spans":[]}
+{"id":"ocr-001","text":"Simulated scanned identifier, OCR glyphs 0/O and 1/I: 9O0524-14-4731.","spans":[{"entity_type":"MY_NRIC","start":54,"end":68}]}
+{"id":"ocr-002","text":"Simulated scanned identifier, OCR glyphs 0/O and 1/I: 9I0524-14-4731.","spans":[{"entity_type":"MY_NRIC","start":54,"end":68}]}
+{"id":"ocr-003","text":"Simulated scanned identifier, OCR glyphs 0/O and 1/I: 88021O-1I-4821.","spans":[{"entity_type":"MY_NRIC","start":54,"end":68}]}
+{"id":"ocr-004","text":"Simulated scanned identifier, OCR glyphs 0/O and 1/I: 9705I4-12-491O.","spans":[{"entity_type":"MY_NRIC","start":54,"end":68}]}
+{"id":"ocr-005","text":"Simulated scanned identifier, OCR glyphs 0/O and 1/I: O12-234 5687.","spans":[{"entity_type":"MY_PHONE","start":54,"end":66}]}
+{"id":"ocr-006","text":"Simulated scanned identifier, OCR glyphs 0/O and 1/I: 011-I102 3489.","spans":[{"entity_type":"MY_PHONE","start":54,"end":67}]}
+{"id":"ocr-007","text":"Simulated scanned identifier, OCR glyphs 0/O and 1/I: O82-234567.","spans":[{"entity_type":"MY_PHONE","start":54,"end":64}]}
+{"id":"ocr-008","text":"Simulated scanned identifier, OCR glyphs 0/O and 1/I: 03-23I45678.","spans":[{"entity_type":"MY_PHONE","start":54,"end":65}]}
+{"id":"ocr-009","text":"Simulated scanned identifier, OCR glyphs 0/O and 1/I: 2O2101081741.","spans":[{"entity_type":"MY_SSM","start":54,"end":66}]}
+{"id":"ocr-010","text":"Simulated scanned identifier, OCR glyphs 0/O and 1/I: 2018O4081742.","spans":[{"entity_type":"MY_SSM","start":54,"end":66}]}
+{"id":"ocr-011","text":"Simulated scanned identifier, OCR glyphs 0/O and 1/I: 202IO3081743.","spans":[{"entity_type":"MY_SSM","start":54,"end":66}]}
+{"id":"ocr-012","text":"Simulated scanned identifier, OCR glyphs 0/O and 1/I: 2019O2081744.","spans":[{"entity_type":"MY_SSM","start":54,"end":66}]}
+{"id":"linebreak-001","text":"OCR line-wrap; simulated identifier: 880524-14-\n4821.","spans":[{"entity_type":"MY_NRIC","start":37,"end":52}]}
+{"id":"linebreak-002","text":"OCR line-wrap; simulated identifier: 920604\n-10-4912.","spans":[{"entity_type":"MY_NRIC","start":37,"end":52}]}
+{"id":"linebreak-003","text":"OCR line-wrap; simulated identifier: 012-234\n5687.","spans":[{"entity_type":"MY_PHONE","start":37,"end":49}]}
+{"id":"linebreak-004","text":"OCR line-wrap; simulated identifier: 082-\n234567.","spans":[{"entity_type":"MY_PHONE","start":37,"end":48}]}
+{"id":"linebreak-005","text":"OCR line-wrap; simulated identifier: +60 11 1102\n3489.","spans":[{"entity_type":"MY_PHONE","start":37,"end":53}]}
+{"id":"linebreak-006","text":"OCR line-wrap; simulated identifier: 202101\n081741.","spans":[{"entity_type":"MY_SSM","start":37,"end":50}]}
+{"id":"linebreak-007","text":"OCR line-wrap; simulated identifier: SA083\n1420-K.","spans":[{"entity_type":"MY_SSM","start":37,"end":49}]}
+{"id":"linebreak-008","text":"OCR line-wrap; simulated identifier: LLP0864\n210-LGN.","spans":[{"entity_type":"MY_SSM","start":37,"end":52}]}
+{"id":"hard-negative-001","text":"Invoice reference (not an identity number): 201901081741.","spans":[]}
+{"id":"hard-negative-002","text":"Invoice reference (not an identity number): 880524-14-4821.","spans":[]}
+{"id":"hard-negative-003","text":"Warehouse tracking code, not a telephone: 012-234 5687.","spans":[]}
+{"id":"hard-negative-004","text":"Internal accounting ledger batch, not an SSM number: 202101081741.","spans":[]}
+{"id":"hard-negative-005","text":"Device model, not a telephone: 082-234567.","spans":[]}
+{"id":"hard-negative-006","text":"Software build version, not a company registration: 201803081741.","spans":[]}
+{"id":"hard-negative-007","text":"Shipment tracking ID, not a MyKad: 930604-10-4912.","spans":[]}
+{"id":"hard-negative-008","text":"Machine model identifier, not a phone: 03-23456789.","spans":[]}
+{"id":"hard-negative-009","text":"Inventory SKU, not an SSM registration: 7312456-A.","spans":[]}
+{"id":"hard-negative-010","text":"Internal account batch, not a phone: +60 11 11023489.","spans":[]}
+{"id":"hard-negative-011","text":"Firmware version identifier, not a MyKad: 970514124910.","spans":[]}
+{"id":"hard-negative-012","text":"Purchase order reference, not a phone number: 019-234 5678.","spans":[]}
+{"id":"hard-negative-013","text":"Device serial tag, not an LLP registration: LLP0864210-LGN.","spans":[]}
+{"id":"hard-negative-014","text":"Mock shipment tracking, not a business number: SA0831420-K.","spans":[]}
+{"id":"hard-negative-015","text":"Invoice series, not a MyKad: 880210-11-4821.","spans":[]}
+{"id":"hard-negative-016","text":"Meter part code, not a phone: 089-234567.","spans":[]}
+{"id":"hard-negative-017","text":"Software build, not a business number: 201904081741.","spans":[]}
+{"id":"hard-negative-018","text":"Account ledger sequence, not an identification number: 920604104912.","spans":[]}
+{"id":"hard-negative-019","text":"Version label, not a telephone: 011-1102 3489.","spans":[]}
+{"id":"hard-negative-020","text":"Parcel model tag, not a company registration: 908137-D.","spans":[]}
+{"id":"hard-negative-021","text":"Internal batch: 4.7.23; inventory model: ZX-42; count 283.","spans":[]}
+{"id":"hard-negative-022","text":"Receipt says paid in full; there is no identity or telephone field.","spans":[]}
+{"id":"multiple-001","text":"Rekod rekaan \u2014 NRIC: 870815-12-4739; pejabat: 088-234567; SSM: 202103081741.","spans":[{"entity_type":"MY_NRIC","start":21,"end":35},{"entity_type":"MY_PHONE","start":46,"end":56},{"entity_type":"MY_SSM","start":63,"end":75}]}
+{"id":"multiple-002","text":"Synthetic business: 201801081741 (old SSM number 7312456-A); telephone +60 3 23456789.","spans":[{"entity_type":"MY_SSM","start":20,"end":32},{"entity_type":"MY_SSM","start":49,"end":58},{"entity_type":"MY_PHONE","start":71,"end":85}]}

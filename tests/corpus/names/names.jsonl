@@ -1,0 +1,638 @@
+{"id": "malay-patronymic-001", "group": "malay-patronymic", "text": "Ahmad bin Abu Bakar called about the loan application yesterday.", "spans": [{"entity_type": "PERSON", "start": 0, "end": 19}]}
+{"id": "malay-patronymic-002", "group": "malay-patronymic", "text": "Please forward the file to Ahmad bin Abdul Rahman for review.", "spans": [{"entity_type": "PERSON", "start": 27, "end": 49}]}
+{"id": "malay-patronymic-003", "group": "malay-patronymic", "text": "Rekod pelanggan: Aisyah bin Abu Bakar, cawangan Kuala Lumpur.", "spans": [{"entity_type": "PERSON", "start": 17, "end": 37}]}
+{"id": "malay-patronymic-004", "group": "malay-patronymic", "text": "The complaint was filed by Aisyah bin Abdul Rahman on Monday.", "spans": [{"entity_type": "PERSON", "start": 27, "end": 50}]}
+{"id": "malay-patronymic-005", "group": "malay-patronymic", "text": "Amir bin Abu Bakar asked for a copy of the statement.", "spans": [{"entity_type": "PERSON", "start": 0, "end": 18}]}
+{"id": "malay-patronymic-006", "group": "malay-patronymic", "text": "Amir bin Abdul Rahman called about the loan application yesterday.", "spans": [{"entity_type": "PERSON", "start": 0, "end": 21}]}
+{"id": "malay-patronymic-007", "group": "malay-patronymic", "text": "Please forward the file to Anis bin Abu Bakar for review.", "spans": [{"entity_type": "PERSON", "start": 27, "end": 45}]}
+{"id": "malay-patronymic-008", "group": "malay-patronymic", "text": "Rekod pelanggan: Anis bin Abdul Rahman, cawangan Kuala Lumpur.", "spans": [{"entity_type": "PERSON", "start": 17, "end": 38}]}
+{"id": "malay-patronymic-009", "group": "malay-patronymic", "text": "The complaint was filed by Azman bin Abu Bakar on Monday.", "spans": [{"entity_type": "PERSON", "start": 27, "end": 46}]}
+{"id": "malay-patronymic-010", "group": "malay-patronymic", "text": "Azman bin Abdul Rahman asked for a copy of the statement.", "spans": [{"entity_type": "PERSON", "start": 0, "end": 22}]}
+{"id": "malay-patronymic-011", "group": "malay-patronymic", "text": "Farah bin Abu Bakar called about the loan application yesterday.", "spans": [{"entity_type": "PERSON", "start": 0, "end": 19}]}
+{"id": "malay-patronymic-012", "group": "malay-patronymic", "text": "Please forward the file to Farah bin Abdul Rahman for review.", "spans": [{"entity_type": "PERSON", "start": 27, "end": 49}]}
+{"id": "malay-patronymic-013", "group": "malay-patronymic", "text": "Rekod pelanggan: Farid bin Abu Bakar, cawangan Kuala Lumpur.", "spans": [{"entity_type": "PERSON", "start": 17, "end": 36}]}
+{"id": "malay-patronymic-014", "group": "malay-patronymic", "text": "The complaint was filed by Farid bin Abdul Rahman on Monday.", "spans": [{"entity_type": "PERSON", "start": 27, "end": 49}]}
+{"id": "malay-patronymic-015", "group": "malay-patronymic", "text": "Hafiz bin Abu Bakar asked for a copy of the statement.", "spans": [{"entity_type": "PERSON", "start": 0, "end": 19}]}
+{"id": "malay-patronymic-016", "group": "malay-patronymic", "text": "Hafiz bin Abdul Rahman called about the loan application yesterday.", "spans": [{"entity_type": "PERSON", "start": 0, "end": 22}]}
+{"id": "malay-patronymic-017", "group": "malay-patronymic", "text": "Please forward the file to Hasnah bin Abu Bakar for review.", "spans": [{"entity_type": "PERSON", "start": 27, "end": 47}]}
+{"id": "malay-patronymic-018", "group": "malay-patronymic", "text": "Rekod pelanggan: Hasnah bin Abdul Rahman, cawangan Kuala Lumpur.", "spans": [{"entity_type": "PERSON", "start": 17, "end": 40}]}
+{"id": "malay-patronymic-019", "group": "malay-patronymic", "text": "The complaint was filed by Izzat bin Abu Bakar on Monday.", "spans": [{"entity_type": "PERSON", "start": 27, "end": 46}]}
+{"id": "malay-patronymic-020", "group": "malay-patronymic", "text": "Izzat bin Abdul Rahman asked for a copy of the statement.", "spans": [{"entity_type": "PERSON", "start": 0, "end": 22}]}
+{"id": "malay-patronymic-021", "group": "malay-patronymic", "text": "Kamil bin Abu Bakar called about the loan application yesterday.", "spans": [{"entity_type": "PERSON", "start": 0, "end": 19}]}
+{"id": "malay-patronymic-022", "group": "malay-patronymic", "text": "Please forward the file to Kamil bin Abdul Rahman for review.", "spans": [{"entity_type": "PERSON", "start": 27, "end": 49}]}
+{"id": "malay-patronymic-023", "group": "malay-patronymic", "text": "Rekod pelanggan: Khairul bin Abu Bakar, cawangan Kuala Lumpur.", "spans": [{"entity_type": "PERSON", "start": 17, "end": 38}]}
+{"id": "malay-patronymic-024", "group": "malay-patronymic", "text": "The complaint was filed by Khairul bin Abdul Rahman on Monday.", "spans": [{"entity_type": "PERSON", "start": 27, "end": 51}]}
+{"id": "malay-patronymic-025", "group": "malay-patronymic", "text": "Liyna bin Abu Bakar asked for a copy of the statement.", "spans": [{"entity_type": "PERSON", "start": 0, "end": 19}]}
+{"id": "malay-patronymic-026", "group": "malay-patronymic", "text": "Liyna bin Abdul Rahman called about the loan application yesterday.", "spans": [{"entity_type": "PERSON", "start": 0, "end": 22}]}
+{"id": "malay-patronymic-027", "group": "malay-patronymic", "text": "Please forward the file to Mariam bin Abu Bakar for review.", "spans": [{"entity_type": "PERSON", "start": 27, "end": 47}]}
+{"id": "malay-patronymic-028", "group": "malay-patronymic", "text": "Rekod pelanggan: Mariam bin Abdul Rahman, cawangan Kuala Lumpur.", "spans": [{"entity_type": "PERSON", "start": 17, "end": 40}]}
+{"id": "malay-patronymic-029", "group": "malay-patronymic", "text": "The complaint was filed by Nadia bin Abu Bakar on Monday.", "spans": [{"entity_type": "PERSON", "start": 27, "end": 46}]}
+{"id": "malay-patronymic-030", "group": "malay-patronymic", "text": "Nadia bin Abdul Rahman asked for a copy of the statement.", "spans": [{"entity_type": "PERSON", "start": 0, "end": 22}]}
+{"id": "malay-patronymic-031", "group": "malay-patronymic", "text": "Ahli baru: Izzat binti Abu Bakar telah mendaftar di kaunter.", "spans": [{"entity_type": "PERSON", "start": 11, "end": 32}]}
+{"id": "malay-patronymic-032", "group": "malay-patronymic", "text": "Ahli baru: Izzat bte Abdul Rahman telah mendaftar di kaunter.", "spans": [{"entity_type": "PERSON", "start": 11, "end": 33}]}
+{"id": "malay-patronymic-033", "group": "malay-patronymic", "text": "Ahli baru: Kamil bt. Abu Bakar telah mendaftar di kaunter.", "spans": [{"entity_type": "PERSON", "start": 11, "end": 30}]}
+{"id": "malay-patronymic-034", "group": "malay-patronymic", "text": "Ahli baru: Kamil b. Abdul Rahman telah mendaftar di kaunter.", "spans": [{"entity_type": "PERSON", "start": 11, "end": 32}]}
+{"id": "malay-patronymic-035", "group": "malay-patronymic", "text": "Ahli baru: Khairul binti Abu Bakar telah mendaftar di kaunter.", "spans": [{"entity_type": "PERSON", "start": 11, "end": 34}]}
+{"id": "malay-patronymic-036", "group": "malay-patronymic", "text": "Ahli baru: Khairul bte Abdul Rahman telah mendaftar di kaunter.", "spans": [{"entity_type": "PERSON", "start": 11, "end": 35}]}
+{"id": "malay-prefix-001", "group": "malay-prefix", "text": "Status permohonan Muhammad bin Hassan sedang diproses oleh jabatan.", "spans": [{"entity_type": "PERSON", "start": 18, "end": 37}]}
+{"id": "malay-prefix-002", "group": "malay-prefix", "text": "Status permohonan Muhammad binti Osman sedang diproses oleh jabatan.", "spans": [{"entity_type": "PERSON", "start": 18, "end": 38}]}
+{"id": "malay-prefix-003", "group": "malay-prefix", "text": "Status permohonan Mohd binti Osman sedang diproses oleh jabatan.", "spans": [{"entity_type": "PERSON", "start": 18, "end": 34}]}
+{"id": "malay-prefix-004", "group": "malay-prefix", "text": "Status permohonan Mohd Hakim sedang diproses oleh jabatan.", "spans": [{"entity_type": "PERSON", "start": 18, "end": 28}]}
+{"id": "malay-prefix-005", "group": "malay-prefix", "text": "Status permohonan Muhd Hakim sedang diproses oleh jabatan.", "spans": [{"entity_type": "PERSON", "start": 18, "end": 28}]}
+{"id": "malay-prefix-006", "group": "malay-prefix", "text": "Status permohonan Muhd Aisyah sedang diproses oleh jabatan.", "spans": [{"entity_type": "PERSON", "start": 18, "end": 29}]}
+{"id": "malay-prefix-007", "group": "malay-prefix", "text": "Status permohonan Nur bin Hassan sedang diproses oleh jabatan.", "spans": [{"entity_type": "PERSON", "start": 18, "end": 32}]}
+{"id": "malay-prefix-008", "group": "malay-prefix", "text": "Status permohonan Nur binti Osman sedang diproses oleh jabatan.", "spans": [{"entity_type": "PERSON", "start": 18, "end": 33}]}
+{"id": "malay-prefix-009", "group": "malay-prefix", "text": "Status permohonan Nurul binti Osman sedang diproses oleh jabatan.", "spans": [{"entity_type": "PERSON", "start": 18, "end": 35}]}
+{"id": "malay-prefix-010", "group": "malay-prefix", "text": "Status permohonan Nurul Hakim sedang diproses oleh jabatan.", "spans": [{"entity_type": "PERSON", "start": 18, "end": 29}]}
+{"id": "malay-prefix-011", "group": "malay-prefix", "text": "Status permohonan Siti Hakim sedang diproses oleh jabatan.", "spans": [{"entity_type": "PERSON", "start": 18, "end": 28}]}
+{"id": "malay-prefix-012", "group": "malay-prefix", "text": "Status permohonan Siti Aisyah sedang diproses oleh jabatan.", "spans": [{"entity_type": "PERSON", "start": 18, "end": 29}]}
+{"id": "malay-prefix-013", "group": "malay-prefix", "text": "Status permohonan Wan bin Hassan sedang diproses oleh jabatan.", "spans": [{"entity_type": "PERSON", "start": 18, "end": 32}]}
+{"id": "malay-prefix-014", "group": "malay-prefix", "text": "Status permohonan Wan binti Osman sedang diproses oleh jabatan.", "spans": [{"entity_type": "PERSON", "start": 18, "end": 33}]}
+{"id": "malay-prefix-015", "group": "malay-prefix", "text": "Status permohonan Nik binti Osman sedang diproses oleh jabatan.", "spans": [{"entity_type": "PERSON", "start": 18, "end": 33}]}
+{"id": "malay-prefix-016", "group": "malay-prefix", "text": "Status permohonan Nik Hakim sedang diproses oleh jabatan.", "spans": [{"entity_type": "PERSON", "start": 18, "end": 27}]}
+{"id": "malay-prefix-017", "group": "malay-prefix", "text": "Status permohonan Che Hakim sedang diproses oleh jabatan.", "spans": [{"entity_type": "PERSON", "start": 18, "end": 27}]}
+{"id": "malay-prefix-018", "group": "malay-prefix", "text": "Status permohonan Che Aisyah sedang diproses oleh jabatan.", "spans": [{"entity_type": "PERSON", "start": 18, "end": 28}]}
+{"id": "malay-prefix-019", "group": "malay-prefix", "text": "Status permohonan Megat bin Hassan sedang diproses oleh jabatan.", "spans": [{"entity_type": "PERSON", "start": 18, "end": 34}]}
+{"id": "malay-prefix-020", "group": "malay-prefix", "text": "Status permohonan Megat binti Osman sedang diproses oleh jabatan.", "spans": [{"entity_type": "PERSON", "start": 18, "end": 35}]}
+{"id": "malay-prefix-021", "group": "malay-prefix", "text": "Status permohonan Puteri binti Osman sedang diproses oleh jabatan.", "spans": [{"entity_type": "PERSON", "start": 18, "end": 36}]}
+{"id": "malay-prefix-022", "group": "malay-prefix", "text": "Status permohonan Puteri Hakim sedang diproses oleh jabatan.", "spans": [{"entity_type": "PERSON", "start": 18, "end": 30}]}
+{"id": "malay-prefix-023", "group": "malay-prefix", "text": "Status permohonan Awang Hakim sedang diproses oleh jabatan.", "spans": [{"entity_type": "PERSON", "start": 18, "end": 29}]}
+{"id": "malay-prefix-024", "group": "malay-prefix", "text": "Status permohonan Awang Aisyah sedang diproses oleh jabatan.", "spans": [{"entity_type": "PERSON", "start": 18, "end": 30}]}
+{"id": "malay-prefix-025", "group": "malay-prefix", "text": "Status permohonan Dayang bin Hassan sedang diproses oleh jabatan.", "spans": [{"entity_type": "PERSON", "start": 18, "end": 35}]}
+{"id": "malay-prefix-026", "group": "malay-prefix", "text": "Status permohonan Dayang binti Osman sedang diproses oleh jabatan.", "spans": [{"entity_type": "PERSON", "start": 18, "end": 36}]}
+{"id": "honorific-001", "group": "honorific", "text": "Datuk Seri Ahmad will chair the briefing at 9am.", "spans": [{"entity_type": "PERSON", "start": 11, "end": 16}]}
+{"id": "honorific-002", "group": "honorific", "text": "The letter was signed by Datuk Seri Ahmad.", "spans": [{"entity_type": "PERSON", "start": 36, "end": 41}]}
+{"id": "honorific-003", "group": "honorific", "text": "Datuk Seri Rokiah will chair the briefing at 9am.", "spans": [{"entity_type": "PERSON", "start": 11, "end": 17}]}
+{"id": "honorific-004", "group": "honorific", "text": "The letter was signed by Datuk Seri Rokiah.", "spans": [{"entity_type": "PERSON", "start": 36, "end": 42}]}
+{"id": "honorific-005", "group": "honorific", "text": "Dato' Sri Zainab will chair the briefing at 9am.", "spans": [{"entity_type": "PERSON", "start": 10, "end": 16}]}
+{"id": "honorific-006", "group": "honorific", "text": "The letter was signed by Dato' Sri Zainab.", "spans": [{"entity_type": "PERSON", "start": 35, "end": 41}]}
+{"id": "honorific-007", "group": "honorific", "text": "Dato' Sri Ismail will chair the briefing at 9am.", "spans": [{"entity_type": "PERSON", "start": 10, "end": 16}]}
+{"id": "honorific-008", "group": "honorific", "text": "The letter was signed by Dato' Sri Ismail.", "spans": [{"entity_type": "PERSON", "start": 35, "end": 41}]}
+{"id": "honorific-009", "group": "honorific", "text": "Tan Sri Muhyiddin will chair the briefing at 9am.", "spans": [{"entity_type": "PERSON", "start": 8, "end": 17}]}
+{"id": "honorific-010", "group": "honorific", "text": "The letter was signed by Tan Sri Muhyiddin.", "spans": [{"entity_type": "PERSON", "start": 33, "end": 42}]}
+{"id": "honorific-011", "group": "honorific", "text": "Tan Sri Noraini will chair the briefing at 9am.", "spans": [{"entity_type": "PERSON", "start": 8, "end": 15}]}
+{"id": "honorific-012", "group": "honorific", "text": "The letter was signed by Tan Sri Noraini.", "spans": [{"entity_type": "PERSON", "start": 33, "end": 40}]}
+{"id": "honorific-013", "group": "honorific", "text": "Puan Sri Mahathir will chair the briefing at 9am.", "spans": [{"entity_type": "PERSON", "start": 9, "end": 17}]}
+{"id": "honorific-014", "group": "honorific", "text": "The letter was signed by Puan Sri Mahathir.", "spans": [{"entity_type": "PERSON", "start": 34, "end": 42}]}
+{"id": "honorific-015", "group": "honorific", "text": "Puan Sri Faizal will chair the briefing at 9am.", "spans": [{"entity_type": "PERSON", "start": 9, "end": 15}]}
+{"id": "honorific-016", "group": "honorific", "text": "The letter was signed by Puan Sri Faizal.", "spans": [{"entity_type": "PERSON", "start": 34, "end": 40}]}
+{"id": "honorific-017", "group": "honorific", "text": "Toh Puan Khalid will chair the briefing at 9am.", "spans": [{"entity_type": "PERSON", "start": 9, "end": 15}]}
+{"id": "honorific-018", "group": "honorific", "text": "The letter was signed by Toh Puan Khalid.", "spans": [{"entity_type": "PERSON", "start": 34, "end": 40}]}
+{"id": "honorific-019", "group": "honorific", "text": "Toh Puan Aziz will chair the briefing at 9am.", "spans": [{"entity_type": "PERSON", "start": 9, "end": 13}]}
+{"id": "honorific-020", "group": "honorific", "text": "The letter was signed by Toh Puan Aziz.", "spans": [{"entity_type": "PERSON", "start": 34, "end": 38}]}
+{"id": "honorific-021", "group": "honorific", "text": "Tun Rokiah will chair the briefing at 9am.", "spans": [{"entity_type": "PERSON", "start": 4, "end": 10}]}
+{"id": "honorific-022", "group": "honorific", "text": "The letter was signed by Tun Rokiah.", "spans": [{"entity_type": "PERSON", "start": 29, "end": 35}]}
+{"id": "honorific-023", "group": "honorific", "text": "Tun Rahim will chair the briefing at 9am.", "spans": [{"entity_type": "PERSON", "start": 4, "end": 9}]}
+{"id": "honorific-024", "group": "honorific", "text": "The letter was signed by Tun Rahim.", "spans": [{"entity_type": "PERSON", "start": 29, "end": 34}]}
+{"id": "honorific-025", "group": "honorific", "text": "Datuk Ismail will chair the briefing at 9am.", "spans": [{"entity_type": "PERSON", "start": 6, "end": 12}]}
+{"id": "honorific-026", "group": "honorific", "text": "The letter was signed by Datuk Ismail.", "spans": [{"entity_type": "PERSON", "start": 31, "end": 37}]}
+{"id": "honorific-027", "group": "honorific", "text": "Datuk Aisyah will chair the briefing at 9am.", "spans": [{"entity_type": "PERSON", "start": 6, "end": 12}]}
+{"id": "honorific-028", "group": "honorific", "text": "The letter was signed by Datuk Aisyah.", "spans": [{"entity_type": "PERSON", "start": 31, "end": 37}]}
+{"id": "honorific-029", "group": "honorific", "text": "Dato' Noraini will chair the briefing at 9am.", "spans": [{"entity_type": "PERSON", "start": 6, "end": 13}]}
+{"id": "honorific-030", "group": "honorific", "text": "The letter was signed by Dato' Noraini.", "spans": [{"entity_type": "PERSON", "start": 31, "end": 38}]}
+{"id": "honorific-031", "group": "honorific", "text": "Dato' Priya will chair the briefing at 9am.", "spans": [{"entity_type": "PERSON", "start": 6, "end": 11}]}
+{"id": "honorific-032", "group": "honorific", "text": "The letter was signed by Dato' Priya.", "spans": [{"entity_type": "PERSON", "start": 31, "end": 36}]}
+{"id": "honorific-033", "group": "honorific", "text": "Datin Paduka Faizal will chair the briefing at 9am.", "spans": [{"entity_type": "PERSON", "start": 13, "end": 19}]}
+{"id": "honorific-034", "group": "honorific", "text": "The letter was signed by Datin Paduka Faizal.", "spans": [{"entity_type": "PERSON", "start": 38, "end": 44}]}
+{"id": "honorific-035", "group": "honorific", "text": "Datin Paduka Omar will chair the briefing at 9am.", "spans": [{"entity_type": "PERSON", "start": 13, "end": 17}]}
+{"id": "honorific-036", "group": "honorific", "text": "The letter was signed by Datin Paduka Omar.", "spans": [{"entity_type": "PERSON", "start": 38, "end": 42}]}
+{"id": "honorific-037", "group": "honorific", "text": "Datin Aziz will chair the briefing at 9am.", "spans": [{"entity_type": "PERSON", "start": 6, "end": 10}]}
+{"id": "honorific-038", "group": "honorific", "text": "The letter was signed by Datin Aziz.", "spans": [{"entity_type": "PERSON", "start": 31, "end": 35}]}
+{"id": "honorific-039", "group": "honorific", "text": "Datin Seri Kamal will chair the briefing at 9am.", "spans": [{"entity_type": "PERSON", "start": 6, "end": 16}]}
+{"id": "honorific-040", "group": "honorific", "text": "The letter was signed by Datin Seri Kamal.", "spans": [{"entity_type": "PERSON", "start": 31, "end": 41}]}
+{"id": "honorific-041", "group": "honorific", "text": "Haji Rahim will chair the briefing at 9am.", "spans": [{"entity_type": "PERSON", "start": 5, "end": 10}]}
+{"id": "honorific-042", "group": "honorific", "text": "The letter was signed by Haji Rahim.", "spans": [{"entity_type": "PERSON", "start": 30, "end": 35}]}
+{"id": "honorific-043", "group": "honorific", "text": "Haji Ahmad will chair the briefing at 9am.", "spans": [{"entity_type": "PERSON", "start": 5, "end": 10}]}
+{"id": "honorific-044", "group": "honorific", "text": "The letter was signed by Haji Ahmad.", "spans": [{"entity_type": "PERSON", "start": 30, "end": 35}]}
+{"id": "honorific-045", "group": "honorific", "text": "Hajah Aisyah will chair the briefing at 9am.", "spans": [{"entity_type": "PERSON", "start": 6, "end": 12}]}
+{"id": "honorific-046", "group": "honorific", "text": "The letter was signed by Hajah Aisyah.", "spans": [{"entity_type": "PERSON", "start": 31, "end": 37}]}
+{"id": "honorific-047", "group": "honorific", "text": "Hajah Zainab will chair the briefing at 9am.", "spans": [{"entity_type": "PERSON", "start": 6, "end": 12}]}
+{"id": "honorific-048", "group": "honorific", "text": "The letter was signed by Hajah Zainab.", "spans": [{"entity_type": "PERSON", "start": 31, "end": 37}]}
+{"id": "honorific-049", "group": "honorific", "text": "Dr Priya will chair the briefing at 9am.", "spans": [{"entity_type": "PERSON", "start": 3, "end": 8}]}
+{"id": "honorific-050", "group": "honorific", "text": "The letter was signed by Dr Priya.", "spans": [{"entity_type": "PERSON", "start": 28, "end": 33}]}
+{"id": "honorific-051", "group": "honorific", "text": "Dr Muhyiddin will chair the briefing at 9am.", "spans": [{"entity_type": "PERSON", "start": 3, "end": 12}]}
+{"id": "honorific-052", "group": "honorific", "text": "The letter was signed by Dr Muhyiddin.", "spans": [{"entity_type": "PERSON", "start": 28, "end": 37}]}
+{"id": "honorific-053", "group": "honorific", "text": "Ir Omar will chair the briefing at 9am.", "spans": [{"entity_type": "PERSON", "start": 3, "end": 7}]}
+{"id": "honorific-054", "group": "honorific", "text": "The letter was signed by Ir Omar.", "spans": [{"entity_type": "PERSON", "start": 28, "end": 32}]}
+{"id": "honorific-055", "group": "honorific", "text": "Ir Mahathir will chair the briefing at 9am.", "spans": [{"entity_type": "PERSON", "start": 3, "end": 11}]}
+{"id": "honorific-056", "group": "honorific", "text": "The letter was signed by Ir Mahathir.", "spans": [{"entity_type": "PERSON", "start": 28, "end": 36}]}
+{"id": "honorific-057", "group": "honorific", "text": "Ts Seri Kamal will chair the briefing at 9am.", "spans": [{"entity_type": "PERSON", "start": 3, "end": 13}]}
+{"id": "honorific-058", "group": "honorific", "text": "The letter was signed by Ts Seri Kamal.", "spans": [{"entity_type": "PERSON", "start": 28, "end": 38}]}
+{"id": "honorific-059", "group": "honorific", "text": "Ts Khalid will chair the briefing at 9am.", "spans": [{"entity_type": "PERSON", "start": 3, "end": 9}]}
+{"id": "honorific-060", "group": "honorific", "text": "The letter was signed by Ts Khalid.", "spans": [{"entity_type": "PERSON", "start": 28, "end": 34}]}
+{"id": "honorific-061", "group": "honorific", "text": "Prof Dr Ahmad will chair the briefing at 9am.", "spans": [{"entity_type": "PERSON", "start": 8, "end": 13}]}
+{"id": "honorific-062", "group": "honorific", "text": "The letter was signed by Prof Dr Ahmad.", "spans": [{"entity_type": "PERSON", "start": 33, "end": 38}]}
+{"id": "honorific-063", "group": "honorific", "text": "Prof Dr Rokiah will chair the briefing at 9am.", "spans": [{"entity_type": "PERSON", "start": 8, "end": 14}]}
+{"id": "honorific-064", "group": "honorific", "text": "The letter was signed by Prof Dr Rokiah.", "spans": [{"entity_type": "PERSON", "start": 33, "end": 39}]}
+{"id": "honorific-065", "group": "honorific", "text": "Encik Zainab will chair the briefing at 9am.", "spans": [{"entity_type": "PERSON", "start": 6, "end": 12}]}
+{"id": "honorific-066", "group": "honorific", "text": "The letter was signed by Encik Zainab.", "spans": [{"entity_type": "PERSON", "start": 31, "end": 37}]}
+{"id": "honorific-067", "group": "honorific", "text": "Encik Ismail will chair the briefing at 9am.", "spans": [{"entity_type": "PERSON", "start": 6, "end": 12}]}
+{"id": "honorific-068", "group": "honorific", "text": "The letter was signed by Encik Ismail.", "spans": [{"entity_type": "PERSON", "start": 31, "end": 37}]}
+{"id": "honorific-069", "group": "honorific", "text": "Puan Muhyiddin will chair the briefing at 9am.", "spans": [{"entity_type": "PERSON", "start": 5, "end": 14}]}
+{"id": "honorific-070", "group": "honorific", "text": "The letter was signed by Puan Muhyiddin.", "spans": [{"entity_type": "PERSON", "start": 30, "end": 39}]}
+{"id": "honorific-071", "group": "honorific", "text": "Puan Noraini will chair the briefing at 9am.", "spans": [{"entity_type": "PERSON", "start": 5, "end": 12}]}
+{"id": "honorific-072", "group": "honorific", "text": "The letter was signed by Puan Noraini.", "spans": [{"entity_type": "PERSON", "start": 30, "end": 37}]}
+{"id": "honorific-073", "group": "honorific", "text": "Tuan Mahathir will chair the briefing at 9am.", "spans": [{"entity_type": "PERSON", "start": 5, "end": 13}]}
+{"id": "honorific-074", "group": "honorific", "text": "The letter was signed by Tuan Mahathir.", "spans": [{"entity_type": "PERSON", "start": 30, "end": 38}]}
+{"id": "honorific-075", "group": "honorific", "text": "Tuan Faizal will chair the briefing at 9am.", "spans": [{"entity_type": "PERSON", "start": 5, "end": 11}]}
+{"id": "honorific-076", "group": "honorific", "text": "The letter was signed by Tuan Faizal.", "spans": [{"entity_type": "PERSON", "start": 30, "end": 36}]}
+{"id": "honorific-077", "group": "honorific", "text": "Cik Khalid will chair the briefing at 9am.", "spans": [{"entity_type": "PERSON", "start": 4, "end": 10}]}
+{"id": "honorific-078", "group": "honorific", "text": "The letter was signed by Cik Khalid.", "spans": [{"entity_type": "PERSON", "start": 29, "end": 35}]}
+{"id": "honorific-079", "group": "honorific", "text": "Cik Aziz will chair the briefing at 9am.", "spans": [{"entity_type": "PERSON", "start": 4, "end": 8}]}
+{"id": "honorific-080", "group": "honorific", "text": "The letter was signed by Cik Aziz.", "spans": [{"entity_type": "PERSON", "start": 29, "end": 33}]}
+{"id": "honorific-081", "group": "honorific", "text": "Sila hubungi Tengku Zafrul untuk pengesahan.", "spans": [{"entity_type": "PERSON", "start": 13, "end": 26}]}
+{"id": "honorific-082", "group": "honorific", "text": "According to Tengku Zafrul, the deadline moves to Friday.", "spans": [{"entity_type": "PERSON", "start": 13, "end": 26}]}
+{"id": "honorific-083", "group": "honorific", "text": "Sila hubungi Tengku Azizah untuk pengesahan.", "spans": [{"entity_type": "PERSON", "start": 13, "end": 26}]}
+{"id": "honorific-084", "group": "honorific", "text": "According to Tengku Azizah, the deadline moves to Friday.", "spans": [{"entity_type": "PERSON", "start": 13, "end": 26}]}
+{"id": "honorific-085", "group": "honorific", "text": "Sila hubungi Tunku Azizah untuk pengesahan.", "spans": [{"entity_type": "PERSON", "start": 13, "end": 25}]}
+{"id": "honorific-086", "group": "honorific", "text": "According to Tunku Azizah, the deadline moves to Friday.", "spans": [{"entity_type": "PERSON", "start": 13, "end": 25}]}
+{"id": "honorific-087", "group": "honorific", "text": "Sila hubungi Tunku Aminah untuk pengesahan.", "spans": [{"entity_type": "PERSON", "start": 13, "end": 25}]}
+{"id": "honorific-088", "group": "honorific", "text": "According to Tunku Aminah, the deadline moves to Friday.", "spans": [{"entity_type": "PERSON", "start": 13, "end": 25}]}
+{"id": "honorific-089", "group": "honorific", "text": "Sila hubungi Raja Aminah untuk pengesahan.", "spans": [{"entity_type": "PERSON", "start": 13, "end": 24}]}
+{"id": "honorific-090", "group": "honorific", "text": "According to Raja Aminah, the deadline moves to Friday.", "spans": [{"entity_type": "PERSON", "start": 13, "end": 24}]}
+{"id": "honorific-091", "group": "honorific", "text": "Sila hubungi Raja Mokhzani untuk pengesahan.", "spans": [{"entity_type": "PERSON", "start": 13, "end": 26}]}
+{"id": "honorific-092", "group": "honorific", "text": "According to Raja Mokhzani, the deadline moves to Friday.", "spans": [{"entity_type": "PERSON", "start": 13, "end": 26}]}
+{"id": "honorific-093", "group": "honorific", "text": "Sila hubungi Syed Zafrul untuk pengesahan.", "spans": [{"entity_type": "PERSON", "start": 13, "end": 24}]}
+{"id": "honorific-094", "group": "honorific", "text": "According to Syed Zafrul, the deadline moves to Friday.", "spans": [{"entity_type": "PERSON", "start": 13, "end": 24}]}
+{"id": "honorific-095", "group": "honorific", "text": "Sila hubungi Syed Azizah untuk pengesahan.", "spans": [{"entity_type": "PERSON", "start": 13, "end": 24}]}
+{"id": "honorific-096", "group": "honorific", "text": "According to Syed Azizah, the deadline moves to Friday.", "spans": [{"entity_type": "PERSON", "start": 13, "end": 24}]}
+{"id": "honorific-097", "group": "honorific", "text": "Sila hubungi Sharifah Azizah untuk pengesahan.", "spans": [{"entity_type": "PERSON", "start": 13, "end": 28}]}
+{"id": "honorific-098", "group": "honorific", "text": "According to Sharifah Azizah, the deadline moves to Friday.", "spans": [{"entity_type": "PERSON", "start": 13, "end": 28}]}
+{"id": "honorific-099", "group": "honorific", "text": "Sila hubungi Sharifah Aminah untuk pengesahan.", "spans": [{"entity_type": "PERSON", "start": 13, "end": 28}]}
+{"id": "honorific-100", "group": "honorific", "text": "According to Sharifah Aminah, the deadline moves to Friday.", "spans": [{"entity_type": "PERSON", "start": 13, "end": 28}]}
+{"id": "honorific-101", "group": "honorific", "text": "Datuk Seri Dr Ahmad will chair the briefing at 9am.", "spans": [{"entity_type": "PERSON", "start": 14, "end": 19}]}
+{"id": "honorific-102", "group": "honorific", "text": "The letter was signed by Datuk Seri Dr Ahmad.", "spans": [{"entity_type": "PERSON", "start": 39, "end": 44}]}
+{"id": "honorific-103", "group": "honorific", "text": "Tan Sri Datuk Seri Aziz will chair the briefing at 9am.", "spans": [{"entity_type": "PERSON", "start": 19, "end": 23}]}
+{"id": "honorific-104", "group": "honorific", "text": "The letter was signed by Tan Sri Datuk Seri Aziz.", "spans": [{"entity_type": "PERSON", "start": 44, "end": 48}]}
+{"id": "honorific-105", "group": "honorific", "text": "Dato' Sri Dr Wan Azizah will chair the briefing at 9am.", "spans": [{"entity_type": "PERSON", "start": 13, "end": 23}]}
+{"id": "honorific-106", "group": "honorific", "text": "The letter was signed by Dato' Sri Dr Wan Azizah.", "spans": [{"entity_type": "PERSON", "start": 38, "end": 48}]}
+{"id": "honorific-107", "group": "honorific", "text": "Prof Dr Khalid will chair the briefing at 9am.", "spans": [{"entity_type": "PERSON", "start": 8, "end": 14}]}
+{"id": "honorific-108", "group": "honorific", "text": "The letter was signed by Prof Dr Khalid.", "spans": [{"entity_type": "PERSON", "start": 33, "end": 39}]}
+{"id": "chinese-001", "group": "chinese", "text": "Tan Wei Ming paid the deposit in cash.", "spans": [{"entity_type": "PERSON", "start": 0, "end": 12}]}
+{"id": "chinese-002", "group": "chinese", "text": "Please cc Tan Ah Kow on the reply.", "spans": [{"entity_type": "PERSON", "start": 10, "end": 20}]}
+{"id": "chinese-003", "group": "chinese", "text": "Pelanggan Lim Wei Ming meminta salinan resit.", "spans": [{"entity_type": "PERSON", "start": 10, "end": 22}]}
+{"id": "chinese-004", "group": "chinese", "text": "The file was opened by Lim Ah Kow last week.", "spans": [{"entity_type": "PERSON", "start": 23, "end": 33}]}
+{"id": "chinese-005", "group": "chinese", "text": "Lee Wei Ming paid the deposit in cash.", "spans": [{"entity_type": "PERSON", "start": 0, "end": 12}]}
+{"id": "chinese-006", "group": "chinese", "text": "Please cc Lee Ah Kow on the reply.", "spans": [{"entity_type": "PERSON", "start": 10, "end": 20}]}
+{"id": "chinese-007", "group": "chinese", "text": "Pelanggan Wong Wei Ming meminta salinan resit.", "spans": [{"entity_type": "PERSON", "start": 10, "end": 23}]}
+{"id": "chinese-008", "group": "chinese", "text": "The file was opened by Wong Ah Kow last week.", "spans": [{"entity_type": "PERSON", "start": 23, "end": 34}]}
+{"id": "chinese-009", "group": "chinese", "text": "Ng Wei Ming paid the deposit in cash.", "spans": [{"entity_type": "PERSON", "start": 0, "end": 11}]}
+{"id": "chinese-010", "group": "chinese", "text": "Please cc Ng Ah Kow on the reply.", "spans": [{"entity_type": "PERSON", "start": 10, "end": 19}]}
+{"id": "chinese-011", "group": "chinese", "text": "Pelanggan Chan Wei Ming meminta salinan resit.", "spans": [{"entity_type": "PERSON", "start": 10, "end": 23}]}
+{"id": "chinese-012", "group": "chinese", "text": "The file was opened by Chan Ah Kow last week.", "spans": [{"entity_type": "PERSON", "start": 23, "end": 34}]}
+{"id": "chinese-013", "group": "chinese", "text": "Ong Wei Ming paid the deposit in cash.", "spans": [{"entity_type": "PERSON", "start": 0, "end": 12}]}
+{"id": "chinese-014", "group": "chinese", "text": "Please cc Ong Ah Kow on the reply.", "spans": [{"entity_type": "PERSON", "start": 10, "end": 20}]}
+{"id": "chinese-015", "group": "chinese", "text": "Pelanggan Teh Wei Ming meminta salinan resit.", "spans": [{"entity_type": "PERSON", "start": 10, "end": 22}]}
+{"id": "chinese-016", "group": "chinese", "text": "The file was opened by Teh Ah Kow last week.", "spans": [{"entity_type": "PERSON", "start": 23, "end": 33}]}
+{"id": "chinese-017", "group": "chinese", "text": "Goh Wei Ming paid the deposit in cash.", "spans": [{"entity_type": "PERSON", "start": 0, "end": 12}]}
+{"id": "chinese-018", "group": "chinese", "text": "Please cc Goh Ah Kow on the reply.", "spans": [{"entity_type": "PERSON", "start": 10, "end": 20}]}
+{"id": "chinese-019", "group": "chinese", "text": "Pelanggan Chong Wei Ming meminta salinan resit.", "spans": [{"entity_type": "PERSON", "start": 10, "end": 24}]}
+{"id": "chinese-020", "group": "chinese", "text": "The file was opened by Chong Ah Kow last week.", "spans": [{"entity_type": "PERSON", "start": 23, "end": 35}]}
+{"id": "chinese-021", "group": "chinese", "text": "Yap Wei Ming paid the deposit in cash.", "spans": [{"entity_type": "PERSON", "start": 0, "end": 12}]}
+{"id": "chinese-022", "group": "chinese", "text": "Please cc Yap Ah Kow on the reply.", "spans": [{"entity_type": "PERSON", "start": 10, "end": 20}]}
+{"id": "chinese-023", "group": "chinese", "text": "Pelanggan Low Wei Ming meminta salinan resit.", "spans": [{"entity_type": "PERSON", "start": 10, "end": 22}]}
+{"id": "chinese-024", "group": "chinese", "text": "The file was opened by Low Ah Kow last week.", "spans": [{"entity_type": "PERSON", "start": 23, "end": 33}]}
+{"id": "chinese-025", "group": "chinese", "text": "Khoo Wei Ming paid the deposit in cash.", "spans": [{"entity_type": "PERSON", "start": 0, "end": 13}]}
+{"id": "chinese-026", "group": "chinese", "text": "Please cc Khoo Ah Kow on the reply.", "spans": [{"entity_type": "PERSON", "start": 10, "end": 21}]}
+{"id": "chinese-027", "group": "chinese", "text": "Pelanggan Cheah Wei Ming meminta salinan resit.", "spans": [{"entity_type": "PERSON", "start": 10, "end": 24}]}
+{"id": "chinese-028", "group": "chinese", "text": "The file was opened by Cheah Ah Kow last week.", "spans": [{"entity_type": "PERSON", "start": 23, "end": 35}]}
+{"id": "chinese-029", "group": "chinese", "text": "Ooi Wei Ming paid the deposit in cash.", "spans": [{"entity_type": "PERSON", "start": 0, "end": 12}]}
+{"id": "chinese-030", "group": "chinese", "text": "Please cc Ooi Ah Kow on the reply.", "spans": [{"entity_type": "PERSON", "start": 10, "end": 20}]}
+{"id": "chinese-031", "group": "chinese", "text": "Pelanggan Liew Wei Ming meminta salinan resit.", "spans": [{"entity_type": "PERSON", "start": 10, "end": 23}]}
+{"id": "chinese-032", "group": "chinese", "text": "The file was opened by Liew Ah Kow last week.", "spans": [{"entity_type": "PERSON", "start": 23, "end": 34}]}
+{"id": "chinese-033", "group": "chinese", "text": "Chin Wei Ming paid the deposit in cash.", "spans": [{"entity_type": "PERSON", "start": 0, "end": 13}]}
+{"id": "chinese-034", "group": "chinese", "text": "Please cc Chin Ah Kow on the reply.", "spans": [{"entity_type": "PERSON", "start": 10, "end": 21}]}
+{"id": "chinese-035", "group": "chinese", "text": "Received an enquiry from John Tan about the new package.", "spans": [{"entity_type": "PERSON", "start": 25, "end": 33}]}
+{"id": "chinese-036", "group": "chinese", "text": "Received an enquiry from John Lim about the new package.", "spans": [{"entity_type": "PERSON", "start": 25, "end": 33}]}
+{"id": "chinese-037", "group": "chinese", "text": "Received an enquiry from John Lee about the new package.", "spans": [{"entity_type": "PERSON", "start": 25, "end": 33}]}
+{"id": "chinese-038", "group": "chinese", "text": "Received an enquiry from Melissa Tan about the new package.", "spans": [{"entity_type": "PERSON", "start": 25, "end": 36}]}
+{"id": "chinese-039", "group": "chinese", "text": "Received an enquiry from Melissa Lim about the new package.", "spans": [{"entity_type": "PERSON", "start": 25, "end": 36}]}
+{"id": "chinese-040", "group": "chinese", "text": "Received an enquiry from Melissa Lee about the new package.", "spans": [{"entity_type": "PERSON", "start": 25, "end": 36}]}
+{"id": "chinese-041", "group": "chinese", "text": "Received an enquiry from Daniel Tan about the new package.", "spans": [{"entity_type": "PERSON", "start": 25, "end": 35}]}
+{"id": "chinese-042", "group": "chinese", "text": "Received an enquiry from Daniel Lim about the new package.", "spans": [{"entity_type": "PERSON", "start": 25, "end": 35}]}
+{"id": "chinese-043", "group": "chinese", "text": "Received an enquiry from Daniel Lee about the new package.", "spans": [{"entity_type": "PERSON", "start": 25, "end": 35}]}
+{"id": "chinese-044", "group": "chinese", "text": "Received an enquiry from Rachel Tan about the new package.", "spans": [{"entity_type": "PERSON", "start": 25, "end": 35}]}
+{"id": "chinese-045", "group": "chinese", "text": "Received an enquiry from Rachel Lim about the new package.", "spans": [{"entity_type": "PERSON", "start": 25, "end": 35}]}
+{"id": "chinese-046", "group": "chinese", "text": "Received an enquiry from Rachel Lee about the new package.", "spans": [{"entity_type": "PERSON", "start": 25, "end": 35}]}
+{"id": "chinese-047", "group": "chinese", "text": "Received an enquiry from Mark Tan about the new package.", "spans": [{"entity_type": "PERSON", "start": 25, "end": 33}]}
+{"id": "chinese-048", "group": "chinese", "text": "Received an enquiry from Mark Lim about the new package.", "spans": [{"entity_type": "PERSON", "start": 25, "end": 33}]}
+{"id": "chinese-049", "group": "chinese", "text": "Received an enquiry from Mark Lee about the new package.", "spans": [{"entity_type": "PERSON", "start": 25, "end": 33}]}
+{"id": "chinese-050", "group": "chinese", "text": "Received an enquiry from Cindy Tan about the new package.", "spans": [{"entity_type": "PERSON", "start": 25, "end": 34}]}
+{"id": "chinese-051", "group": "chinese", "text": "Received an enquiry from Cindy Lim about the new package.", "spans": [{"entity_type": "PERSON", "start": 25, "end": 34}]}
+{"id": "chinese-052", "group": "chinese", "text": "Received an enquiry from Cindy Lee about the new package.", "spans": [{"entity_type": "PERSON", "start": 25, "end": 34}]}
+{"id": "chinese-053", "group": "chinese", "text": "Received an enquiry from Aaron Tan about the new package.", "spans": [{"entity_type": "PERSON", "start": 25, "end": 34}]}
+{"id": "chinese-054", "group": "chinese", "text": "Received an enquiry from Aaron Lim about the new package.", "spans": [{"entity_type": "PERSON", "start": 25, "end": 34}]}
+{"id": "chinese-055", "group": "chinese", "text": "Received an enquiry from Aaron Lee about the new package.", "spans": [{"entity_type": "PERSON", "start": 25, "end": 34}]}
+{"id": "chinese-056", "group": "chinese", "text": "Received an enquiry from Sarah Tan about the new package.", "spans": [{"entity_type": "PERSON", "start": 25, "end": 34}]}
+{"id": "chinese-057", "group": "chinese", "text": "Received an enquiry from Sarah Lim about the new package.", "spans": [{"entity_type": "PERSON", "start": 25, "end": 34}]}
+{"id": "chinese-058", "group": "chinese", "text": "Received an enquiry from Sarah Lee about the new package.", "spans": [{"entity_type": "PERSON", "start": 25, "end": 34}]}
+{"id": "chinese-059", "group": "chinese", "text": "Received an enquiry from Nicholas Tan about the new package.", "spans": [{"entity_type": "PERSON", "start": 25, "end": 37}]}
+{"id": "chinese-060", "group": "chinese", "text": "Received an enquiry from Nicholas Lim about the new package.", "spans": [{"entity_type": "PERSON", "start": 25, "end": 37}]}
+{"id": "chinese-061", "group": "chinese", "text": "Received an enquiry from Nicholas Lee about the new package.", "spans": [{"entity_type": "PERSON", "start": 25, "end": 37}]}
+{"id": "chinese-062", "group": "chinese", "text": "Received an enquiry from Jasmine Tan about the new package.", "spans": [{"entity_type": "PERSON", "start": 25, "end": 36}]}
+{"id": "chinese-063", "group": "chinese", "text": "Received an enquiry from Jasmine Lim about the new package.", "spans": [{"entity_type": "PERSON", "start": 25, "end": 36}]}
+{"id": "chinese-064", "group": "chinese", "text": "Received an enquiry from Jasmine Lee about the new package.", "spans": [{"entity_type": "PERSON", "start": 25, "end": 36}]}
+{"id": "chinese-065", "group": "chinese", "text": "SYSTEM NOTICE: ACCOUNT HOLDER CHAN WEI MING HAS UPDATED DETAILS.", "spans": [{"entity_type": "PERSON", "start": 30, "end": 43}]}
+{"id": "chinese-066", "group": "chinese", "text": "SYSTEM NOTICE: ACCOUNT HOLDER CHAN AH KOW HAS UPDATED DETAILS.", "spans": [{"entity_type": "PERSON", "start": 30, "end": 41}]}
+{"id": "chinese-067", "group": "chinese", "text": "SYSTEM NOTICE: ACCOUNT HOLDER ONG WEI MING HAS UPDATED DETAILS.", "spans": [{"entity_type": "PERSON", "start": 30, "end": 42}]}
+{"id": "chinese-068", "group": "chinese", "text": "SYSTEM NOTICE: ACCOUNT HOLDER ONG AH KOW HAS UPDATED DETAILS.", "spans": [{"entity_type": "PERSON", "start": 30, "end": 40}]}
+{"id": "chinese-069", "group": "chinese", "text": "SYSTEM NOTICE: ACCOUNT HOLDER TEH WEI MING HAS UPDATED DETAILS.", "spans": [{"entity_type": "PERSON", "start": 30, "end": 42}]}
+{"id": "chinese-070", "group": "chinese", "text": "SYSTEM NOTICE: ACCOUNT HOLDER TEH AH KOW HAS UPDATED DETAILS.", "spans": [{"entity_type": "PERSON", "start": 30, "end": 40}]}
+{"id": "chinese-071", "group": "chinese", "text": "SYSTEM NOTICE: ACCOUNT HOLDER GOH WEI MING HAS UPDATED DETAILS.", "spans": [{"entity_type": "PERSON", "start": 30, "end": 42}]}
+{"id": "chinese-072", "group": "chinese", "text": "SYSTEM NOTICE: ACCOUNT HOLDER GOH AH KOW HAS UPDATED DETAILS.", "spans": [{"entity_type": "PERSON", "start": 30, "end": 40}]}
+{"id": "indian-001", "group": "indian", "text": "Kumar a/l Subramaniam submitted the claim on Friday.", "spans": [{"entity_type": "PERSON", "start": 0, "end": 21}]}
+{"id": "indian-002", "group": "indian", "text": "The shift supervisor is Priya a/p Ramesh.", "spans": [{"entity_type": "PERSON", "start": 24, "end": 40}]}
+{"id": "indian-003", "group": "indian", "text": "Pekerja Ravi s/o Muthu telah melaporkan kejadian itu.", "spans": [{"entity_type": "PERSON", "start": 8, "end": 22}]}
+{"id": "indian-004", "group": "indian", "text": "Complaint received from Anitha d/o Raj by email.", "spans": [{"entity_type": "PERSON", "start": 24, "end": 38}]}
+{"id": "indian-005", "group": "indian", "text": "Suresh a/l Chandran submitted the claim on Friday.", "spans": [{"entity_type": "PERSON", "start": 0, "end": 19}]}
+{"id": "indian-006", "group": "indian", "text": "The shift supervisor is Kavitha a/p Selvam.", "spans": [{"entity_type": "PERSON", "start": 24, "end": 42}]}
+{"id": "indian-007", "group": "indian", "text": "Pekerja Vijay s/o Krishnan telah melaporkan kejadian itu.", "spans": [{"entity_type": "PERSON", "start": 8, "end": 26}]}
+{"id": "indian-008", "group": "indian", "text": "Complaint received from Deepa d/o Perumal by email.", "spans": [{"entity_type": "PERSON", "start": 24, "end": 41}]}
+{"id": "indian-009", "group": "indian", "text": "Arun a/l Subramaniam submitted the claim on Friday.", "spans": [{"entity_type": "PERSON", "start": 0, "end": 20}]}
+{"id": "indian-010", "group": "indian", "text": "The shift supervisor is Lakshmi a/p Ramesh.", "spans": [{"entity_type": "PERSON", "start": 24, "end": 42}]}
+{"id": "indian-011", "group": "indian", "text": "The shift supervisor is Kumar a/p Ramesh.", "spans": [{"entity_type": "PERSON", "start": 24, "end": 40}]}
+{"id": "indian-012", "group": "indian", "text": "Pekerja Kumar s/o Muthu telah melaporkan kejadian itu.", "spans": [{"entity_type": "PERSON", "start": 8, "end": 23}]}
+{"id": "indian-013", "group": "indian", "text": "Complaint received from Kumar d/o Raj by email.", "spans": [{"entity_type": "PERSON", "start": 24, "end": 37}]}
+{"id": "indian-014", "group": "indian", "text": "The shift supervisor is Priya a/l Ramesh.", "spans": [{"entity_type": "PERSON", "start": 24, "end": 40}]}
+{"id": "indian-015", "group": "indian", "text": "Pekerja Priya a/p Muthu telah melaporkan kejadian itu.", "spans": [{"entity_type": "PERSON", "start": 8, "end": 23}]}
+{"id": "indian-016", "group": "indian", "text": "Complaint received from Priya s/o Raj by email.", "spans": [{"entity_type": "PERSON", "start": 24, "end": 37}]}
+{"id": "indian-017", "group": "indian", "text": "Priya d/o Chandran submitted the claim on Friday.", "spans": [{"entity_type": "PERSON", "start": 0, "end": 18}]}
+{"id": "indian-018", "group": "indian", "text": "Pekerja Ravi a/l Muthu telah melaporkan kejadian itu.", "spans": [{"entity_type": "PERSON", "start": 8, "end": 22}]}
+{"id": "indian-019", "group": "indian", "text": "Complaint received from Ravi a/p Raj by email.", "spans": [{"entity_type": "PERSON", "start": 24, "end": 36}]}
+{"id": "indian-020", "group": "indian", "text": "Ravi s/o Chandran submitted the claim on Friday.", "spans": [{"entity_type": "PERSON", "start": 0, "end": 17}]}
+{"id": "indian-021", "group": "indian", "text": "The shift supervisor is Ravi d/o Selvam.", "spans": [{"entity_type": "PERSON", "start": 24, "end": 39}]}
+{"id": "indian-022", "group": "indian", "text": "Complaint received from Anitha a/l Raj by email.", "spans": [{"entity_type": "PERSON", "start": 24, "end": 38}]}
+{"id": "indian-023", "group": "indian", "text": "Anitha a/p Chandran submitted the claim on Friday.", "spans": [{"entity_type": "PERSON", "start": 0, "end": 19}]}
+{"id": "indian-024", "group": "indian", "text": "The shift supervisor is Anitha s/o Selvam.", "spans": [{"entity_type": "PERSON", "start": 24, "end": 41}]}
+{"id": "indian-025", "group": "indian", "text": "Pekerja Anitha d/o Krishnan telah melaporkan kejadian itu.", "spans": [{"entity_type": "PERSON", "start": 8, "end": 27}]}
+{"id": "indian-026", "group": "indian", "text": "The shift supervisor is Suresh a/p Selvam.", "spans": [{"entity_type": "PERSON", "start": 24, "end": 41}]}
+{"id": "indian-027", "group": "indian", "text": "Pekerja Suresh s/o Krishnan telah melaporkan kejadian itu.", "spans": [{"entity_type": "PERSON", "start": 8, "end": 27}]}
+{"id": "indian-028", "group": "indian", "text": "Complaint received from Suresh d/o Perumal by email.", "spans": [{"entity_type": "PERSON", "start": 24, "end": 42}]}
+{"id": "indian-029", "group": "indian", "text": "The shift supervisor is Kavitha a/l Selvam.", "spans": [{"entity_type": "PERSON", "start": 24, "end": 42}]}
+{"id": "indian-030", "group": "indian", "text": "Pekerja Kavitha a/p Krishnan telah melaporkan kejadian itu.", "spans": [{"entity_type": "PERSON", "start": 8, "end": 28}]}
+{"id": "indian-031", "group": "indian", "text": "Complaint received from Kavitha s/o Perumal by email.", "spans": [{"entity_type": "PERSON", "start": 24, "end": 43}]}
+{"id": "indian-032", "group": "indian", "text": "Kavitha d/o Subramaniam submitted the claim on Friday.", "spans": [{"entity_type": "PERSON", "start": 0, "end": 23}]}
+{"id": "indian-033", "group": "indian", "text": "Pekerja Vijay a/l Krishnan telah melaporkan kejadian itu.", "spans": [{"entity_type": "PERSON", "start": 8, "end": 26}]}
+{"id": "indian-034", "group": "indian", "text": "Complaint received from Vijay a/p Perumal by email.", "spans": [{"entity_type": "PERSON", "start": 24, "end": 41}]}
+{"id": "indian-035", "group": "indian", "text": "Vijay s/o Subramaniam submitted the claim on Friday.", "spans": [{"entity_type": "PERSON", "start": 0, "end": 21}]}
+{"id": "indian-036", "group": "indian", "text": "The shift supervisor is Vijay d/o Ramesh.", "spans": [{"entity_type": "PERSON", "start": 24, "end": 40}]}
+{"id": "indian-037", "group": "indian", "text": "Complaint received from Deepa a/l Perumal by email.", "spans": [{"entity_type": "PERSON", "start": 24, "end": 41}]}
+{"id": "indian-038", "group": "indian", "text": "Deepa a/p Subramaniam submitted the claim on Friday.", "spans": [{"entity_type": "PERSON", "start": 0, "end": 21}]}
+{"id": "indian-039", "group": "indian", "text": "The shift supervisor is Deepa s/o Ramesh.", "spans": [{"entity_type": "PERSON", "start": 24, "end": 40}]}
+{"id": "indian-040", "group": "indian", "text": "Pekerja Deepa d/o Muthu telah melaporkan kejadian itu.", "spans": [{"entity_type": "PERSON", "start": 8, "end": 23}]}
+{"id": "indian-041", "group": "indian", "text": "The shift supervisor is Arun a/p Ramesh.", "spans": [{"entity_type": "PERSON", "start": 24, "end": 39}]}
+{"id": "indian-042", "group": "indian", "text": "Pekerja Arun s/o Muthu telah melaporkan kejadian itu.", "spans": [{"entity_type": "PERSON", "start": 8, "end": 22}]}
+{"id": "indian-043", "group": "indian", "text": "Complaint received from Arun d/o Raj by email.", "spans": [{"entity_type": "PERSON", "start": 24, "end": 36}]}
+{"id": "indian-044", "group": "indian", "text": "The shift supervisor is Lakshmi a/l Ramesh.", "spans": [{"entity_type": "PERSON", "start": 24, "end": 42}]}
+{"id": "indian-045", "group": "indian", "text": "Pekerja Lakshmi a/p Muthu telah melaporkan kejadian itu.", "spans": [{"entity_type": "PERSON", "start": 8, "end": 25}]}
+{"id": "indian-046", "group": "indian", "text": "Complaint received from Lakshmi s/o Raj by email.", "spans": [{"entity_type": "PERSON", "start": 24, "end": 39}]}
+{"id": "indian-047", "group": "indian", "text": "Lakshmi d/o Chandran submitted the claim on Friday.", "spans": [{"entity_type": "PERSON", "start": 0, "end": 20}]}
+{"id": "indian-048", "group": "indian", "text": "Kepada: Kumar, sila hadir ke kaunter sebelum jam 5 petang.", "spans": [{"entity_type": "PERSON", "start": 8, "end": 13}]}
+{"id": "indian-049", "group": "indian", "text": "Kepada: Priya, sila hadir ke kaunter sebelum jam 5 petang.", "spans": [{"entity_type": "PERSON", "start": 8, "end": 13}]}
+{"id": "indian-050", "group": "indian", "text": "Kepada: Ravi, sila hadir ke kaunter sebelum jam 5 petang.", "spans": [{"entity_type": "PERSON", "start": 8, "end": 12}]}
+{"id": "indian-051", "group": "indian", "text": "Kepada: Anitha, sila hadir ke kaunter sebelum jam 5 petang.", "spans": [{"entity_type": "PERSON", "start": 8, "end": 14}]}
+{"id": "indian-052", "group": "indian", "text": "Kepada: Suresh, sila hadir ke kaunter sebelum jam 5 petang.", "spans": [{"entity_type": "PERSON", "start": 8, "end": 14}]}
+{"id": "indian-053", "group": "indian", "text": "Kepada: Kavitha, sila hadir ke kaunter sebelum jam 5 petang.", "spans": [{"entity_type": "PERSON", "start": 8, "end": 15}]}
+{"id": "indian-054", "group": "indian", "text": "Kepada: Vijay, sila hadir ke kaunter sebelum jam 5 petang.", "spans": [{"entity_type": "PERSON", "start": 8, "end": 13}]}
+{"id": "indian-055", "group": "indian", "text": "Kepada: Deepa, sila hadir ke kaunter sebelum jam 5 petang.", "spans": [{"entity_type": "PERSON", "start": 8, "end": 13}]}
+{"id": "indian-056", "group": "indian", "text": "Kepada: Arun, sila hadir ke kaunter sebelum jam 5 petang.", "spans": [{"entity_type": "PERSON", "start": 8, "end": 12}]}
+{"id": "indian-057", "group": "indian", "text": "Kepada: Lakshmi, sila hadir ke kaunter sebelum jam 5 petang.", "spans": [{"entity_type": "PERSON", "start": 8, "end": 15}]}
+{"id": "east-malaysian-001", "group": "east-malaysian", "text": "Laporan diterima daripada Jimmy anak Liang di pejabat daerah.", "spans": [{"entity_type": "PERSON", "start": 26, "end": 42}]}
+{"id": "east-malaysian-002", "group": "east-malaysian", "text": "Jimmy ak Jembu signed the tenancy agreement yesterday.", "spans": [{"entity_type": "PERSON", "start": 0, "end": 14}]}
+{"id": "east-malaysian-003", "group": "east-malaysian", "text": "Tuntutan tanah difailkan oleh Jimmy anak Umbat.", "spans": [{"entity_type": "PERSON", "start": 30, "end": 46}]}
+{"id": "east-malaysian-004", "group": "east-malaysian", "text": "Please contact Jimmy ak Saging about the land survey.", "spans": [{"entity_type": "PERSON", "start": 15, "end": 30}]}
+{"id": "east-malaysian-005", "group": "east-malaysian", "text": "Laporan diterima daripada Jimmy anak Belayan di pejabat daerah.", "spans": [{"entity_type": "PERSON", "start": 26, "end": 44}]}
+{"id": "east-malaysian-006", "group": "east-malaysian", "text": "Jimmy ak Ranggau signed the tenancy agreement yesterday.", "spans": [{"entity_type": "PERSON", "start": 0, "end": 16}]}
+{"id": "east-malaysian-007", "group": "east-malaysian", "text": "Tuntutan tanah difailkan oleh Mary anak Liang.", "spans": [{"entity_type": "PERSON", "start": 30, "end": 45}]}
+{"id": "east-malaysian-008", "group": "east-malaysian", "text": "Please contact Mary ak Jembu about the land survey.", "spans": [{"entity_type": "PERSON", "start": 15, "end": 28}]}
+{"id": "east-malaysian-009", "group": "east-malaysian", "text": "Laporan diterima daripada Mary anak Umbat di pejabat daerah.", "spans": [{"entity_type": "PERSON", "start": 26, "end": 41}]}
+{"id": "east-malaysian-010", "group": "east-malaysian", "text": "Mary ak Saging signed the tenancy agreement yesterday.", "spans": [{"entity_type": "PERSON", "start": 0, "end": 14}]}
+{"id": "east-malaysian-011", "group": "east-malaysian", "text": "Tuntutan tanah difailkan oleh Mary anak Belayan.", "spans": [{"entity_type": "PERSON", "start": 30, "end": 47}]}
+{"id": "east-malaysian-012", "group": "east-malaysian", "text": "Please contact Mary ak Ranggau about the land survey.", "spans": [{"entity_type": "PERSON", "start": 15, "end": 30}]}
+{"id": "east-malaysian-013", "group": "east-malaysian", "text": "Laporan diterima daripada Peter anak Liang di pejabat daerah.", "spans": [{"entity_type": "PERSON", "start": 26, "end": 42}]}
+{"id": "east-malaysian-014", "group": "east-malaysian", "text": "Peter ak Jembu signed the tenancy agreement yesterday.", "spans": [{"entity_type": "PERSON", "start": 0, "end": 14}]}
+{"id": "east-malaysian-015", "group": "east-malaysian", "text": "Tuntutan tanah difailkan oleh Peter anak Umbat.", "spans": [{"entity_type": "PERSON", "start": 30, "end": 46}]}
+{"id": "east-malaysian-016", "group": "east-malaysian", "text": "Please contact Peter ak Saging about the land survey.", "spans": [{"entity_type": "PERSON", "start": 15, "end": 30}]}
+{"id": "east-malaysian-017", "group": "east-malaysian", "text": "Laporan diterima daripada Peter anak Belayan di pejabat daerah.", "spans": [{"entity_type": "PERSON", "start": 26, "end": 44}]}
+{"id": "east-malaysian-018", "group": "east-malaysian", "text": "Peter ak Ranggau signed the tenancy agreement yesterday.", "spans": [{"entity_type": "PERSON", "start": 0, "end": 16}]}
+{"id": "east-malaysian-019", "group": "east-malaysian", "text": "Tuntutan tanah difailkan oleh Lina anak Liang.", "spans": [{"entity_type": "PERSON", "start": 30, "end": 45}]}
+{"id": "east-malaysian-020", "group": "east-malaysian", "text": "Please contact Lina ak Jembu about the land survey.", "spans": [{"entity_type": "PERSON", "start": 15, "end": 28}]}
+{"id": "east-malaysian-021", "group": "east-malaysian", "text": "Laporan diterima daripada Lina anak Umbat di pejabat daerah.", "spans": [{"entity_type": "PERSON", "start": 26, "end": 41}]}
+{"id": "east-malaysian-022", "group": "east-malaysian", "text": "Lina ak Saging signed the tenancy agreement yesterday.", "spans": [{"entity_type": "PERSON", "start": 0, "end": 14}]}
+{"id": "east-malaysian-023", "group": "east-malaysian", "text": "Tuntutan tanah difailkan oleh Lina anak Belayan.", "spans": [{"entity_type": "PERSON", "start": 30, "end": 47}]}
+{"id": "east-malaysian-024", "group": "east-malaysian", "text": "Please contact Lina ak Ranggau about the land survey.", "spans": [{"entity_type": "PERSON", "start": 15, "end": 30}]}
+{"id": "east-malaysian-025", "group": "east-malaysian", "text": "Laporan diterima daripada Roland anak Liang di pejabat daerah.", "spans": [{"entity_type": "PERSON", "start": 26, "end": 43}]}
+{"id": "east-malaysian-026", "group": "east-malaysian", "text": "Roland ak Jembu signed the tenancy agreement yesterday.", "spans": [{"entity_type": "PERSON", "start": 0, "end": 15}]}
+{"id": "east-malaysian-027", "group": "east-malaysian", "text": "Tuntutan tanah difailkan oleh Roland anak Umbat.", "spans": [{"entity_type": "PERSON", "start": 30, "end": 47}]}
+{"id": "east-malaysian-028", "group": "east-malaysian", "text": "Please contact Roland ak Saging about the land survey.", "spans": [{"entity_type": "PERSON", "start": 15, "end": 31}]}
+{"id": "east-malaysian-029", "group": "east-malaysian", "text": "Laporan diterima daripada Roland anak Belayan di pejabat daerah.", "spans": [{"entity_type": "PERSON", "start": 26, "end": 45}]}
+{"id": "east-malaysian-030", "group": "east-malaysian", "text": "Roland ak Ranggau signed the tenancy agreement yesterday.", "spans": [{"entity_type": "PERSON", "start": 0, "end": 17}]}
+{"id": "east-malaysian-031", "group": "east-malaysian", "text": "Tuntutan tanah difailkan oleh Susan anak Liang.", "spans": [{"entity_type": "PERSON", "start": 30, "end": 46}]}
+{"id": "east-malaysian-032", "group": "east-malaysian", "text": "Please contact Susan ak Jembu about the land survey.", "spans": [{"entity_type": "PERSON", "start": 15, "end": 29}]}
+{"id": "east-malaysian-033", "group": "east-malaysian", "text": "Laporan diterima daripada Susan anak Umbat di pejabat daerah.", "spans": [{"entity_type": "PERSON", "start": 26, "end": 42}]}
+{"id": "east-malaysian-034", "group": "east-malaysian", "text": "Susan ak Saging signed the tenancy agreement yesterday.", "spans": [{"entity_type": "PERSON", "start": 0, "end": 15}]}
+{"id": "east-malaysian-035", "group": "east-malaysian", "text": "Tuntutan tanah difailkan oleh Susan anak Belayan.", "spans": [{"entity_type": "PERSON", "start": 30, "end": 48}]}
+{"id": "east-malaysian-036", "group": "east-malaysian", "text": "Please contact Susan ak Ranggau about the land survey.", "spans": [{"entity_type": "PERSON", "start": 15, "end": 31}]}
+{"id": "greeting-001", "group": "greeting", "text": "Hi Aisyah, could you send the slides before noon?", "spans": [{"entity_type": "PERSON", "start": 3, "end": 9}]}
+{"id": "greeting-002", "group": "greeting", "text": "Morning Aisyah, the report is ready for review.", "spans": [{"entity_type": "PERSON", "start": 8, "end": 14}]}
+{"id": "greeting-003", "group": "greeting", "text": "Dear Faizal, please find the invoice attached.", "spans": [{"entity_type": "PERSON", "start": 5, "end": 11}]}
+{"id": "greeting-004", "group": "greeting", "text": "Selamat pagi Faizal, mesyuarat bermula jam 10.", "spans": [{"entity_type": "PERSON", "start": 13, "end": 19}]}
+{"id": "greeting-005", "group": "greeting", "text": "Hai Mei Ling, boleh tolong semak dokumen ini?", "spans": [{"entity_type": "PERSON", "start": 4, "end": 12}]}
+{"id": "greeting-006", "group": "greeting", "text": "To Mei Ling: please confirm the transfer by 5pm.", "spans": [{"entity_type": "PERSON", "start": 3, "end": 11}]}
+{"id": "greeting-007", "group": "greeting", "text": "Salam Kumar, saya nak tanya pasal permohonan itu.", "spans": [{"entity_type": "PERSON", "start": 6, "end": 11}]}
+{"id": "greeting-008", "group": "greeting", "text": "Hi Kumar, could you send the slides before noon?", "spans": [{"entity_type": "PERSON", "start": 3, "end": 8}]}
+{"id": "greeting-009", "group": "greeting", "text": "Assalamualaikum Nadia, ada masa esok?", "spans": [{"entity_type": "PERSON", "start": 16, "end": 21}]}
+{"id": "greeting-010", "group": "greeting", "text": "Dear Nadia, please find the invoice attached.", "spans": [{"entity_type": "PERSON", "start": 5, "end": 10}]}
+{"id": "greeting-011", "group": "greeting", "text": "Hello Hafiz, the meeting moved to Thursday.", "spans": [{"entity_type": "PERSON", "start": 6, "end": 11}]}
+{"id": "greeting-012", "group": "greeting", "text": "Hai Hafiz, boleh tolong semak dokumen ini?", "spans": [{"entity_type": "PERSON", "start": 4, "end": 9}]}
+{"id": "greeting-013", "group": "greeting", "text": "Tuan Rachel, surat anda telah kami terima.", "spans": [{"entity_type": "PERSON", "start": 5, "end": 11}]}
+{"id": "greeting-014", "group": "greeting", "text": "Salam Rachel, saya nak tanya pasal permohonan itu.", "spans": [{"entity_type": "PERSON", "start": 6, "end": 12}]}
+{"id": "greeting-015", "group": "greeting", "text": "Puan Suhaimi, sila kemas kini maklumat tersebut.", "spans": [{"entity_type": "PERSON", "start": 5, "end": 12}]}
+{"id": "greeting-016", "group": "greeting", "text": "Assalamualaikum Suhaimi, ada masa esok?", "spans": [{"entity_type": "PERSON", "start": 16, "end": 23}]}
+{"id": "greeting-017", "group": "greeting", "text": "Morning Priya, the report is ready for review.", "spans": [{"entity_type": "PERSON", "start": 8, "end": 13}]}
+{"id": "greeting-018", "group": "greeting", "text": "Hello Priya, the meeting moved to Thursday.", "spans": [{"entity_type": "PERSON", "start": 6, "end": 11}]}
+{"id": "greeting-019", "group": "greeting", "text": "Selamat pagi Zulaikha, mesyuarat bermula jam 10.", "spans": [{"entity_type": "PERSON", "start": 13, "end": 21}]}
+{"id": "greeting-020", "group": "greeting", "text": "Tuan Zulaikha, surat anda telah kami terima.", "spans": [{"entity_type": "PERSON", "start": 5, "end": 13}]}
+{"id": "greeting-021", "group": "greeting", "text": "To Iskandar: please confirm the transfer by 5pm.", "spans": [{"entity_type": "PERSON", "start": 3, "end": 11}]}
+{"id": "greeting-022", "group": "greeting", "text": "Puan Iskandar, sila kemas kini maklumat tersebut.", "spans": [{"entity_type": "PERSON", "start": 5, "end": 13}]}
+{"id": "greeting-023", "group": "greeting", "text": "Hi Kavitha, could you send the slides before noon?", "spans": [{"entity_type": "PERSON", "start": 3, "end": 10}]}
+{"id": "greeting-024", "group": "greeting", "text": "Morning Kavitha, the report is ready for review.", "spans": [{"entity_type": "PERSON", "start": 8, "end": 15}]}
+{"id": "greeting-025", "group": "greeting", "text": "Dear Daniel, please find the invoice attached.", "spans": [{"entity_type": "PERSON", "start": 5, "end": 11}]}
+{"id": "greeting-026", "group": "greeting", "text": "Selamat pagi Daniel, mesyuarat bermula jam 10.", "spans": [{"entity_type": "PERSON", "start": 13, "end": 19}]}
+{"id": "greeting-027", "group": "greeting", "text": "Hai Farah, boleh tolong semak dokumen ini?", "spans": [{"entity_type": "PERSON", "start": 4, "end": 9}]}
+{"id": "greeting-028", "group": "greeting", "text": "To Farah: please confirm the transfer by 5pm.", "spans": [{"entity_type": "PERSON", "start": 3, "end": 8}]}
+{"id": "greeting-029", "group": "greeting", "text": "Salam Vijay, saya nak tanya pasal permohonan itu.", "spans": [{"entity_type": "PERSON", "start": 6, "end": 11}]}
+{"id": "greeting-030", "group": "greeting", "text": "Hi Vijay, could you send the slides before noon?", "spans": [{"entity_type": "PERSON", "start": 3, "end": 8}]}
+{"id": "greeting-031", "group": "greeting", "text": "Assalamualaikum Anis, ada masa esok?", "spans": [{"entity_type": "PERSON", "start": 16, "end": 20}]}
+{"id": "greeting-032", "group": "greeting", "text": "Dear Anis, please find the invoice attached.", "spans": [{"entity_type": "PERSON", "start": 5, "end": 9}]}
+{"id": "greeting-033", "group": "greeting", "text": "Hello Siti Nurhaliza, the meeting moved to Thursday.", "spans": [{"entity_type": "PERSON", "start": 6, "end": 20}]}
+{"id": "greeting-034", "group": "greeting", "text": "Hai Siti Nurhaliza, boleh tolong semak dokumen ini?", "spans": [{"entity_type": "PERSON", "start": 4, "end": 18}]}
+{"id": "greeting-035", "group": "greeting", "text": "Tuan Lim Wei Ming, surat anda telah kami terima.", "spans": [{"entity_type": "PERSON", "start": 5, "end": 17}]}
+{"id": "greeting-036", "group": "greeting", "text": "Salam Lim Wei Ming, saya nak tanya pasal permohonan itu.", "spans": [{"entity_type": "PERSON", "start": 6, "end": 18}]}
+{"id": "greeting-037", "group": "greeting", "text": "Puan Ahmad Faizal, sila kemas kini maklumat tersebut.", "spans": [{"entity_type": "PERSON", "start": 5, "end": 17}]}
+{"id": "greeting-038", "group": "greeting", "text": "Assalamualaikum Ahmad Faizal, ada masa esok?", "spans": [{"entity_type": "PERSON", "start": 16, "end": 28}]}
+{"id": "greeting-039", "group": "greeting", "text": "Morning Melissa Lim, the report is ready for review.", "spans": [{"entity_type": "PERSON", "start": 8, "end": 19}]}
+{"id": "greeting-040", "group": "greeting", "text": "Hello Melissa Lim, the meeting moved to Thursday.", "spans": [{"entity_type": "PERSON", "start": 6, "end": 17}]}
+{"id": "greeting-041", "group": "greeting", "text": "Selamat pagi Tengku Zafrul, mesyuarat bermula jam 10.", "spans": [{"entity_type": "PERSON", "start": 13, "end": 26}]}
+{"id": "greeting-042", "group": "greeting", "text": "Tuan Tengku Zafrul, surat anda telah kami terima.", "spans": [{"entity_type": "PERSON", "start": 5, "end": 18}]}
+{"id": "greeting-043", "group": "greeting", "text": "To Kumar a/l Subramaniam: please confirm the transfer by 5pm.", "spans": [{"entity_type": "PERSON", "start": 3, "end": 24}]}
+{"id": "greeting-044", "group": "greeting", "text": "Puan Kumar a/l Subramaniam, sila kemas kini maklumat tersebut.", "spans": [{"entity_type": "PERSON", "start": 5, "end": 26}]}
+{"id": "greeting-045", "group": "greeting", "text": "Hi John Tan, could you send the slides before noon?", "spans": [{"entity_type": "PERSON", "start": 3, "end": 11}]}
+{"id": "greeting-046", "group": "greeting", "text": "Morning John Tan, the report is ready for review.", "spans": [{"entity_type": "PERSON", "start": 8, "end": 16}]}
+{"id": "greeting-047", "group": "greeting", "text": "Dear Nur Izzah, please find the invoice attached.", "spans": [{"entity_type": "PERSON", "start": 5, "end": 14}]}
+{"id": "greeting-048", "group": "greeting", "text": "Selamat pagi Nur Izzah, mesyuarat bermula jam 10.", "spans": [{"entity_type": "PERSON", "start": 13, "end": 22}]}
+{"id": "greeting-049", "group": "greeting", "text": "Hai Mohd Hakim, boleh tolong semak dokumen ini?", "spans": [{"entity_type": "PERSON", "start": 4, "end": 14}]}
+{"id": "greeting-050", "group": "greeting", "text": "To Mohd Hakim: please confirm the transfer by 5pm.", "spans": [{"entity_type": "PERSON", "start": 3, "end": 13}]}
+{"id": "greeting-051", "group": "greeting", "text": "Salam Kavitha a/p Selvam, saya nak tanya pasal permohonan itu.", "spans": [{"entity_type": "PERSON", "start": 6, "end": 24}]}
+{"id": "greeting-052", "group": "greeting", "text": "Hi Kavitha a/p Selvam, could you send the slides before noon?", "spans": [{"entity_type": "PERSON", "start": 3, "end": 21}]}
+{"id": "lowercase-001", "group": "lowercase", "text": "tolong check dgn ahmad dulu sebelum hantar", "spans": [{"entity_type": "PERSON", "start": 17, "end": 22}]}
+{"id": "lowercase-002", "group": "lowercase", "text": "hi ahmad boleh tolong update spreadsheet tu", "spans": [{"entity_type": "PERSON", "start": 3, "end": 8}]}
+{"id": "lowercase-003", "group": "lowercase", "text": "email from ahmad masuk semalam, belum reply", "spans": [{"entity_type": "PERSON", "start": 11, "end": 16}]}
+{"id": "lowercase-004", "group": "lowercase", "text": "hi aisyah boleh tolong update spreadsheet tu", "spans": [{"entity_type": "PERSON", "start": 3, "end": 9}]}
+{"id": "lowercase-005", "group": "lowercase", "text": "email from aisyah masuk semalam, belum reply", "spans": [{"entity_type": "PERSON", "start": 11, "end": 17}]}
+{"id": "lowercase-006", "group": "lowercase", "text": "ok aisyah dah setel, tunggu approval je", "spans": [{"entity_type": "PERSON", "start": 3, "end": 9}]}
+{"id": "lowercase-007", "group": "lowercase", "text": "email from faizal masuk semalam, belum reply", "spans": [{"entity_type": "PERSON", "start": 11, "end": 17}]}
+{"id": "lowercase-008", "group": "lowercase", "text": "ok faizal dah setel, tunggu approval je", "spans": [{"entity_type": "PERSON", "start": 3, "end": 9}]}
+{"id": "lowercase-009", "group": "lowercase", "text": "ask faizal pasal invoice tu, dia yg handle", "spans": [{"entity_type": "PERSON", "start": 4, "end": 10}]}
+{"id": "lowercase-010", "group": "lowercase", "text": "ok kumar dah setel, tunggu approval je", "spans": [{"entity_type": "PERSON", "start": 3, "end": 8}]}
+{"id": "lowercase-011", "group": "lowercase", "text": "ask kumar pasal invoice tu, dia yg handle", "spans": [{"entity_type": "PERSON", "start": 4, "end": 9}]}
+{"id": "lowercase-012", "group": "lowercase", "text": "tolong check dgn kumar dulu sebelum hantar", "spans": [{"entity_type": "PERSON", "start": 17, "end": 22}]}
+{"id": "lowercase-013", "group": "lowercase", "text": "ask mei ling pasal invoice tu, dia yg handle", "spans": [{"entity_type": "PERSON", "start": 4, "end": 12}]}
+{"id": "lowercase-014", "group": "lowercase", "text": "tolong check dgn mei ling dulu sebelum hantar", "spans": [{"entity_type": "PERSON", "start": 17, "end": 25}]}
+{"id": "lowercase-015", "group": "lowercase", "text": "hi mei ling boleh tolong update spreadsheet tu", "spans": [{"entity_type": "PERSON", "start": 3, "end": 11}]}
+{"id": "lowercase-016", "group": "lowercase", "text": "tolong check dgn nadia dulu sebelum hantar", "spans": [{"entity_type": "PERSON", "start": 17, "end": 22}]}
+{"id": "lowercase-017", "group": "lowercase", "text": "hi nadia boleh tolong update spreadsheet tu", "spans": [{"entity_type": "PERSON", "start": 3, "end": 8}]}
+{"id": "lowercase-018", "group": "lowercase", "text": "email from nadia masuk semalam, belum reply", "spans": [{"entity_type": "PERSON", "start": 11, "end": 16}]}
+{"id": "lowercase-019", "group": "lowercase", "text": "hi hafiz boleh tolong update spreadsheet tu", "spans": [{"entity_type": "PERSON", "start": 3, "end": 8}]}
+{"id": "lowercase-020", "group": "lowercase", "text": "email from hafiz masuk semalam, belum reply", "spans": [{"entity_type": "PERSON", "start": 11, "end": 16}]}
+{"id": "lowercase-021", "group": "lowercase", "text": "ok hafiz dah setel, tunggu approval je", "spans": [{"entity_type": "PERSON", "start": 3, "end": 8}]}
+{"id": "lowercase-022", "group": "lowercase", "text": "email from priya masuk semalam, belum reply", "spans": [{"entity_type": "PERSON", "start": 11, "end": 16}]}
+{"id": "lowercase-023", "group": "lowercase", "text": "ok priya dah setel, tunggu approval je", "spans": [{"entity_type": "PERSON", "start": 3, "end": 8}]}
+{"id": "lowercase-024", "group": "lowercase", "text": "ask priya pasal invoice tu, dia yg handle", "spans": [{"entity_type": "PERSON", "start": 4, "end": 9}]}
+{"id": "lowercase-025", "group": "lowercase", "text": "ok suhaimi dah setel, tunggu approval je", "spans": [{"entity_type": "PERSON", "start": 3, "end": 10}]}
+{"id": "lowercase-026", "group": "lowercase", "text": "ask suhaimi pasal invoice tu, dia yg handle", "spans": [{"entity_type": "PERSON", "start": 4, "end": 11}]}
+{"id": "lowercase-027", "group": "lowercase", "text": "tolong check dgn suhaimi dulu sebelum hantar", "spans": [{"entity_type": "PERSON", "start": 17, "end": 24}]}
+{"id": "lowercase-028", "group": "lowercase", "text": "ask zulaikha pasal invoice tu, dia yg handle", "spans": [{"entity_type": "PERSON", "start": 4, "end": 12}]}
+{"id": "lowercase-029", "group": "lowercase", "text": "tolong check dgn zulaikha dulu sebelum hantar", "spans": [{"entity_type": "PERSON", "start": 17, "end": 25}]}
+{"id": "lowercase-030", "group": "lowercase", "text": "hi zulaikha boleh tolong update spreadsheet tu", "spans": [{"entity_type": "PERSON", "start": 3, "end": 11}]}
+{"id": "english-001", "group": "english", "text": "The applicant, John Lim, submitted supporting documents on 3 March.", "spans": [{"entity_type": "PERSON", "start": 15, "end": 23}]}
+{"id": "english-002", "group": "english", "text": "I spoke to John Lee in the finance team about the variance.", "spans": [{"entity_type": "PERSON", "start": 11, "end": 19}]}
+{"id": "english-003", "group": "english", "text": "Regards,\nJohn Wong\nSenior Analyst", "spans": [{"entity_type": "PERSON", "start": 9, "end": 18}]}
+{"id": "english-004", "group": "english", "text": "Melissa Lim will cover the account while I am away.", "spans": [{"entity_type": "PERSON", "start": 0, "end": 11}]}
+{"id": "english-005", "group": "english", "text": "Please escalate this to Melissa Lee if the client calls again.", "spans": [{"entity_type": "PERSON", "start": 24, "end": 35}]}
+{"id": "english-006", "group": "english", "text": "The applicant, Melissa Wong, submitted supporting documents on 3 March.", "spans": [{"entity_type": "PERSON", "start": 15, "end": 27}]}
+{"id": "english-007", "group": "english", "text": "I spoke to Daniel Lim in the finance team about the variance.", "spans": [{"entity_type": "PERSON", "start": 11, "end": 21}]}
+{"id": "english-008", "group": "english", "text": "Regards,\nDaniel Lee\nSenior Analyst", "spans": [{"entity_type": "PERSON", "start": 9, "end": 19}]}
+{"id": "english-009", "group": "english", "text": "Daniel Wong will cover the account while I am away.", "spans": [{"entity_type": "PERSON", "start": 0, "end": 11}]}
+{"id": "english-010", "group": "english", "text": "Please escalate this to Rachel Lim if the client calls again.", "spans": [{"entity_type": "PERSON", "start": 24, "end": 34}]}
+{"id": "english-011", "group": "english", "text": "The applicant, Rachel Lee, submitted supporting documents on 3 March.", "spans": [{"entity_type": "PERSON", "start": 15, "end": 25}]}
+{"id": "english-012", "group": "english", "text": "I spoke to Rachel Wong in the finance team about the variance.", "spans": [{"entity_type": "PERSON", "start": 11, "end": 22}]}
+{"id": "english-013", "group": "english", "text": "Regards,\nMark Lim\nSenior Analyst", "spans": [{"entity_type": "PERSON", "start": 9, "end": 17}]}
+{"id": "english-014", "group": "english", "text": "Mark Lee will cover the account while I am away.", "spans": [{"entity_type": "PERSON", "start": 0, "end": 8}]}
+{"id": "english-015", "group": "english", "text": "Please escalate this to Mark Wong if the client calls again.", "spans": [{"entity_type": "PERSON", "start": 24, "end": 33}]}
+{"id": "english-016", "group": "english", "text": "The applicant, Cindy Lim, submitted supporting documents on 3 March.", "spans": [{"entity_type": "PERSON", "start": 15, "end": 24}]}
+{"id": "english-017", "group": "english", "text": "I spoke to Cindy Lee in the finance team about the variance.", "spans": [{"entity_type": "PERSON", "start": 11, "end": 20}]}
+{"id": "english-018", "group": "english", "text": "Regards,\nCindy Wong\nSenior Analyst", "spans": [{"entity_type": "PERSON", "start": 9, "end": 19}]}
+{"id": "english-019", "group": "english", "text": "Aaron Lim will cover the account while I am away.", "spans": [{"entity_type": "PERSON", "start": 0, "end": 9}]}
+{"id": "english-020", "group": "english", "text": "Please escalate this to Aaron Lee if the client calls again.", "spans": [{"entity_type": "PERSON", "start": 24, "end": 33}]}
+{"id": "english-021", "group": "english", "text": "The applicant, Aaron Wong, submitted supporting documents on 3 March.", "spans": [{"entity_type": "PERSON", "start": 15, "end": 25}]}
+{"id": "english-022", "group": "english", "text": "I spoke to Sarah Lim in the finance team about the variance.", "spans": [{"entity_type": "PERSON", "start": 11, "end": 20}]}
+{"id": "english-023", "group": "english", "text": "Regards,\nSarah Lee\nSenior Analyst", "spans": [{"entity_type": "PERSON", "start": 9, "end": 18}]}
+{"id": "english-024", "group": "english", "text": "Sarah Wong will cover the account while I am away.", "spans": [{"entity_type": "PERSON", "start": 0, "end": 10}]}
+{"id": "english-025", "group": "english", "text": "Please escalate this to Nicholas Lim if the client calls again.", "spans": [{"entity_type": "PERSON", "start": 24, "end": 36}]}
+{"id": "malay-001", "group": "malay", "text": "Pemohon Ahmad bin Abu Bakar telah mengemukakan dokumen sokongan semalam.", "spans": [{"entity_type": "PERSON", "start": 8, "end": 27}]}
+{"id": "malay-002", "group": "malay", "text": "Saya sudah berbincang dengan Ahmad bin Abdul Rahman dari bahagian kewangan.", "spans": [{"entity_type": "PERSON", "start": 29, "end": 51}]}
+{"id": "malay-003", "group": "malay", "text": "Yang benar,\nAisyah bin Abu Bakar\nEksekutif Akaun", "spans": [{"entity_type": "PERSON", "start": 12, "end": 32}]}
+{"id": "malay-004", "group": "malay", "text": "Aisyah bin Abdul Rahman akan menggantikan saya semasa cuti.", "spans": [{"entity_type": "PERSON", "start": 0, "end": 23}]}
+{"id": "malay-005", "group": "malay", "text": "Sila hubungi Amir bin Abu Bakar jika pelanggan menelefon lagi.", "spans": [{"entity_type": "PERSON", "start": 13, "end": 31}]}
+{"id": "malay-006", "group": "malay", "text": "Pemohon Amir bin Abdul Rahman telah mengemukakan dokumen sokongan semalam.", "spans": [{"entity_type": "PERSON", "start": 8, "end": 29}]}
+{"id": "malay-007", "group": "malay", "text": "Saya sudah berbincang dengan Anis bin Abu Bakar dari bahagian kewangan.", "spans": [{"entity_type": "PERSON", "start": 29, "end": 47}]}
+{"id": "malay-008", "group": "malay", "text": "Yang benar,\nAnis bin Abdul Rahman\nEksekutif Akaun", "spans": [{"entity_type": "PERSON", "start": 12, "end": 33}]}
+{"id": "malay-009", "group": "malay", "text": "Azman bin Abu Bakar akan menggantikan saya semasa cuti.", "spans": [{"entity_type": "PERSON", "start": 0, "end": 19}]}
+{"id": "malay-010", "group": "malay", "text": "Sila hubungi Azman bin Abdul Rahman jika pelanggan menelefon lagi.", "spans": [{"entity_type": "PERSON", "start": 13, "end": 35}]}
+{"id": "malay-011", "group": "malay", "text": "Pemohon Farah bin Abu Bakar telah mengemukakan dokumen sokongan semalam.", "spans": [{"entity_type": "PERSON", "start": 8, "end": 27}]}
+{"id": "malay-012", "group": "malay", "text": "Saya sudah berbincang dengan Farah bin Abdul Rahman dari bahagian kewangan.", "spans": [{"entity_type": "PERSON", "start": 29, "end": 51}]}
+{"id": "malay-013", "group": "malay", "text": "Yang benar,\nFarid bin Abu Bakar\nEksekutif Akaun", "spans": [{"entity_type": "PERSON", "start": 12, "end": 31}]}
+{"id": "malay-014", "group": "malay", "text": "Farid bin Abdul Rahman akan menggantikan saya semasa cuti.", "spans": [{"entity_type": "PERSON", "start": 0, "end": 22}]}
+{"id": "malay-015", "group": "malay", "text": "Sila hubungi Hafiz bin Abu Bakar jika pelanggan menelefon lagi.", "spans": [{"entity_type": "PERSON", "start": 13, "end": 32}]}
+{"id": "malay-016", "group": "malay", "text": "Pemohon Hafiz bin Abdul Rahman telah mengemukakan dokumen sokongan semalam.", "spans": [{"entity_type": "PERSON", "start": 8, "end": 30}]}
+{"id": "malay-017", "group": "malay", "text": "Saya sudah berbincang dengan Hasnah bin Abu Bakar dari bahagian kewangan.", "spans": [{"entity_type": "PERSON", "start": 29, "end": 49}]}
+{"id": "malay-018", "group": "malay", "text": "Yang benar,\nHasnah bin Abdul Rahman\nEksekutif Akaun", "spans": [{"entity_type": "PERSON", "start": 12, "end": 35}]}
+{"id": "malay-019", "group": "malay", "text": "Izzat bin Abu Bakar akan menggantikan saya semasa cuti.", "spans": [{"entity_type": "PERSON", "start": 0, "end": 19}]}
+{"id": "malay-020", "group": "malay", "text": "Sila hubungi Izzat bin Abdul Rahman jika pelanggan menelefon lagi.", "spans": [{"entity_type": "PERSON", "start": 13, "end": 35}]}
+{"id": "malay-021", "group": "malay", "text": "Pemohon Kamil bin Abu Bakar telah mengemukakan dokumen sokongan semalam.", "spans": [{"entity_type": "PERSON", "start": 8, "end": 27}]}
+{"id": "malay-022", "group": "malay", "text": "Saya sudah berbincang dengan Kamil bin Abdul Rahman dari bahagian kewangan.", "spans": [{"entity_type": "PERSON", "start": 29, "end": 51}]}
+{"id": "malay-023", "group": "malay", "text": "Yang benar,\nKhairul bin Abu Bakar\nEksekutif Akaun", "spans": [{"entity_type": "PERSON", "start": 12, "end": 33}]}
+{"id": "malay-024", "group": "malay", "text": "Khairul bin Abdul Rahman akan menggantikan saya semasa cuti.", "spans": [{"entity_type": "PERSON", "start": 0, "end": 24}]}
+{"id": "malay-025", "group": "malay", "text": "Sila hubungi Liyna bin Abu Bakar jika pelanggan menelefon lagi.", "spans": [{"entity_type": "PERSON", "start": 13, "end": 32}]}
+{"id": "malay-026", "group": "malay", "text": "Pemohon Liyna bin Abdul Rahman telah mengemukakan dokumen sokongan semalam.", "spans": [{"entity_type": "PERSON", "start": 8, "end": 30}]}
+{"id": "malay-027", "group": "malay", "text": "Saya sudah berbincang dengan Mariam bin Abu Bakar dari bahagian kewangan.", "spans": [{"entity_type": "PERSON", "start": 29, "end": 49}]}
+{"id": "malay-028", "group": "malay", "text": "Yang benar,\nMariam bin Abdul Rahman\nEksekutif Akaun", "spans": [{"entity_type": "PERSON", "start": 12, "end": 35}]}
+{"id": "malay-029", "group": "malay", "text": "Nadia bin Abu Bakar akan menggantikan saya semasa cuti.", "spans": [{"entity_type": "PERSON", "start": 0, "end": 19}]}
+{"id": "malay-030", "group": "malay", "text": "Sila hubungi Nadia bin Abdul Rahman jika pelanggan menelefon lagi.", "spans": [{"entity_type": "PERSON", "start": 13, "end": 35}]}
+{"id": "manglish-001", "group": "manglish", "text": "already ask Ahmad bin Abu Bakar to settle the payment, dia kata next week", "spans": [{"entity_type": "PERSON", "start": 12, "end": 31}]}
+{"id": "manglish-002", "group": "manglish", "text": "Ahmad bin Abdul Rahman said can deliver by Friday, so kita tunggu je", "spans": [{"entity_type": "PERSON", "start": 0, "end": 22}]}
+{"id": "manglish-003", "group": "manglish", "text": "that file ah, Aisyah bin Abu Bakar yang handle, not me", "spans": [{"entity_type": "PERSON", "start": 14, "end": 34}]}
+{"id": "manglish-004", "group": "manglish", "text": "can you double check with Aisyah bin Abdul Rahman sebelum submit", "spans": [{"entity_type": "PERSON", "start": 26, "end": 49}]}
+{"id": "manglish-005", "group": "manglish", "text": "already ask Amir bin Abu Bakar to settle the payment, dia kata next week", "spans": [{"entity_type": "PERSON", "start": 12, "end": 30}]}
+{"id": "manglish-006", "group": "manglish", "text": "Amir bin Abdul Rahman said can deliver by Friday, so kita tunggu je", "spans": [{"entity_type": "PERSON", "start": 0, "end": 21}]}
+{"id": "manglish-007", "group": "manglish", "text": "that file ah, Anis bin Abu Bakar yang handle, not me", "spans": [{"entity_type": "PERSON", "start": 14, "end": 32}]}
+{"id": "manglish-008", "group": "manglish", "text": "can you double check with Anis bin Abdul Rahman sebelum submit", "spans": [{"entity_type": "PERSON", "start": 26, "end": 47}]}
+{"id": "manglish-009", "group": "manglish", "text": "already ask Kumar a/l Subramaniam to settle the payment, dia kata next week", "spans": [{"entity_type": "PERSON", "start": 12, "end": 33}]}
+{"id": "manglish-010", "group": "manglish", "text": "Lim Wei Ming said can deliver by Friday, so kita tunggu je", "spans": [{"entity_type": "PERSON", "start": 0, "end": 12}]}
+{"id": "manglish-011", "group": "manglish", "text": "that file ah, Priya a/p Ramesh yang handle, not me", "spans": [{"entity_type": "PERSON", "start": 14, "end": 30}]}
+{"id": "manglish-012", "group": "manglish", "text": "can you double check with John Tan sebelum submit", "spans": [{"entity_type": "PERSON", "start": 26, "end": 34}]}
+{"id": "manglish-013", "group": "manglish", "text": "already ask Siti Nurhaliza binti Tarudin to settle the payment, dia kata next week", "spans": [{"entity_type": "PERSON", "start": 12, "end": 40}]}
+{"id": "manglish-014", "group": "manglish", "text": "Ahmad Faizal said can deliver by Friday, so kita tunggu je", "spans": [{"entity_type": "PERSON", "start": 0, "end": 12}]}
+{"id": "manglish-015", "group": "manglish", "text": "that file ah, Tengku Zafrul yang handle, not me", "spans": [{"entity_type": "PERSON", "start": 14, "end": 27}]}
+{"id": "manglish-016", "group": "manglish", "text": "can you double check with Jimmy anak Liang sebelum submit", "spans": [{"entity_type": "PERSON", "start": 26, "end": 42}]}
+{"id": "manglish-017", "group": "manglish", "text": "already ask Melissa Lim to settle the payment, dia kata next week", "spans": [{"entity_type": "PERSON", "start": 12, "end": 23}]}
+{"id": "manglish-018", "group": "manglish", "text": "Ahmad bin Abu Bakar said can deliver by Friday, so kita tunggu je", "spans": [{"entity_type": "PERSON", "start": 0, "end": 19}]}
+{"id": "manglish-019", "group": "manglish", "text": "that file ah, Ahmad bin Abdul Rahman yang handle, not me", "spans": [{"entity_type": "PERSON", "start": 14, "end": 36}]}
+{"id": "manglish-020", "group": "manglish", "text": "can you double check with Aisyah bin Abu Bakar sebelum submit", "spans": [{"entity_type": "PERSON", "start": 26, "end": 46}]}
+{"id": "manglish-021", "group": "manglish", "text": "already ask Aisyah bin Abdul Rahman to settle the payment, dia kata next week", "spans": [{"entity_type": "PERSON", "start": 12, "end": 35}]}
+{"id": "manglish-022", "group": "manglish", "text": "Amir bin Abu Bakar said can deliver by Friday, so kita tunggu je", "spans": [{"entity_type": "PERSON", "start": 0, "end": 18}]}
+{"id": "manglish-023", "group": "manglish", "text": "that file ah, Amir bin Abdul Rahman yang handle, not me", "spans": [{"entity_type": "PERSON", "start": 14, "end": 35}]}
+{"id": "manglish-024", "group": "manglish", "text": "can you double check with Anis bin Abu Bakar sebelum submit", "spans": [{"entity_type": "PERSON", "start": 26, "end": 44}]}
+{"id": "manglish-025", "group": "manglish", "text": "already ask Anis bin Abdul Rahman to settle the payment, dia kata next week", "spans": [{"entity_type": "PERSON", "start": 12, "end": 33}]}
+{"id": "manglish-026", "group": "manglish", "text": "Kumar a/l Subramaniam said can deliver by Friday, so kita tunggu je", "spans": [{"entity_type": "PERSON", "start": 0, "end": 21}]}
+{"id": "manglish-027", "group": "manglish", "text": "that file ah, Lim Wei Ming yang handle, not me", "spans": [{"entity_type": "PERSON", "start": 14, "end": 26}]}
+{"id": "manglish-028", "group": "manglish", "text": "can you double check with Priya a/p Ramesh sebelum submit", "spans": [{"entity_type": "PERSON", "start": 26, "end": 42}]}
+{"id": "manglish-029", "group": "manglish", "text": "already ask John Tan to settle the payment, dia kata next week", "spans": [{"entity_type": "PERSON", "start": 12, "end": 20}]}
+{"id": "manglish-030", "group": "manglish", "text": "Siti Nurhaliza binti Tarudin said can deliver by Friday, so kita tunggu je", "spans": [{"entity_type": "PERSON", "start": 0, "end": 28}]}
+{"id": "manglish-031", "group": "manglish", "text": "that file ah, Ahmad Faizal yang handle, not me", "spans": [{"entity_type": "PERSON", "start": 14, "end": 26}]}
+{"id": "manglish-032", "group": "manglish", "text": "can you double check with Tengku Zafrul sebelum submit", "spans": [{"entity_type": "PERSON", "start": 26, "end": 39}]}
+{"id": "manglish-033", "group": "manglish", "text": "already ask Jimmy anak Liang to settle the payment, dia kata next week", "spans": [{"entity_type": "PERSON", "start": 12, "end": 28}]}
+{"id": "manglish-034", "group": "manglish", "text": "Melissa Lim said can deliver by Friday, so kita tunggu je", "spans": [{"entity_type": "PERSON", "start": 0, "end": 11}]}
+{"id": "negative-place-001", "group": "negative-place", "text": "Team lunch at Jalan Tun Razak on Friday.", "spans": []}
+{"id": "negative-place-002", "group": "negative-place", "text": "The office is moving to Jalan Sultan Ismail next month.", "spans": []}
+{"id": "negative-place-003", "group": "negative-place", "text": "Meeting point: Taman Tun Dr Ismail, ground floor.", "spans": []}
+{"id": "negative-place-004", "group": "negative-place", "text": "Jemputan ke program di Jalan Dato' Onn pada Isnin.", "spans": []}
+{"id": "negative-place-005", "group": "negative-place", "text": "Route 3 passes Kompleks Siti Khadijah.", "spans": []}
+{"id": "negative-place-006", "group": "negative-place", "text": "Team lunch at Wisma Tun Sambanthan on Friday.", "spans": []}
+{"id": "negative-place-007", "group": "negative-place", "text": "The office is moving to Jalan Tengku Ampuan next month.", "spans": []}
+{"id": "negative-place-008", "group": "negative-place", "text": "Meeting point: Taman Sri Petaling, ground floor.", "spans": []}
+{"id": "negative-place-009", "group": "negative-place", "text": "Jemputan ke program di Persiaran Syed Putra pada Isnin.", "spans": []}
+{"id": "negative-place-010", "group": "negative-place", "text": "Route 3 passes Jalan Raja Chulan.", "spans": []}
+{"id": "negative-place-011", "group": "negative-place", "text": "Team lunch at Bukit Tunku on Friday.", "spans": []}
+{"id": "negative-place-012", "group": "negative-place", "text": "The office is moving to Taman Datuk Harun next month.", "spans": []}
+{"id": "negative-place-013", "group": "negative-place", "text": "Meeting point: Jalan Haji Alias, ground floor.", "spans": []}
+{"id": "negative-place-014", "group": "negative-place", "text": "Jemputan ke program di Kampung Tun Sardon pada Isnin.", "spans": []}
+{"id": "negative-place-015", "group": "negative-place", "text": "Route 3 passes Jalan Nik Omar.", "spans": []}
+{"id": "negative-place-016", "group": "negative-place", "text": "Team lunch at Taman Megat on Friday.", "spans": []}
+{"id": "negative-place-017", "group": "negative-place", "text": "The office is moving to Jalan Che Wan next month.", "spans": []}
+{"id": "negative-place-018", "group": "negative-place", "text": "Meeting point: Lorong Syed Kechik, ground floor.", "spans": []}
+{"id": "negative-place-019", "group": "negative-place", "text": "Jemputan ke program di Sekolah Kebangsaan Tunku Abdul Rahman pada Isnin.", "spans": []}
+{"id": "negative-place-020", "group": "negative-place", "text": "Route 3 passes Masjid Sultan Ismail.", "spans": []}
+{"id": "negative-place-021", "group": "negative-place", "text": "Team lunch at Hospital Tengku Ampuan Rahimah on Friday.", "spans": []}
+{"id": "negative-place-022", "group": "negative-place", "text": "The office is moving to Hentian Tun Razak next month.", "spans": []}
+{"id": "negative-place-023", "group": "negative-place", "text": "Meeting point: Stadium Sultan Ibrahim, ground floor.", "spans": []}
+{"id": "negative-place-024", "group": "negative-place", "text": "Jemputan ke program di Jambatan Tengku Mahkota pada Isnin.", "spans": []}
+{"id": "negative-place-025", "group": "negative-place", "text": "Route 3 passes Jalan Haji Taib.", "spans": []}
+{"id": "negative-place-026", "group": "negative-place", "text": "Team lunch at Taman Tun Perak on Friday.", "spans": []}
+{"id": "negative-place-027", "group": "negative-place", "text": "The office is moving to Pasar Besar Siti Khadijah next month.", "spans": []}
+{"id": "negative-place-028", "group": "negative-place", "text": "Meeting point: Klinik Kesihatan Bandar Tun Razak, ground floor.", "spans": []}
+{"id": "negative-place-029", "group": "negative-place", "text": "Jemputan ke program di Dewan Tun Abdul Razak pada Isnin.", "spans": []}
+{"id": "negative-place-030", "group": "negative-place", "text": "Route 3 passes Dataran Puteri Zaleha.", "spans": []}
+{"id": "negative-place-031", "group": "negative-place", "text": "Team lunch at Jalan Syed Hussein on Friday.", "spans": []}
+{"id": "negative-place-032", "group": "negative-place", "text": "The office is moving to Taman Raja Uda next month.", "spans": []}
+{"id": "negative-org-001", "group": "negative-org", "text": "We signed the contract with Maybank last week.", "spans": []}
+{"id": "negative-org-002", "group": "negative-org", "text": "Invoice issued by Tenaga Nasional Berhad on 2 February.", "spans": []}
+{"id": "negative-org-003", "group": "negative-org", "text": "The tender was awarded to Lim & Tan Holdings.", "spans": []}
+{"id": "negative-org-004", "group": "negative-org", "text": "Pesanan dibuat melalui Ahmad Zaki Resources.", "spans": []}
+{"id": "negative-org-005", "group": "negative-org", "text": "Shares of Siti Khadijah Apparel rose two percent.", "spans": []}
+{"id": "negative-org-006", "group": "negative-org", "text": "We signed the contract with Yusof Holdings last week.", "spans": []}
+{"id": "negative-org-007", "group": "negative-org", "text": "Invoice issued by Tan Chong Motor on 2 February.", "spans": []}
+{"id": "negative-org-008", "group": "negative-org", "text": "The tender was awarded to Ong & Low Advocates.", "spans": []}
+{"id": "negative-org-009", "group": "negative-org", "text": "Pesanan dibuat melalui Haji Ismail Enterprise.", "spans": []}
+{"id": "negative-org-010", "group": "negative-org", "text": "Shares of Syed Mohamed & Sons rose two percent.", "spans": []}
+{"id": "negative-org-011", "group": "negative-org", "text": "We signed the contract with Nurul Enterprise last week.", "spans": []}
+{"id": "negative-org-012", "group": "negative-org", "text": "Invoice issued by Khairul Nizam Sdn Bhd on 2 February.", "spans": []}
+{"id": "negative-org-013", "group": "negative-org", "text": "The tender was awarded to Tengku Zafrul Institute.", "spans": []}
+{"id": "negative-org-014", "group": "negative-org", "text": "Pesanan dibuat melalui Raja Ampat Shipping.", "spans": []}
+{"id": "negative-org-015", "group": "negative-org", "text": "Shares of Wong Engineering Works rose two percent.", "spans": []}
+{"id": "negative-org-016", "group": "negative-org", "text": "We signed the contract with Rahim & Co last week.", "spans": []}
+{"id": "negative-org-017", "group": "negative-org", "text": "Invoice issued by Che Wan Trading on 2 February.", "spans": []}
+{"id": "negative-org-018", "group": "negative-org", "text": "The tender was awarded to Halim Mazmin Berhad.", "spans": []}
+{"id": "negative-org-019", "group": "negative-org", "text": "Pesanan dibuat melalui Ibrahim & Ismail Consulting.", "spans": []}
+{"id": "negative-org-020", "group": "negative-org", "text": "Shares of Lee Rubber Holdings rose two percent.", "spans": []}
+{"id": "negative-org-021", "group": "negative-org", "text": "We signed the contract with Teh Holdings Sdn Bhd last week.", "spans": []}
+{"id": "negative-org-022", "group": "negative-org", "text": "Invoice issued by Liew Engineering on 2 February.", "spans": []}
+{"id": "negative-org-023", "group": "negative-org", "text": "The tender was awarded to Rashidah Services.", "spans": []}
+{"id": "negative-org-024", "group": "negative-org", "text": "Pesanan dibuat melalui Zainal Abidin & Associates.", "spans": []}
+{"id": "negative-org-025", "group": "negative-org", "text": "Shares of Abu Bakar Motors rose two percent.", "spans": []}
+{"id": "negative-org-026", "group": "negative-org", "text": "We signed the contract with Ng & Sons last week.", "spans": []}
+{"id": "negative-org-027", "group": "negative-org", "text": "Invoice issued by Ooi Trading on 2 February.", "spans": []}
+{"id": "negative-org-028", "group": "negative-org", "text": "The tender was awarded to Yusof Transport.", "spans": []}
+{"id": "negative-org-029", "group": "negative-org", "text": "Pesanan dibuat melalui Priya Textiles.", "spans": []}
+{"id": "negative-word-001", "group": "negative-word", "text": "In this note, the tan leather jacket.", "spans": []}
+{"id": "negative-word-002", "group": "negative-word", "text": "Context: lim x approaches zero in this proof.", "spans": []}
+{"id": "negative-word-003", "group": "negative-word", "text": "Penerangan: ho ho ho said the warehouse clerk.", "spans": []}
+{"id": "negative-word-004", "group": "negative-word", "text": "chan is short for channel in this config.", "spans": []}
+{"id": "negative-word-005", "group": "negative-word", "text": "In this note, we tan hides at the plant.", "spans": []}
+{"id": "negative-word-006", "group": "negative-word", "text": "Context: low code platforms are popular.", "spans": []}
+{"id": "negative-word-007", "group": "negative-word", "text": "Penerangan: yap about the score again.", "spans": []}
+{"id": "negative-word-008", "group": "negative-word", "text": "the sim card expired.", "spans": []}
+{"id": "negative-word-009", "group": "negative-word", "text": "In this note, sing a new song.", "spans": []}
+{"id": "negative-word-010", "group": "negative-word", "text": "Context: chin up, it is only Monday.", "spans": []}
+{"id": "negative-word-011", "group": "negative-word", "text": "Penerangan: soy sauce and ho fun for lunch.", "spans": []}
+{"id": "negative-word-012", "group": "negative-word", "text": "goh is the variable name in the legacy script.", "spans": []}
+{"id": "negative-word-013", "group": "negative-word", "text": "In this note, che is a Catalan word here.", "spans": []}
+{"id": "negative-word-014", "group": "negative-word", "text": "Context: letter low means the lowest tier.", "spans": []}
+{"id": "negative-word-015", "group": "negative-word", "text": "Penerangan: the form asks for sex and race.", "spans": []}
+{"id": "negative-word-016", "group": "negative-word", "text": "note the tan delta in the graph.", "spans": []}
+{"id": "negative-word-017", "group": "negative-word", "text": "In this note, buy teh tarik after the meeting.", "spans": []}
+{"id": "negative-word-018", "group": "negative-word", "text": "Context: the chan value is unset.", "spans": []}
+{"id": "negative-word-019", "group": "negative-word", "text": "Penerangan: koh is an island in Thailand.", "spans": []}
+{"id": "negative-word-020", "group": "negative-word", "text": "sim says the run will finish soon.", "spans": []}
+{"id": "negative-word-021", "group": "negative-word", "text": "In this note, the low pass filter is enabled.", "spans": []}
+{"id": "negative-word-022", "group": "negative-word", "text": "Context: yap about it during standup.", "spans": []}
+{"id": "negative-word-023", "group": "negative-word", "text": "Penerangan: chin up and carry on.", "spans": []}
+{"id": "negative-word-024", "group": "negative-word", "text": "the ng directive in Angular is deprecated.", "spans": []}
+{"id": "negative-word-025", "group": "negative-word", "text": "In this note, ho is a variable in the proof.", "spans": []}
+{"id": "negative-code-001", "group": "negative-code", "text": "def test_malaysia_context(engine, text):", "spans": []}
+{"id": "negative-code-002", "group": "negative-code", "text": "Traceback (most recent call last):\n  File \"app.py\", line 9, in <module>\n    def test_malaysia_context(engine, text):", "spans": []}
+{"id": "negative-code-003", "group": "negative-code", "text": "```python\nclass SitiConfig(BaseModel):\n```", "spans": []}
+{"id": "negative-code-004", "group": "negative-code", "text": "README example:\n\n    class SitiConfig(BaseModel):", "spans": []}
+{"id": "negative-code-005", "group": "negative-code", "text": "Run `ahmad_service = build_service()` before the build.", "spans": []}
+{"id": "negative-code-006", "group": "negative-code", "text": "ahmad_service = build_service()", "spans": []}
+{"id": "negative-code-007", "group": "negative-code", "text": "$ for ahmad_id in ahmad_ids:", "spans": []}
+{"id": "negative-code-008", "group": "negative-code", "text": "```python\nfor ahmad_id in ahmad_ids:\n```", "spans": []}
+{"id": "negative-code-009", "group": "negative-code", "text": "Line 42: from tapisan.analyzer import AnalyzerEngine", "spans": []}
+{"id": "negative-code-010", "group": "negative-code", "text": "Run `from tapisan.analyzer import AnalyzerEngine` before the build.", "spans": []}
+{"id": "negative-code-011", "group": "negative-code", "text": "Traceback (most recent call last):\n  File \"app.py\", line 9, in <module>\n    self.tan = tan", "spans": []}
+{"id": "negative-code-012", "group": "negative-code", "text": "$ self.tan = tan", "spans": []}
+{"id": "negative-code-013", "group": "negative-code", "text": "README example:\n\n    lim = max(0, lim)", "spans": []}
+{"id": "negative-code-014", "group": "negative-code", "text": "Line 42: lim = max(0, lim)", "spans": []}
+{"id": "negative-code-015", "group": "negative-code", "text": "assert result.faizal is None", "spans": []}
+{"id": "negative-code-016", "group": "negative-code", "text": "Traceback (most recent call last):\n  File \"app.py\", line 9, in <module>\n    assert result.faizal is None", "spans": []}
+{"id": "negative-code-017", "group": "negative-code", "text": "```python\ngit log --author=raffieeey --oneline\n```", "spans": []}
+{"id": "negative-code-018", "group": "negative-code", "text": "README example:\n\n    git log --author=raffieeey --oneline", "spans": []}
+{"id": "negative-code-019", "group": "negative-code", "text": "Run `CREATE TABLE kumar_metrics (id INTEGER PRIMARY KEY)` before the build.", "spans": []}
+{"id": "negative-code-020", "group": "negative-code", "text": "CREATE TABLE kumar_metrics (id INTEGER PRIMARY KEY)", "spans": []}
+{"id": "negative-code-021", "group": "negative-code", "text": "$ export MAYBANK_TAN_API_KEY=placeholder", "spans": []}
+{"id": "negative-code-022", "group": "negative-code", "text": "```python\nexport MAYBANK_TAN_API_KEY=placeholder\n```", "spans": []}
+{"id": "negative-code-023", "group": "negative-code", "text": "Line 42: if name == 'AISYAH': return PERSON", "spans": []}
+{"id": "negative-code-024", "group": "negative-code", "text": "Run `if name == 'AISYAH': return PERSON` before the build.", "spans": []}
+{"id": "negative-code-025", "group": "negative-code", "text": "Traceback (most recent call last):\n  File \"app.py\", line 9, in <module>\n    class TestSitiNurhaliza(unittest.TestCase):", "spans": []}
+{"id": "negative-code-026", "group": "negative-code", "text": "$ class TestSitiNurhaliza(unittest.TestCase):", "spans": []}
+{"id": "negative-code-027", "group": "negative-code", "text": "README example:\n\n    kohonen_map.train(kohonen_map.data)", "spans": []}
+{"id": "negative-code-028", "group": "negative-code", "text": "Line 42: kohonen_map.train(kohonen_map.data)", "spans": []}
+{"id": "negative-code-029", "group": "negative-code", "text": "ahmad_ids = [row.id for row in rows]", "spans": []}
+{"id": "negative-code-030", "group": "negative-code", "text": "Traceback (most recent call last):\n  File \"app.py\", line 9, in <module>\n    ahmad_ids = [row.id for row in rows]", "spans": []}
+{"id": "negative-code-031", "group": "negative-code", "text": "```python\ndef faizal_handler(request):\n```", "spans": []}
+{"id": "negative-code-032", "group": "negative-code", "text": "README example:\n\n    def faizal_handler(request):", "spans": []}
+{"id": "negative-code-033", "group": "negative-code", "text": "Run `class LimWeiMingParser:` before the build.", "spans": []}
+{"id": "negative-code-034", "group": "negative-code", "text": "class LimWeiMingParser:", "spans": []}
+{"id": "negative-code-035", "group": "negative-code", "text": "$ SELECT * FROM siti_orders WHERE id = 1", "spans": []}
+{"id": "negative-code-036", "group": "negative-code", "text": "```python\nSELECT * FROM siti_orders WHERE id = 1\n```", "spans": []}
+{"id": "negative-code-037", "group": "negative-code", "text": "Line 42: docker build -t kumar-api:latest .", "spans": []}
+{"id": "negative-code-038", "group": "negative-code", "text": "Run `docker build -t kumar-api:latest .` before the build.", "spans": []}
+{"id": "negative-code-039", "group": "negative-code", "text": "Traceback (most recent call last):\n  File \"app.py\", line 9, in <module>\n    raise ValueError('tan is out of range')", "spans": []}
+{"id": "negative-code-040", "group": "negative-code", "text": "$ raise ValueError('tan is out of range')", "spans": []}
+{"id": "negative-code-041", "group": "negative-code", "text": "README example:\n\n    self.ho = ho", "spans": []}
+{"id": "negative-code-042", "group": "negative-code", "text": "Line 42: self.ho = ho", "spans": []}
+{"id": "negative-code-043", "group": "negative-code", "text": "import lim", "spans": []}
+{"id": "negative-code-044", "group": "negative-code", "text": "Traceback (most recent call last):\n  File \"app.py\", line 9, in <module>\n    import lim", "spans": []}
+{"id": "negative-code-045", "group": "negative-code", "text": "```python\ngrep -r 'ahmad' src/\n```", "spans": []}
+{"id": "negative-code-046", "group": "negative-code", "text": "README example:\n\n    grep -r 'ahmad' src/", "spans": []}
